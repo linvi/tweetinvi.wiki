@@ -3,7 +3,7 @@ Please verify that the time of your machine is correctly setup (both the time an
 Having an incorrect Time can result in receiving the 401 exception.
 
 # A Tweetinvi Philosophy
-Tweetinvi has been designed to be simple and easy to use. We have decided that developers should be able to perform any operation from a global context or from the context of an object.
+Tweetinvi has been designed to be simple and easy to use. Developers should be able to perform any operation from a global context or from the context of an object.
 
 ``` c#
 // GLOBAL CONTEXT : Using Tweetinvi Static Classes
