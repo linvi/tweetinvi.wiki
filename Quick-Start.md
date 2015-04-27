@@ -2,13 +2,13 @@
 Please verify that the time of your machine is correctly setup (both the time and the region).
 Having an incorrect Time can result in receiving the 401 exception.
 
-# Hello World
-Tweetinvi has been designed to be simple to use. Once you have setup your credentials, you can use all the methods available in the library.
+# A Tweetinvi Philosophy
+Tweetinvi has been designed to be simple and easy to use. We have decided that developers should be able to perform any operation from a global context or from the context of an object.
 
 ``` c#
-// Setup your credentials
-TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+// GLOBAL CONTEXT : Using Tweetinvi Static Classes
+var currentUser = User.GetLoggedUser();
 
-// Publish the Tweet "Hello World" on your Timeline
-var tweet = Tweet.PublishTweet("Hello World!");
+// OBJECT CONTEXT : The current user requests to follow the user 'tweetinviapi'
+currentUser.FollowUser("tweetinviapi");
 ```
