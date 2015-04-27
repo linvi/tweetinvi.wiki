@@ -11,7 +11,7 @@ The Tweetinvi project is open source and can be found on https://tweetinvi.codep
 Tweetinvi has been designed to be simple to use. Once you have setup your credentials, you can use all the methods available in the library.
 
 ``` c#
-// Setup your credentials
+// Setup your credentials (https://apps.twitter.com)
 TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
 
 // Publish the Tweet "Hello World" on your Timeline
