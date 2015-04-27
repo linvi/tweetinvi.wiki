@@ -1,10 +1,19 @@
-# Quick Start
-Tweetinvi is a C# .NET API developped to simplify the life of developers will to access the Twitter API. It provides an easy access to the Twitter REST API and the Twitter stream API.
+# A Twitter .NET C# library
+Tweetinvi is a .NET C# library created with only one goal! Simplify the life of developers willing to access the Twitter API. It provides an easy access to the Twitter REST API and the Twitter stream API.
 
-# Where can I get it
-Tweetinvi can be added as a [nuget package](https://www.nuget.org/packages/TweetinviAPI/) with the following command:
+The Tweetinvi project is open source and can be found on https://tweetinvi.codeplex.com.
+
+**Tweetinvi is also available on [nuget](https://www.nuget.org/packages/TweetinviAPI/)**:
 
     Install-Package TweetinviAPI
 
-The Tweetinvi project source can be found on https://tweetinvi.codeplex.com.
+# Hello World
+Tweetinvi has been designed to be simple to use. Once you have setup your credentials, you can use all the methods available in the library.
 
+``` c#
+// Setup your credentials
+TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+
+// Publish the Tweet "Hello World" on your Timeline
+var tweet = Tweet.PublishTweet("Hello World!");
+```
