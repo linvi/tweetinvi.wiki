@@ -1,4 +1,4 @@
-# A Twitter .NET C# library
+## A Twitter .NET C# library
 Tweetinvi is a .NET C# library created with only one goal! Simplify the life of developers willing to access the Twitter API. It provides an easy access to the Twitter REST API and the Twitter stream API.
 
 The Tweetinvi project is open source and can be found on https://tweetinvi.codeplex.com.
@@ -7,7 +7,7 @@ The Tweetinvi project is open source and can be found on https://tweetinvi.codep
 
     Install-Package TweetinviAPI
 
-# Hello World
+## Hello World
 Tweetinvi has been designed to be simple to use. Once you have setup your credentials, you can use all the methods available in the library.
 
 ``` c#
