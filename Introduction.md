@@ -1,4 +1,4 @@
-First of all welcome to Tweetinvi! This documentation will give you a quick tour of the features in Tweetinvi.
+First of all welcome to Tweetinvi. This documentation will give you a quick tour of the features in Tweetinvi.
 
 ## A Twitter .NET C# library
 Tweetinvi is a .NET C# library that allow developers to easily and reliably interact with Twitter. It gives you the opportunity to focus on the business logic of your application.
