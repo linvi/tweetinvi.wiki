@@ -30,7 +30,7 @@ Here are some principles that we consider for everything we do.
 * "_**Easy to Read**_". Tweetinvi allows its users to write fluent code. We regularly ask for non developers to read the code and verify that they can understand what it does without comments.
 * "_**Short to write**_". Developers using Tweetinvi have to be able to perform complex operation with a very small amount of code.
 
-## Compatibility
+## Compatibilities
 
 Tweetinvi is a C# library that can target the **.NET Framework 4.0**.
 
