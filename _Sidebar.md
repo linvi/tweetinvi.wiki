@@ -1,4 +1,4 @@
 ## Getting Started
 1. [[Introduction]]
-2. [[Quick Start]]
+2. [[Basics]]
 3. [[Let's Code]]
