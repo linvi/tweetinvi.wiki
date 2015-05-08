@@ -16,11 +16,11 @@ After creating your application, the interface will show you a `Keys and Access 
 ### User Credentials
 When a user wants to use an application, Twitter generates a second pair of credentials that will be specific to an application.
 
-For testing purposes, the apps website give you the possibility to generate such credentials. The generated credentials will be related to the User who owns the application.
-
-Most application requires to get other users credentials information. Twitter provides 2 solutions to generate credentials for a user. You will be able to get more information in [[Authentication]].
-
 The user credentials contains the 2 following keys:
 
 * Access Token
 * Access Token Secret
+
+You can get more information on how to generate user credentials information in [[Authentication]].
+
+## Let's code
