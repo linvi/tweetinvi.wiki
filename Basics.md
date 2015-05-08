@@ -54,10 +54,29 @@ var settings = loggedUser.GetAccountSettings();
 **In this documentation you will be able to learn more about the different static classes that exist.**
 
 *Here is a list of the static classes you are most likely to use:*
-* Tweet, User, Timeline, Message, Search, Stream, TwitterCredentials, CredentialsCreator, ExceptionHandler, TweetinviConfig, Sync.
+* Tweet
+* User
+* Timeline
+* Message
+* Search
+* Stream
+* TwitterCredentials
+* CredentialsCreator
+* ExceptionHandler
+* TweetinviConfig
+* Sync
 
 *Here are other static classes that you might like:*
-* Account, Friendship, Trends, TweetList, SavedSearch, Geo, Help.
+* Account
+* Friendship
+* Trends
+* TweetList
+* SavedSearch
+* Geo
+* Help
 
 *Here are static classes for advanced users:*
-* RateLimit, TwitterAccessor, TweetinviEvents, TweetinviContainer
+* RateLimit
+* TwitterAccessor
+* TweetinviEvents
+* TweetinviContainer
