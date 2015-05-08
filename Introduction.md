@@ -53,3 +53,6 @@ At the current time the library allows developers to interact with :
 We are in the process of verifying the compatibility of the library with the [Twitter Ads API](https://dev.twitter.com/ads/overview).
 
 We will also consider implementing [Gnip](www.gnip.com) in some future release.
+
+
+**[[NEXT : Learn the basics >> |Basics]]**
