@@ -23,7 +23,7 @@ When the credentials have been set, all operation performed with Tweetinvi will 
 ### Let's code!
 Now that our credentials have been configured we are ready to use all the Twitter features!
 
-The Tweetinvi namespace ({{using Tweetinvi;}}) contains a bunch of static classes that will let the developers perform all the operation they can dream of.
+The Tweetinvi namespace (`using Tweetinvi;`) contains a bunch of static classes that will let the developers perform all the operation they can dream of.
 
 Here are few examples:
 
