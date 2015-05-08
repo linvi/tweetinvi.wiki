@@ -43,11 +43,11 @@ Static classes allow developers to get objects and information back from Twitter
 The best example is the `LoggedUser` class, which gives access to a whole set of operations that can be performed on the account.
 
 ``` C#
-// Get the LoggedUser from the static class User
+// Get a LoggedUser object from the static class User
 var loggedUser = User.GetLoggedUser();
 
-// Get the AccountSettings from the loggedUser object
-loggedUser.GetAccountSettings();
+// Get and AccountSettings object from the loggedUser object
+var settings = loggedUser.GetAccountSettings();
 ```
 
 ### Static References
