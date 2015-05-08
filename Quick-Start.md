@@ -6,9 +6,12 @@ Twitter verifies the DateTime issued when performing a request. If the DateTime 
 ## Let's get it started!
 ### Configure your credentials
 Now that we have properly configured our environment we can start using Twitter.
+
 Twitter execute queries against credentials that are stored as OAuth Tokens. These tokens allow Twitter to identify the Application that want to execute an operation on behalf of a specific User.
 
-Therefore the first thing we need to do is to set the credentials. The credentials contains 2 keys for the User also called Access Token, and 2 keys for the Application also called Consumer Token.
+Because Twitter requires these credentials for each of the query executed, the first thing we need to do is to set the credentials. 
+
+The credentials contains 2 keys for the User also called Access Token, and 2 keys for the Application also called Consumer Token.
 
 ``` c#
 // Set up your credentials
@@ -22,6 +25,7 @@ When the credentials have been set, all operation performed with Tweetinvi will 
 
 
 ------------------- OLD --------------------
+
 Tweetinvi has been designed to be simple and easy to use. Developers should be able to perform any operation from a global context or from the context of an object.
 
 ``` c#
