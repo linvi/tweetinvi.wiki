@@ -20,6 +20,7 @@ TwitterCredentials.SetCredentials("Access_Token", "Access_Secret", "Consumer_Key
 
 When the credentials have been set, all operation performed with Tweetinvi will use these credentials. 
 
+[[Click Learn more about credentials|Credentials]
 [Click Learn more about credentials](https://github.com/linvi/tweetinvi/wiki/Credentials)
 
 
