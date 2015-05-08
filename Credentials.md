@@ -24,3 +24,6 @@ The user credentials contains the 2 following keys:
 You can get more information on how to generate user credentials information in [[Authentication]].
 
 ## Let's code
+There are 2 ways you can set up credentials in Tweetinvi.
+
+## Go further
