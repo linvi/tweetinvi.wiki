@@ -20,7 +20,7 @@ When the credentials have been set, all operation performed with Tweetinvi will 
 
 [[Click Learn more about credentials|Credentials]]
 
-### Let's code!
+### Let's code with statics!
 Now that our credentials have been configured we are ready to use all the Twitter features!
 
 The Tweetinvi namespace (`using Tweetinvi;`) contains a bunch of static classes that will let the developers perform all the operation they can dream of.
@@ -49,17 +49,15 @@ var tweets = Timeline.GetHomeTimeline();
 *Here are static classes for advanced users:*
 * RateLimit, TwitterAccessor, TweetinviEvents, TweetinviContainer
 
+### Let's code with objects!
+Static classes allow developers to get objects and information back from Twitter. Each type of object contain a set of methods that you will be able to use in order to update them or get additional information.
 
+The best example is the `LoggedUser` class, which gives access to a whole set of operations that can be performed on the account.
 
+``` C#
+// Get the LoggedUser from the static class User
+var loggedUser = User.GetLoggedUser();
 
-------------------- OLD --------------------
-
-Tweetinvi has been designed to be simple and easy to use. Developers should be able to perform any operation from a global context or from the context of an object.
-
-``` c#
-// GLOBAL CONTEXT : Using Tweetinvi Static Classes
-var currentUser = User.GetLoggedUser();
-
-// OBJECT CONTEXT : The current user requests to follow the user 'tweetinviapi'
-currentUser.FollowUser("tweetinviapi");
+// Get the AccountSettings from the loggedUser object
+loggedUser.GetAccountSettings();
 ```
