@@ -37,18 +37,6 @@ var loggedUser = User.GetLoggedUser();
 // Get my Home Timeline
 var tweets = Timeline.GetHomeTimeline();
 ```
-
-**In this documentation you will be able to learn more about the different static classes that exist.**
-
-*Here is a list of the static classes you are most likely to use:*
-* Tweet, User, Timeline, Message, Search, Stream, TwitterCredentials, CredentialsCreator, ExceptionHandler, TweetinviConfig, Sync.
-
-*Here are other static classes that you might like:*
-* Account, Friendship, Trends, TweetList, SavedSearch, Geo, Help.
-
-*Here are static classes for advanced users:*
-* RateLimit, TwitterAccessor, TweetinviEvents, TweetinviContainer
-
 ### Let's code with objects!
 Static classes allow developers to get objects and information back from Twitter. Each type of object contain a set of methods that you will be able to use in order to update them or get additional information.
 
@@ -61,3 +49,15 @@ var loggedUser = User.GetLoggedUser();
 // Get the AccountSettings from the loggedUser object
 loggedUser.GetAccountSettings();
 ```
+
+### Static References
+**In this documentation you will be able to learn more about the different static classes that exist.**
+
+*Here is a list of the static classes you are most likely to use:*
+* Tweet, User, Timeline, Message, Search, Stream, TwitterCredentials, CredentialsCreator, ExceptionHandler, TweetinviConfig, Sync.
+
+*Here are other static classes that you might like:*
+* Account, Friendship, Trends, TweetList, SavedSearch, Geo, Help.
+
+*Here are static classes for advanced users:*
+* RateLimit, TwitterAccessor, TweetinviEvents, TweetinviContainer
