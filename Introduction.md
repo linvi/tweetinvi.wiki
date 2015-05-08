@@ -44,8 +44,12 @@ Here are some systems that you can target :
 * **Windows Phone** 8 and 8.1
 * **Windows RT**.
 
-## What do we implement?
+## Supported Twitter APIs
 
-At the current time the library allows developers to interact with the [Twitter REST API](https://dev.twitter.com/rest/public) and [Streaming APIs](https://dev.twitter.com/streaming/overview).
+At the current time the library allows developers to interact with :
+* [Twitter REST API](https://dev.twitter.com/rest/public) 
+* [Streaming APIs](https://dev.twitter.com/streaming/overview)
 
 We are in the process of verifying the compatibility of the library with the [Twitter Ads API](https://dev.twitter.com/ads/overview).
+
+We will also consider implementing [Gnip](www.gnip.com)in the future releases.
