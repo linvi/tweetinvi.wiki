@@ -1,6 +1,5 @@
 ## Getting Started
-[[Introduction]]
+* [[Introduction]]
+* [[Basics]]
 
-[[Basics]]
-
-## Let's Code
+## Let's code
