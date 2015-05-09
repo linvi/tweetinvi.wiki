@@ -24,6 +24,37 @@ The user credentials contains the 2 following keys:
 You can get more information on how to generate user credentials information in [[Authentication]].
 
 ## Let's code
-There are 2 ways you can set up credentials in Tweetinvi.
+There are 3 ways to use credentials in Tweetinvi.
+
+The most common one is to set up the credentials globally. When setup globally any method invoked by the developer will use these specific credentials (PS: this is not true for operation coming from an ILoggedUser).
+``` C#
+// Applies credentials for the current thread. If used for the first time setup the ApplicationCredentials
+TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+
+// When a new thread is created, the default credentials will be the Application Credentials
+TwitterCredentials.ApplicationCredentials = TwitterCredentials.CreateCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+```
+
+A second way to use credentials in Tweetinvi is to use the `ExecuteOperationWithCredentials` method.
+```C#
+// Generate credentials that we want to use
+var creds = TwitterCredentials.CreateCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+
+// Use the ExecuteOperationWithCredentials method to invoke an operation with a specific set of credentials
+var tweet = TwitterCredentials.ExecuteOperationWithCredentials(creds, () =>
+{
+      return Tweet.PublishTweet("Hello World");
+});
+```
+
+The last solution is to use the LoggedUser. Logged user operation are pretty restricted but they will always perform actions with their original credentials.
+
+``` C#
+// Get the ILoggedUser from the specified credentials
+var loggedUser = User.GetLoggedUser(creds);
+
+// Perform an operation with creds - this is true even if the thread uses another set of credentials
+loggedUser.GetFriends();
+```
 
 ## Go further
