@@ -58,7 +58,7 @@ var settings = loggedUser.GetAccountSettings();
 * Message
 * Search
 * Stream
-* TwitterCredentials
+* [[TwitterCredentials|Credentials]]
 * CredentialsCreator
 * ExceptionHandler
 * TweetinviConfig
