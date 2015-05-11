@@ -65,9 +65,9 @@ As you can see Twitter will provide 2 parameters in the query, `oauth_token` and
 If you write web application it is important that you understand how the `applicationCredentials` are used and updated by Tweetinvi.
 
 When calling `GetAuthorizationURLForCallback`, Tweetinvi makes a WebRequest to Twitter which returns various information and more importantly the following:
-* Authentication URL
-* A key that Tweetinvi named `AuthorizationKey`
-* A key that Tweetinvi named `AuthorizationSecret`
+* The Authentication URL
+* A key that Tweetinvi stores in the `AuthorizationKey` property.
+* A key that Tweetinvi stores in the `AuthorizationSecret` property.
 
 Behind the scene Tweetinvi stores these information within the `applicationCredentials`. During the second part of the process Tweetinvi will use these 2 keys to generate the credentials.
 
