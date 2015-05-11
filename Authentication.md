@@ -27,6 +27,37 @@ var pinCode = RequestThePinCodeToTheUser();
 // Let Tweetinvi generates the credentials based on the given PIN Code
 var userCredentials = CredentialsCreator.GetCredentialsFromVerifierCode(pinCode, applicationCredentials);
 ```
+
+## URL Redirect Authentication
+The Redirect URL authentication process is also quite a straightforward process.
+
+1. Request Twitter to provide a unique URL that enables a user to authenticate and redirect to a specific URL.
+2. Ask the user to go to this URL.
+3. Twitter will ask the user to authenticate and accept the permissions requested by your Twitter application.
+4. If the user accepts, Twitter will redirect the user to the specified URL and provide some credentials information as URL parameters.
+5. With these information, Twitter can now issue a new OAuth Token available from a WebRequest.
+
+Now let's see how Tweetinvi simplifies this process.
+
+* In a first time we need the user to be redirected to Twitter authentication URL.
+``` c#
+// Store the application only credentials into a variable
+var applicationCredentials = CredentialsCreator.GenerateApplicationCredentials(consumerKey, consumerSecret);
+
+// Get the URL that the user needs to visit to accept your application
+var url = CredentialsCreator.GetAuthorizationURLForCallback(applicationCredentials, "https://mywebsite.com/twitter_auth");
+```
+
+* In a second time we need to get the information back from Twitter. After being authenticated, Twitter will redirect the user to a URL with the following format : https://mywebsite.com/twitter_auth?oauth_token={tokenValue}&oauth_verifier={verifierValue}. You will need to create a route in your controller to listen to */twitter_auth*. In this route handler you can use the following code.
+``` c#
+// The callbackURL parameter is the entire URL that you controller received
+// The URL will be parsed to retrieve the expected information
+
+var newCredentials = CredentialsCreator.GetCredentialsFromCallbackURL(callbackURL, applicationCredentials);
+```
+
+Please be aware that during the redirect Twitter will provide 2 parameters in the query, *oauth_token* and *oauth_verifier*. Please do not use any of these parameters in your callbackURL.
+
 ## Web Application Considerations
 // Credentials Being Null
 // Localhost
