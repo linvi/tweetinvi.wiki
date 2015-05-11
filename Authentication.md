@@ -1,7 +1,7 @@
 ## Overview
 Twitter allows developers to authenticate users against their application credentials. The API gives access to 2 different mechanisms that we will name **URL redirect** authentication and **PIN based** authentication.
 
-URL redirection is better suited for Web Application whilst PIN Based authentication is better suited for Desktop application.
+**PIN Based authentication** is better suited for Desktop application whilst **URL redirect authentication** is better suited for Web Application.
 
 ## PIN Based Authentication
 The PIN based authentication process is quite simple. 
