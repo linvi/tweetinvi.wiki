@@ -74,4 +74,4 @@ Behind the scene Tweetinvi stores these information within the `applicationCrede
 As a result, after being redirected you need to ensure that these 2 information are preserved. When calling the method `GetCredentialsFromCallbackURL`, you need to make sure that these 2 information are the same as they were after the call to `GetAuthorizationURLForCallback`.
 
 #### Localhost issue
-You can encounter issues if you attempt to use `localhost` as the redirect URL. If you encounter such issue pleas try using `http:127.0.0.1` instead.
+You can encounter issues if you attempt to use `localhost` as the redirect URL. If you encounter such issue please try using `http:127.0.0.1` instead.
