@@ -29,7 +29,7 @@ var url = CredentialsCreator.GetAuthorizationURL(applicationCredentials);
 // Implement your own method to request the PIN Code from the User
 var pinCode = RequestThePinCodeToTheUser();
 
-// Let Tweetinvi generates the credentials
+// Let Tweetinvi generates the credentials based on the given PIN Code
 var userCredentials = CredentialsCreator.GetCredentialsFromVerifierCode(pinCode, applicationCredentials);
 ```
 ## Web Application Considerations
