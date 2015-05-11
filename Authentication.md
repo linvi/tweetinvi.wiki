@@ -1,5 +1,5 @@
 ## Overview
-Twitter allows developers to authenticate users against their application credentials. The API gives access to 2 different authentication mechanisms that are **URL redirect** authentication and **pin based** authentication.
+Twitter allows developers to authenticate users against their application credentials. The API gives access to 2 different authentication mechanisms that are **URL redirect** authentication and **PIN based** authentication.
 
 URL redirection is better suited for Web Application whilst PIN Based authentication is better suited for Desktop application.
 
