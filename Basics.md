@@ -79,5 +79,4 @@ var settings = loggedUser.GetAccountSettings();
 * TweetinviEvents
 * TweetinviContainer
 
-**[[PREVIOUS : Introduction|Introduction]]** - 
-**[[NEXT : Setup your credentials >> |Credentials]]**
+**[<< PREVIOUS : Introduction](https://github.com/linvi/tweetinvi/wiki/Introduction)**     ---      **[[NEXT : Setup your credentials >> |Credentials]]**
