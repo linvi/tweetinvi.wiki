@@ -48,7 +48,7 @@ var applicationCredentials = CredentialsCreator.GenerateApplicationCredentials(c
 var url = CredentialsCreator.GetAuthorizationURLForCallback(applicationCredentials, "https://mywebsite.com/twitter_auth");
 ```
 
-* In a second time we need to get the information back from Twitter. After being authenticated, Twitter will redirect the user to a URL with the following format : https://mywebsite.com/twitter_auth?oauth_token={tokenValue}&oauth_verifier={verifierValue}. You will need to create a route in your controller to listen to */twitter_auth*. In this route handler you can use the following code.
+* In a second time we need to get the information back from Twitter. You will need to create a route in your controller to listen to `/twitter_auth`. In the route handler you can use the following code.
 ``` c#
 // The callbackURL parameter is the entire URL that you controller received
 // The URL will be parsed to retrieve the expected information
@@ -56,7 +56,9 @@ var url = CredentialsCreator.GetAuthorizationURLForCallback(applicationCredentia
 var newCredentials = CredentialsCreator.GetCredentialsFromCallbackURL(callbackURL, applicationCredentials);
 ```
 
-Please be aware that during the redirect Twitter will provide 2 parameters in the query, *oauth_token* and *oauth_verifier*. Please do not use any of these parameters in your callbackURL.
+After being authenticated, Twitter will redirect the user to a URL with the following format : https://mywebsite.com/twitter_auth?oauth_token={tokenValue}&oauth_verifier={verifierValue}. 
+
+As you can see Twitter will provide 2 parameters in the query, *oauth_token* and *oauth_verifier*. Please do not use any of these parameters in your callbackURL.
 
 ## Web Application Considerations
 // Credentials Being Null
