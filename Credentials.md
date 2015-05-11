@@ -64,3 +64,5 @@ Thank you for your understanding.
 
 ## Get Credentials from Twitter Website
 For testing purposes, the apps website give you the possibility to generate such credentials. The generated credentials will be related to the User who owns the application.
+
+**[<< PREVIOUS : Basics](https://github.com/linvi/tweetinvi/wiki/Basics)**     ---      **[[NEXT : Authentication >> |Authentication]]**
