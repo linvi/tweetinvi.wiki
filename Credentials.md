@@ -56,3 +56,8 @@ var loggedUser = User.GetLoggedUser(creds);
 // Perform an operation with creds - this is true even if the thread uses another set of credentials
 loggedUser.GetFriends();
 ```
+
+## Application Only Credentials
+Tweetinvi does not yet support Application Only credentials. This feature should be introduced in Tweetinvi 0.9.9.0.
+
+Thank you for your understanding.
