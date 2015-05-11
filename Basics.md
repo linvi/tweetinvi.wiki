@@ -79,4 +79,4 @@ var settings = loggedUser.GetAccountSettings();
 * TweetinviEvents
 * TweetinviContainer
 
-**[[<< PREVIOUS : Introduction|Introduction]]    -     [[NEXT : Learn the basics >> |Basics]]**
+**[[<< PREVIOUS : Introduction|Introduction]] [[NEXT : Setup your credentials >> |Credentials]]**
