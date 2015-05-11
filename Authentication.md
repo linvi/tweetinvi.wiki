@@ -51,8 +51,7 @@ var url = CredentialsCreator.GetAuthorizationURLForCallback(applicationCredentia
 * In a second time we need to get the information back from Twitter. You will need to create a route in your controller to listen to `/twitter_auth`. In the route handler you can use the following code.
 ``` c#
 // The callbackURL parameter is the entire URL that you controller received
-// The URL will be parsed to retrieve the expected information
-
+// The URL will be parsed and used to generate the user credentials.
 var newCredentials = CredentialsCreator.GetCredentialsFromCallbackURL(callbackURL, applicationCredentials);
 ```
 
