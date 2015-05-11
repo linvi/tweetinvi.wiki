@@ -1,6 +1,8 @@
 ## Getting Started
 * [[Introduction]]
 * [[Basics]]
+* [[Credentials]]
 
 ## Let's code
-* [[Credentials]]
+* [[Authentication]]
+* [[Tweets]]
