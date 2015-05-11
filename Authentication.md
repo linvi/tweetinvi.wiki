@@ -58,7 +58,7 @@ var newCredentials = CredentialsCreator.GetCredentialsFromCallbackURL(callbackUR
 
 After being authenticated, Twitter will redirect the user to a URL with the following format : https://mywebsite.com/twitter_auth?oauth_token={token}&oauth_verifier={verifier}.
 
-As you can see Twitter will provide 2 parameters in the query, *oauth_token* and *oauth_verifier*. Please do not use any of these parameters in your callbackURL.
+As you can see Twitter will provide 2 parameters in the query, `oauth_token` and `oauth_verifier`. Please do not use any of these parameters in your callbackURL.
 
 ## Web Application Considerations
 // Credentials Being Null
