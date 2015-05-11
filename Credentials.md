@@ -14,7 +14,7 @@ After creating your application, the interface will show you a `Keys and Access 
 * Consumer Secret (API Secret)
 
 ### User Credentials
-When a user wants to use an application, Twitter generates a second pair of credentials that will be specific to an application.
+When a user wants to use an application, Twitter generates a second pair of credentials that will be specific to a user and an application.
 
 The user credentials contains the 2 following keys:
 
@@ -26,7 +26,7 @@ You can get more information on how to generate user credentials information in 
 ## Let's code
 There are 3 ways to use credentials in Tweetinvi.
 
-The most common one is to set up the credentials globally. When setup globally any method invoked by the developer will use these specific credentials (PS: this is not true for operation coming from an ILoggedUser).
+The most common one is to set up the credentials globally. When setup globally any method invoked by the developer will use these specific credentials (PS: LoggedUser operation is a special case, please read below to know more).
 ``` C#
 // Applies credentials for the current thread. If used for the first time setup the ApplicationCredentials
 TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
@@ -61,3 +61,6 @@ loggedUser.GetFriends();
 Tweetinvi does not yet support Application Only credentials. This feature should be introduced in Tweetinvi 0.9.9.0.
 
 Thank you for your understanding.
+
+## Get Credentials from Twitter Website
+For testing purposes, the apps website give you the possibility to generate such credentials. The generated credentials will be related to the User who owns the application.
