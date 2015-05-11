@@ -60,5 +60,15 @@ After being authenticated, Twitter will redirect the user to a URL with the foll
 As you can see Twitter will provide 2 parameters in the query, `oauth_token` and `oauth_verifier`. Please do not use any of these parameters in your callbackURL.
 
 ## Web Application Considerations
-// Credentials Being Null
+If you write web application it is important that you understand how the `applicationCredentials` are used and updated by Tweetinvi.
+
+When calling `GetAuthorizationURLForCallback`, Tweetinvi makes a WebRequest to Twitter which returns various information and more importantly the following:
+* Authentication URL
+* A key that Tweetinvi named `AuthorizationKey`
+* A key that Tweetinvi named `AuthorizationSecret`
+
+Behind the scene Tweetinvi stores these information within the `applicationCredentials`. During the second part of the process Tweetinvi will use these 2 keys to generate the credentials.
+
+As a result, after being redirected you need to ensure that these 2 information are preserved. When calling the method `GetCredentialsFromCallbackURL`, you need to make sure that these 2 information are the same as they were after the call to `GetAuthorizationURLForCallback`.
+
 // Localhost
