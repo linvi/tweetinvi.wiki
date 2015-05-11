@@ -56,5 +56,3 @@ var loggedUser = User.GetLoggedUser(creds);
 // Perform an operation with creds - this is true even if the thread uses another set of credentials
 loggedUser.GetFriends();
 ```
-
-## Go further
