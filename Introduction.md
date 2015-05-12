@@ -54,5 +54,11 @@ We are in the process of verifying the compatibility of the library with the [Tw
 
 We will also consider implementing [Gnip](www.gnip.com) in some future release.
 
+## Dependencies
+Tweetinvi uses few third party portable class libraries.
+* Dependency Injection : [Autofac](https://www.nuget.org/packages/Autofac/)
+* JSON deserialization : [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json/)
+* Asynchronism (required for async keyword) : [Microsoft.Bcl.Async](https://www.nuget.org/packages/Microsoft.Bcl.Async/)
+* WebRequets (for improved performances) : [Microsoft.Net.Http](https://www.nuget.org/packages/Microsoft.Net.Http/)
 
 **[[NEXT : Learn the basics >> |Basics]]**
