@@ -2,7 +2,7 @@
 A `LoggedUser` is a `User` who is associated with a set of credentials. This `User` therefore has additional methods that will use these credentials.
 
 ## Let's code!
-
+#### Create a Logged User
 A `LoggedUser` can be created using the current thread set of credentials, or you can use a set of credentials and create it from the `User.GetLoggedUser` method.
 ```C#
 // Get the LoggedUser from the current thread credentials
