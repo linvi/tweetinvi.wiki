@@ -12,3 +12,13 @@ var loggedUser = User.GetLoggedUser();
 var userCredentials = TwitterCredentials.CreateCredentials("access_t", "access_ts", "consumer_t", "consumer_ts");
 var loggedUser = User.GetLoggedUser(userCredentials);
 ```
+
+#### Work with the Logged User
+The `LoggedUser` class contains a new set of methods in addition to the one available from the `User` class.
+
+For example you can get this specific user account settings, his private messages, his relationships...
+* User Settings
+``` C#
+// Get the twitter settings for the current user
+var userSettings = loggedUser.GetAccountSettings();
+```
