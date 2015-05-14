@@ -7,3 +7,4 @@
 * [[Authentication]]
 * [[Logged User]]
 * [[Tweets]]
+* [[Account Settings]]
