@@ -8,3 +8,5 @@ Home Page that should list others (summary)
 ## Let's code
 * [[Authentication]]
 * [[Logged User]]
+* [[Tweet]]
+* [[Account Settings]]
