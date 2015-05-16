@@ -7,6 +7,5 @@
 * [[Authentication]]
 * [[Logged User]]
 * [[Account Settings]]
-
 * [[Tweets]]
 * [[Twitter Lists]]
