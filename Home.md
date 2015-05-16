@@ -1,5 +1,3 @@
-Home Page that should list others (summary)
-
 ## Getting Started
 * [[Introduction]]
 * [[Basics]]
@@ -8,6 +6,6 @@ Home Page that should list others (summary)
 ## Let's code
 * [[Authentication]]
 * [[Logged User]]
-* [[Tweets]]
 * [[Account Settings]]
+* [[Tweets]]
 * [[Twitter Lists]]
