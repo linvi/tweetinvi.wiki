@@ -6,6 +6,6 @@
 ## Let's code
 * [[Authentication]]
 * [[Logged User]]
-* [[Tweets]]
 * [[Account Settings]]
+* [[Tweets]]
 * [[Twitter Lists]]
