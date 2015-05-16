@@ -1,2 +1,31 @@
 ## Overview
-Lists in Twitter are tweet aggregated tweet feeds.
+`Lists` in Twitter could have been called feeds. A `List` is an aggregation of multiple users timelines.
+Lists can be either public or private. When a list is public, other users can subscribe and see the tweets from your list.
+
+
+## Let's code
+
+#### Create a List
+To begin working with lists, let's create our first list.
+``` C#
+var list = TweetList.CreateList("<name>", PrivacyMode.Public, "<description>");
+```
+
+#### Retrieve an existing List
+Contrary to other objects in Twitter, lists can be retrieved in 2 different ways.
+* Lists can be retrieved from their unique Identifier (`Id`)
+* Lists can also be retrieved by specifying the name (`Slug`) and the owner (`User`) of the list.
+
+``` C#
+// From the List Identifier (*long*)
+var list = TweetList.GetExistingList(<list_id>);
+```
+
+#### Add a user timeline to the List
+``` C#
+// You can add users to a list by specifying their id, screen name or by giving an `User` object.
+var success = list.AddMember(<user,id,screenName>);
+
+// Here is the static way to add a member to a list
+var success = TweetList.AddMemberToList(<list,id>, <user,id,screenName>);
+```
