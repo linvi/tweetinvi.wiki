@@ -11,14 +11,19 @@ To begin working with lists, let's create our first list.
 var list = TweetList.CreateList("<name>", PrivacyMode.Public, "<description>");
 ```
 
-#### Retrieve an existing List
-Contrary to other objects in Twitter, lists can be retrieved in 2 different ways.
+#### List identifiers
+Contrary to other objects in Twitter, lists can be identified in 2 different ways. Each of the solution will be available for the all the different methods related with Twitter `Lists`.
+
 * Lists can be retrieved from their unique Identifier (`Id`)
 * Lists can also be retrieved by specifying the name (`Slug`) and the owner (`User`) of the list.
 
+#### Get a List
 ``` C#
 // From the List Identifier (*long*)
 var list = TweetList.GetExistingList(<list_id>);
+
+// From the Slug and Owner
+var list = TweetList.GetExistingList("<list_name>", <owner,id,screenName>);
 ```
 
 #### Add a user timeline to the List
@@ -27,5 +32,5 @@ var list = TweetList.GetExistingList(<list_id>);
 var success = list.AddMember(<user,id,screenName>);
 
 // Here is the static way to add a member to a list
-var success = TweetList.AddMemberToList(<list,id>, <user,id,screenName>);
+var success = TweetList.AddMemberToList(<list,id,slug+owner>, <user,id,screenName>);
 ```
