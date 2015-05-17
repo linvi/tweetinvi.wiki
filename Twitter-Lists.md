@@ -39,3 +39,9 @@ var success = list.AddMember(<user,id,screenName>);
 // Here is the static way to add a member to a list
 var success = TweetList.AddMemberToList(<list_identifier>, <user,id,screenName>);
 ```
+
+#### Delete a List
+You can only delete a that the logged user owns.
+``` C#
+var success = TweetList.DestroyList(<list_identifier>);
+````
