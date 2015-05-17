@@ -31,15 +31,6 @@ var list = TweetList.GetExistingList("<list_name>", <owner,id,screenName>);
 var list = TweetList.GetExistingList(<list_object>);
 ```
 
-#### Add a User Timeline to the List
-``` C#
-// You can add users to a list by specifying their id, screen name or by giving an `User` object.
-var success = list.AddMember(<user,id,screenName>);
-
-// Here is the static way to add a member to a list
-var success = TweetList.AddMemberToList(<list_identifier>, <user,id,screenName>);
-```
-
 #### Delete a List
 You can only delete a that the logged user owns.
 ``` C#
