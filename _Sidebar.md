@@ -9,4 +9,4 @@
 * [[Account Settings]]
 * [[Tweets]]
 * [[Twitter Lists]]
- * [[Members|Twitter Lists - Members]]
+ * [[Members|Twitter Lists : Members]]
