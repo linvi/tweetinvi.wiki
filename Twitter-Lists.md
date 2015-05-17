@@ -43,5 +43,9 @@ var success = TweetList.AddMemberToList(<list_identifier>, <user,id,screenName>)
 #### Delete a List
 You can only delete a that the logged user owns.
 ``` C#
+// Delete from the List object
+var success = list.Destroy();
+
+// Delete from TweetList
 var success = TweetList.DestroyList(<list_identifier>);
 ````
