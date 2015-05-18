@@ -42,4 +42,4 @@ var success = TweetList.DestroyList(<list_identifier>);
 ````
 
 ## Additional Features
-* [[Members|Twitter Lists - Members]]
+* [[Members|Twitter Lists : Members]]
