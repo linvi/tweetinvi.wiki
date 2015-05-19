@@ -14,5 +14,19 @@ var success = TweetList.AddMemberToList(<list_identifier>, <user_identifier>);
 
 When adding multiple members the return is of type [[MultiRequestsResult]].
 ``` c#
+var multiRequestResult = TweetList.AddMultipleMembersToList(<list_identifier>, Enumerable<user_identifiers>);
+```
+
+#### Remove Members from a List
+``` C#
+// You can remove users from a list by specifying their id, screen name or by giving an `User` object.
+var success = list.RemoveMember(<user_identifier>);
+
+// Here is the static way to add a member to a list
+var success = TweetList.RemoveMemberToList(<list_identifier>, <user_identifier>);
+```
+
+When removing multiple members the return is of type [[MultiRequestsResult]].
+``` c#
 var multiRequestResult = TweetList.RemoveMultipleMembersFromList(<list_identifier>, Enumerable<user_identifiers>);
 ```
