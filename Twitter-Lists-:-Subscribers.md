@@ -22,7 +22,7 @@ var success = loggedUser.SubsribeToList(list);
 #### UnSubscribe Logged User from List
 This is the exact same concept as the subscribe operations.
 ``` c#
-// From LoggedUser object
+// LoggedUser instance
 var success = lu.UnSubscribeFromList(list);
 
 // Static TweetList : Currently Logged in User
