@@ -11,3 +11,5 @@ var success = list.AddMember(<user,id,screenName>);
 // Here is the static way to add a member to a list
 var success = TweetList.AddMemberToList(<list_identifier>, <user,id,screenName>);
 ```
+
+When adding multiple members the result is MultiRequestsResult.
