@@ -19,6 +19,12 @@ To subscribe to a List, a user needs to be logged in. As a result, only `LoggedU
 // LoggedUser instance
 var success = loggedUser.SubsribeToList(list);
 
+// Twitter List instance : Using the currently logged in user
+var success = list.SubscribeLoggedUserToList();
+
+// Twitter List instance : Using the LoggedUser parameter
+var success = list.SubscribeLoggedUserToList(<loggedUser>);
+
 // Static TweetList : Using the currently logged in user
 var success = TweetList.SubsribeToList(list);
 
@@ -30,6 +36,12 @@ This is the exact same concept as the subscribe operations.
 ``` c#
 // LoggedUser instance
 var success = lu.UnSubscribeFromList(list);
+
+// Twitter List instance : Using the currently logged in user
+var success = list.UnSubscribeLoggedUserFromList();
+
+// Twitter List instance : Using the LoggedUser parameter
+var success = list.UnSubscribeLoggedUserFromList(<loggedUser>);
 
 // Static TweetList : Using the currently logged in user
 var success = TweetList.UnSubscribeLoggedUserFromList(list);
