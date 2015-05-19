@@ -22,7 +22,7 @@ var multiRequestResult = TweetList.AddMultipleMembersToList(<list_identifier>, E
 // You can remove users from a list by specifying their id, screen name or by giving an `User` object.
 var success = list.RemoveMember(<user_identifier>);
 
-// Here is the static way to add a member to a list
+// Here is the static way to remove a member from a list
 var success = TweetList.RemoveMemberToList(<list_identifier>, <user_identifier>);
 ```
 
