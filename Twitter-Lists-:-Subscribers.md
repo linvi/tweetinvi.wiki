@@ -24,4 +24,10 @@ This is the exact same concept as the subscribe operations.
 ``` c#
 // From LoggedUser object
 var success = lu.UnSubscribeFromList(list);
+
+// Static TweetList : Currently Logged in User
+var success = TweetList.UnSubscribeLoggedUserFromList(list);
+
+// Static TweetList : Specified LoggedUser
+var success = TweetList.UnSubscribeLoggedUserFromList(list, <loggedUser>);
 ```
