@@ -16,6 +16,12 @@ var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNum
 To subscribe to a List, a user needs to be logged in. As a result, only `LoggedUsers` can subscribe to a List.
 
 ``` C#
+// From LoggedUser object
+var success = loggedUser.SubsribeToList(list);
 ```
-#### UnSubscribe Logged User to List
-Same as subscribe, you ca
+#### UnSubscribe Logged User from List
+This is the exact same concept as the subscribe operations.
+``` c#
+// From LoggedUser object
+var success = lu.UnSubscribeFromList(list);
+```
