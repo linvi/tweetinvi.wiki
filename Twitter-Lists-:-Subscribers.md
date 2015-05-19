@@ -5,10 +5,10 @@ Twitter Lists can be used by other Users if their privacy mode is set to Public.
 #### Get User Subscriptions
 
 ``` C#
-// From a User Object
+// User instance
 var lists = user.GetListsSubscriptions(<maximumNumberOfListsToRetrieve>);
 
-// From static TweetList
+// Static TweetList
 var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
 ```
 
@@ -16,8 +16,14 @@ var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNum
 To subscribe to a List, a user needs to be logged in. As a result, only `LoggedUsers` can subscribe to a List.
 
 ``` C#
-// From LoggedUser object
+// LoggedUser instance
 var success = loggedUser.SubsribeToList(list);
+
+// Static TweetList : Using the currently logged in user
+var success = TweetList.SubsribeToList(list);
+
+// Static TweetList : Using the LoggedUser parameter
+var success = TweetList.SubsribeToList(list, <loggedUser>);
 ```
 #### UnSubscribe Logged User from List
 This is the exact same concept as the subscribe operations.
@@ -25,9 +31,9 @@ This is the exact same concept as the subscribe operations.
 // LoggedUser instance
 var success = lu.UnSubscribeFromList(list);
 
-// Static TweetList : Currently Logged in User
+// Static TweetList : Using the currently logged in user
 var success = TweetList.UnSubscribeLoggedUserFromList(list);
 
-// Static TweetList : Specified LoggedUser
+// Static TweetList : Using the LoggedUser parameter
 var success = TweetList.UnSubscribeLoggedUserFromList(list, <loggedUser>);
 ```
