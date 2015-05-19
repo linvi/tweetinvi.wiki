@@ -5,6 +5,11 @@ Twitter Lists can be used by other Users if their privacy mode is set to Public.
 #### Get User Subscriptions
 
 ``` C#
+// From a User Object
+var lists = user.GetListsSubscriptions(<maximumNumberOfListsToRetrieve>);
+
+// From static TweetList
+var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
 ```
 
 #### Subscribe Logged User to List
