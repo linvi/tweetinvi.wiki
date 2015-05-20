@@ -26,6 +26,12 @@ When adding multiple members the return is of type [[MultiRequestsResult]].
 var multiRequestResult = TweetList.AddMultipleMembersToList(<list_identifier>, Enumerable<user_identifiers>);
 ```
 
+#### Check Membership
+You can check if a user is a member of a list.
+``` c#
+var isMember = list.CheckUserMembership(<user_identifier>);
+var isMember = TwitterList.CheckIfUserIsAListSubscriber(<list_identifier>, <user_identifier>);
+```
 #### Remove Members from a List
 ``` C#
 // You can remove users from a list by specifying their id, screen name or by giving an `User` object.
