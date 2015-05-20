@@ -9,26 +9,26 @@ Contrary to other objects in Twitter, lists can be identified in 2 different way
 
 * Lists can be retrieved from their unique Identifier (`Id`).
 * Lists can also be retrieved by specifying the name (`Slug`) and the owner (`User`) of the list.
-* A `TweetList` object itself.
+* A `TwitterList` object itself.
 
 #### Create a List
 To begin working with lists, let's create our first list.
 ``` C#
-var list = TweetList.CreateList("<name>", PrivacyMode.Public, "<description>");
+var list = TwitterList.CreateList("<name>", PrivacyMode.Public, "<description>");
 ```
 
 #### Get a List
-As mentioned just above we can get a List from its `Id`, `Slug+Owner` or from a `TweetList Identifier`.
+As mentioned just above we can get a List from its `Id`, `Slug+Owner` or from a `TwitterListIdentifier`.
 
 ``` C#
 // From the List Identifier (*long*)
-var list = TweetList.GetExistingList(<list_id>);
+var list = TwitterList.GetExistingList(<list_id>);
 
 // From the Slug and Owner
-var list = TweetList.GetExistingList("<list_name>", <owner,id,screenName>);
+var list = TwitterList.GetExistingList("<list_name>", <owner,id,screenName>);
 
 // From an existing object (usually not populated)
-var list = TweetList.GetExistingList(<list_object>);
+var list = TwitterList.GetExistingList(<list_object>);
 ```
 
 #### Delete a List
@@ -37,8 +37,8 @@ You can only delete a that the logged user owns.
 // Delete from the List object
 var success = list.Destroy();
 
-// Delete from TweetList
-var success = TweetList.DestroyList(<list_identifier>);
+// Delete from TwitterList
+var success = TwitterList.DestroyList(<list_identifier>);
 ````
 
 ## Additional Features
