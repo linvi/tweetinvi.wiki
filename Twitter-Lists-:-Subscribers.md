@@ -8,14 +8,17 @@ Users can follow other user's [[Twitter Lists]] if their privacy mode is set to 
 // User instance
 var lists = user.GetListsSubscriptions(<maximumNumberOfListsToRetrieve>);
 
-// Static TweetList
-var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
+// Static TwitterList
+var lists = TwitterList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
 ```
 
 #### Check List Subscriptions
 You can check if a user has subscribed to a List
 ``` c#
+// List instance
 var isSubscribed = list.CheckUserSubscription(<user_identifier>);
+
+// Static TwitterList
 var isSubscribed = TwitterList.CheckIfUserIsAListMember(<list_identifier>, <user_identifier>);
 ```
 #### Subscribe Logged User to List
@@ -31,11 +34,11 @@ var success = list.SubscribeLoggedUserToList();
 // Twitter List instance : Using the LoggedUser parameter
 var success = list.SubscribeLoggedUserToList(<loggedUser>);
 
-// Static TweetList : Using the currently logged in user
-var success = TweetList.SubsribeToList(list);
+// Static TwitterList: Using the currently logged in user
+var success = TwitterList.SubsribeToList(list);
 
-// Static TweetList : Using the LoggedUser parameter
-var success = TweetList.SubsribeToList(list, <loggedUser>);
+// Static TwitterList: Using the LoggedUser parameter
+var success = TwitterList.SubsribeToList(list, <loggedUser>);
 ```
 #### UnSubscribe Logged User from List
 This is the exact same concept as the subscribe operations.
@@ -49,9 +52,9 @@ var success = list.UnSubscribeLoggedUserFromList();
 // Twitter List instance : Using the LoggedUser parameter
 var success = list.UnSubscribeLoggedUserFromList(<loggedUser>);
 
-// Static TweetList : Using the currently logged in user
-var success = TweetList.UnSubscribeLoggedUserFromList(list);
+// Static TwitterList: Using the currently logged in user
+var success = TwitterList.UnSubscribeLoggedUserFromList(list);
 
-// Static TweetList : Using the LoggedUser parameter
-var success = TweetList.UnSubscribeLoggedUserFromList(list, <loggedUser>);
+// Static TwitterList: Using the LoggedUser parameter
+var success = TwitterList.UnSubscribeLoggedUserFromList(list, <loggedUser>);
 ```
