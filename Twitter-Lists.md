@@ -3,7 +3,7 @@
 Lists can be either public or private. When a list is public, other users can subscribe and see the tweets from your list.
 
 
-## Let's code
+## Manage Lists
 #### List identifiers
 Contrary to other objects in Twitter, lists can be identified in 2 different ways. In Tweetinvi you will be able to use either of the following objects to as `<list_identifier>`.
 
@@ -31,6 +31,9 @@ var list = TwitterList.GetExistingList("<list_name>", <owner,id,screenName>);
 var list = TwitterList.GetExistingList(<list_object>);
 ```
 
+#### Update a List
+// TODO : Linvi
+
 #### Delete a List
 You can only delete a that the logged user owns.
 ``` C#
@@ -40,6 +43,10 @@ var success = list.Destroy();
 // Delete from TwitterList
 var success = TwitterList.DestroyList(<list_identifier>);
 ````
+
+## Get Tweets from a List
+
+// TODO : Linvi
 
 ## Additional Features
 * [[Members|Twitter Lists : Members]]
