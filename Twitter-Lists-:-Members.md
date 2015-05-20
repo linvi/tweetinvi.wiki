@@ -23,7 +23,7 @@ var success = TwitterList.AddMemberToList(<list_identifier>, <user_identifier>);
 
 When adding multiple members the return is of type [[MultiRequestsResult]].
 ``` c#
-var multiRequestResult = TweetList.AddMultipleMembersToList(<list_identifier>, Enumerable<user_identifiers>);
+var multiRequestResult = TwitterList.AddMultipleMembersToList(<list_identifier>, Enumerable<user_identifiers>);
 ```
 
 #### Check Membership
