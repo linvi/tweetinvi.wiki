@@ -12,6 +12,12 @@ var lists = user.GetListsSubscriptions(<maximumNumberOfListsToRetrieve>);
 var lists = TweetList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
 ```
 
+#### Check List Subscriptions
+You can check if a user has subscribed to a List
+``` c#
+var isSubscribed = list.CheckUserSubscription(<user_identifier>);
+var isSubscribed = TwitterList.CheckIfUserIsAListMember(<list_identifier>, <user_identifier>);
+```
 #### Subscribe Logged User to List
 To subscribe to a List, a user needs to be logged in. As a result, only `LoggedUsers` can subscribe to a List.
 
