@@ -32,7 +32,7 @@ var list = TwitterList.GetExistingList(<list_object>);
 ```
 
 #### Update a List
-// TODO : Linvi
+`// throw new NotImplementedException();`
 
 #### Delete a List
 You can only delete a that the logged user owns.
@@ -46,7 +46,7 @@ var success = TwitterList.DestroyList(<list_identifier>);
 
 ## Get Tweets from a List
 
-// TODO : Linvi
+`// throw new NotImplementedException();`
 
 ## Additional Features
 * [[Members|Twitter Lists : Members]]
