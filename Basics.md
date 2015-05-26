@@ -1,4 +1,4 @@
-## Before you start - Important
+## Before you start #Important
 Please verify that the time of your machine is correctly setup (both the time and the region).
 
 Twitter verifies the DateTime issued when performing a request. If the DateTime is not the same as their servers, all WebRequests to the API will result in a 401 status code (UnAuthorized). When a 401 exception is received, Tweetinvi will either throw the Exception or return _null_ to all your operations.
