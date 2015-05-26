@@ -32,20 +32,34 @@ var list = TwitterList.GetExistingList(<list_object>);
 ```
 
 #### Update a List
-`// throw new NotImplementedException();`
+You can also modify some details of a TwitterList.
+
+``` C#
+var updateParameter = new TwitterListUpdateParameters()
+{
+    Name = "<new_name>",
+    Description = "<new_description>",
+    PrivacyMode = PrivacyMode.Public
+};
+
+// From a List object
+var success = list.Update(updateParameter);
+
+// From Static TwitterList
+var success = TwitterList.UpdateList(list, updateParameter);
+```
 
 #### Delete a List
 You can only delete a that the logged user owns.
 ``` C#
-// Delete from the List object
+// From a List object
 var success = list.Destroy();
 
-// Delete from TwitterList
+// From Static TwitterList
 var success = TwitterList.DestroyList(<list_identifier>);
 ````
 
 ## Get Tweets from a List
-
 `// throw new NotImplementedException();`
 
 ## Additional Features
