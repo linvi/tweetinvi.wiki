@@ -9,7 +9,7 @@ Users can follow other user's [[Twitter Lists]] if their privacy mode is set to 
 var lists = user.GetListsSubscriptions(<maximumNumberOfListsToRetrieve>);
 
 // Static TwitterList
-var lists = TwitterList.GetUserListSubscriptions(<user,id,screenName>, <maximumNumberOfListsToRetrieve>);
+var lists = TwitterList.GetUserListSubscriptions(<user_identifier>, <maximumNumberOfListsToRetrieve>);
 ```
 
 #### Check List Subscriptions
