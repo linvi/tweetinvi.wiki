@@ -73,7 +73,7 @@ var tweets = TwitterList.GetTweetsFromList();
 
 You can specify optional parameters to retrieve tweets from a list.
 ``` c#
-var getTweetsParameter = new GetTweetsFromListParameters()
+var getTweetsParameters = new GetTweetsFromListParameters()
 {
     MaximumNumberOfTweetsToRetrieve = 100,
     IncludeRetweets = true,
@@ -82,7 +82,7 @@ var getTweetsParameter = new GetTweetsFromListParameters()
     MaxId = 487247
 };
 
-var tweets = list.GetTweets(getTweetsParameter);
+var tweets = list.GetTweets(getTweetsParameters);
 ```
 
 ## Additional Features
