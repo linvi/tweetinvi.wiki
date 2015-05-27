@@ -60,7 +60,30 @@ var success = TwitterList.DestroyList(<list_identifier>);
 ````
 
 ## Get Tweets from a List
-`// throw new NotImplementedException();`
+This method can be accessed from a List object or the static class TwitterList.
+
+
+``` c#
+// From a list object
+var tweets = list.GetTweets();
+
+// From static TwitterList
+var tweets = TwitterList.GetTweetsFromList();
+```
+
+You can specify optional parameters to retrieve tweets from a list.
+``` c#
+var getTweetsParameter = new GetTweetsFromListParameters()
+{
+    MaximumNumberOfTweetsToRetrieve = 100,
+    IncludeRetweets = true,
+    IncludeEntities = true,
+    SinceId = 1784,
+    MaxId = 487247
+};
+
+var tweets = list.GetTweets(getTweetsParameter);
+```
 
 ## Additional Features
 * [[Members|Twitter Lists : Members]]
