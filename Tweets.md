@@ -3,6 +3,14 @@ Tweets are 140 characters text messages that can contain various information ent
 
 ## Let's code
 Lets start by publishing a simple tweet...
-``` C#
-var tweet = Tweet.PublishTweet("I love Tweetinvi!");
+``` c#
+var firstTweet = Tweet.PublishTweet("I love Tweetinvi!");
+```
+
+Now let's publish a reply to the first tweet.
+``` c#
+var reply = Tweet.CreateTweet("Tweetinvi loves you back!");
+
+// If the operation is a success, the reply object is updated
+var success = firstTweet.PublishReply(reply);
 ```
