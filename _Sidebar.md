@@ -6,8 +6,10 @@
 ## Let's code
 * [[Authentication]]
 * [[Logged User]]
-* [[Account Settings]]
 * [[Tweets]]
+
+## Go further
+* [[Account Settings]]
 * [[Twitter Lists]]
  * [[Members|Twitter Lists : Members]]
  * [[Subscribers|Twitter Lists : Subscribers]]
