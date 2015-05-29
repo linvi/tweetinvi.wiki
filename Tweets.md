@@ -1,7 +1,7 @@
 ## Overview
 Tweets are 140 characters text messages that can contain various information entities like HashTags, Locations, Images, Videos, URLs.
 
-**PLEASE NOTE THAT TWEET PUBLICATION WILL BE IMPROVED IN TWEETINVI 0.9.9.0**
+**PLEASE NOTE THAT TWEET PUBLICATION WILL BE IMPROVED IN VERSION 0.9.9.0**
 
 ## Let's code
 Lets start by publishing a simple tweet...
