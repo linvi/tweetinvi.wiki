@@ -48,11 +48,15 @@ var success = tweet.Publish();
 ## Before publishing
 Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
 
-To simplify your life, Tweetinvi has added a `Length` property to the ITweet interface.
+To simplify your life, Tweetinvi has implemented an extension method to the String class as well as a `Length` property to the ITweet interface and you can 
 
 ``` c#
+// From a Tweet
 var tweet = Tweet.CreateTweet("I love https://github.com/linvi/tweetinvi");
 var twitterLength = tweet.Length;
+
+// From a string (the extension namespace is 'Tweetinvi.Core.Extensions')
+var twitterLength = "I love https://github.com/linvi/tweetinvi".TweetLength();
 ```
 
 ## Delete a Tweet
