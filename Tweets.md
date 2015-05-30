@@ -10,7 +10,13 @@ Please note that instead of a <tweet_identifier> you can use either a (long) twe
 ### Publish Tweets
 Lets start by publishing a simple tweet...
 ``` c#
+// *** In a single call ***
 var firstTweet = Tweet.PublishTweet("I love Tweetinvi!");
+
+// *** In 2 steps ***
+var firstTweet = Tweet.CreateTweet("I love Tweetinvi!");
+// If the Publish method succeed the tweet is hydrated with the data return by Twitter.
+var success = firstTweet.Publish();
 ```
 
 Now let's publish a reply to the first tweet.
