@@ -4,6 +4,10 @@ Tweets are 140 characters text messages that can contain various information ent
 **PLEASE NOTE THAT TWEET PUBLICATION WILL BE IMPROVED IN VERSION 0.9.9.0**
 
 ## Let's code
+
+Please note that instead of a <tweet_identifier> you can use either a (long) tweet_id, an ITweet or an ITweetDTO.
+
+### Publish Tweets
 Lets start by publishing a simple tweet...
 ``` c#
 var firstTweet = Tweet.PublishTweet("I love Tweetinvi!");
@@ -15,4 +19,53 @@ var reply = Tweet.CreateTweet("Tweetinvi loves you back!");
 
 // If the operation is a success, the reply object is updated
 var success = firstTweet.PublishReply(reply);
+```
+
+If you want to add some geo localization information use the appropriate method.
+``` c#
+var tweet = Tweet.CreateTweet(text);
+
+var coordinates = new Coordinates(longitude, latitude);
+var success = tweet.PublishWithGeo(coordinates); 
+``` 
+
+## Publish a tweet with media
+
+Twitter allows developer to send images and videos within Tweets. Tweets have an `AddMedia` method that allow developers to simply add a byte[] as a media of the tweet.
+
+``` c#
+byte[] file1 = File.ReadAllBytes(filePath);
+byte[] file2 = File.ReadAllBytes(filePath);
+
+var tweet = Tweet.CreateTweet("hello");
+
+tweet.AddMedia(file1);
+tweet.AddMedia(file2);
+
+var success = tweet.Publish();
+```
+
+## Before publishing
+Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
+
+To simplify your life, Tweetinvi has added a `Length` property to the ITweet interface.
+
+``` c#
+var tweet = Tweet.CreateTweet("I love https://github.com/linvi/tweetinvi");
+var twitterLength = tweet.Length;
+```
+
+## Delete a Tweet
+``` c#
+var success = Tweet.DestroyTweet(<tweet_identifier>);
+```
+
+## Favorite a Tweet
+``` c#
+var success = Tweet.FavoriteTweet(<tweet_identifier>);
+```
+
+## OEmbed Tweet
+``` c#
+var oembedTweet = Tweet.GenerateOEmbedTweet(<tweet_identifier>);
 ```
