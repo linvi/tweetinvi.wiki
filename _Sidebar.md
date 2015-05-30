@@ -8,6 +8,7 @@
 * [[Logged User]]
 * [[Tweets]]
 * [[Users]]
+* [[Timelines]]
 
 ## Go further
 * [[Account Settings]]
