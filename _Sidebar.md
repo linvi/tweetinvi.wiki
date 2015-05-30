@@ -9,6 +9,9 @@
 * [[Tweets]]
 * [[Users]]
 * [[Timelines]]
+* [[Private Messages]]
+* [[Search]]
+* [[Rate Limits]]
 
 ## Go further
 * [[Account Settings]]
