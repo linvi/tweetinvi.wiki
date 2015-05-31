@@ -9,6 +9,7 @@
 * [[Tweets]]
 * [[Users]]
 * [[Timelines]]
+* [[Friendships]]
 * [[Private Messages]]
 * [[Search]]
 * [[Rate Limits]]
