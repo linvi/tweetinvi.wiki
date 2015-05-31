@@ -65,6 +65,11 @@ var twitterLength = tweet.Length;
 var twitterLength = "I love https://github.com/linvi/tweetinvi".TweetLength();
 ```
 
+## Publish a Retweet
+``` c#
+var retweet = Tweet.PublishRetweet(<tweet_identifier>);
+```
+
 ## Delete a Tweet
 ``` c#
 var success = Tweet.DestroyTweet(<tweet_identifier>);
