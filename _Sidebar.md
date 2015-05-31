@@ -11,7 +11,7 @@
 * [[Timelines]]
 * [[Friendships]]
 * [[Private Messages]]
-* [[Search]]
+* [[Searches]]
 * [[Rate Limits]]
 
 ## Go further
