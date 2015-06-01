@@ -20,4 +20,4 @@ var userIdentifier = new UserIdentifier("<user_screen_name>");
 ```
 
 ## Go further
-* [[Manage Friendships|Friendships]]
+* [[Friendships (followers/following...)|Friendships]]
