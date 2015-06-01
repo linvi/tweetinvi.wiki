@@ -6,4 +6,4 @@ Yet, to simplify your life we have created the `TwitterAccessor` class. This wil
 Let's see how this works!
 
 ## Let's code
-<TO BE COMPLETED>
+**TO BE CONTINUED**
