@@ -10,7 +10,7 @@
 * [[Users]]
  * [[Friendships]]
 * [[Timelines]]
-* [[Private Messages]]
+* [[Private Messages|Messages]]
 * [[Searches]]
 * [[Rate Limits]]
 
