@@ -49,5 +49,5 @@ do
     var followerIds = GetFollowerIds("<user_screen_name>", nextCursor, out nextCursor);
     // Your method to process the follower ids : ProcessFollowerIds(followerIds);
 } 
-while (nextCursor != -1);
+while (nextCursor != -1 && nextCursor != 0);
 ```
