@@ -32,6 +32,6 @@ var followerIds = User.GetFollowerIds(<user_identifier>, Int32.MaxValue);
 
 #### Twitter Accessor : "Divide to conquer!"
 
-This solution is more complex as it has not yet been implemented in Tweetinvi. We will need to use the appropriate tools to execute Cursor [[Custom Queries]].
+This solution is more complex as it has not yet been implemented in Tweetinvi. We will need to use the appropriate tools to execute a cursor [[Custom Queries]].
 
 [[Get All Followers Code]]
