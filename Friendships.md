@@ -1,3 +1,6 @@
+## Overview
+From a user account perspective another user can either be a *follower*, a person you follow or *following* and finally if both ends follow each other they are called *friends*.
+
 ## Get Followers
 
 **Rate Limit Considerations**
