@@ -1,10 +1,10 @@
 ## Overview
 Timelines is at the core of Twitter. They are a collection of tweets that are based on a user. At the current time you can access 4 types of Timelines.
 
-* Home Timeline : Tweets displayed in the authenticated user timeline.
-* User Timeline : Tweets displayed in a user timeline.
-* Mention Timeline : Returns the most recent mentions (tweets containing a users’s @screen_name) for the authenticated user.
-* Retweets of Tweet Timeline : Returns the most recent tweets authored by the authenticating user that have been retweeted by others.
+* [Home Timeline](#home-timeline) : Tweets displayed in the authenticated user timeline.
+* [User Timeline](#user-timeline) : Tweets displayed in a user timeline.
+* [Mention Timeline](#mention-timeline) : Returns the most recent mentions (tweets containing a users’s @screen_name) for the authenticated user.
+* [Retweets of Tweet Timeline](#retweets-of-me-timeline) : Returns the most recent tweets authored by the authenticating user that have been retweeted by others.
 
 Each of this Timeline can be invoked simply using `Timeline.Get...Timeline();`. Additionally each of these methods have their own specific Parameters class that can be used to have more control over the request you want to perform.
 
