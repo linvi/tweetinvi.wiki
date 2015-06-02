@@ -1,8 +1,8 @@
 ## Overview
 From a user account perspective another user can either be a *follower* or a person that you you follow also described as *friend*.
 
-* [Get Followers](#Get Followers)
-* [Get Friends](#Get Friends)
+* [Get Followers](#get-followers)
+* [Get Friends](#get-friends)
 
 ## Get Followers
 
