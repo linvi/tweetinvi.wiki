@@ -3,6 +3,9 @@ Twitter gives the ability to developers to search for Tweets and Users. Though y
 
 This restriction is quite significant for researchers who will probably consider this sample too limited. In such cases you will need to consider using the streams, especially the SampleStream and FilteredStream.
 
+* [Tweet Searches](#tweet-searches)
+* [User Searches](#user-searches)
+
 ## Tweet Searches
 In order to create a search please read carefully how to format your search query in the [Twitter documentation](https://dev.twitter.com/rest/public/search).
 
