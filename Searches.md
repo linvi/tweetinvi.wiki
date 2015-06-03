@@ -38,3 +38,10 @@ Twitter gives less control over User searches and they are therefore quite simpl
 ``` c#
 var users = Search.SearchUsers("<user_search>");
 ```
+
+User Searches uses pages to iterate over the search result.
+
+``` c#
+// Get users of page number 2
+var users = Search.SearchUsers("user_name", page : 2);
+```
