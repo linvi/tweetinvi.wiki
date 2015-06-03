@@ -5,6 +5,9 @@ Each token is limited to access Twitter resources. For example a token can perfo
 
 Therefore it is critical for developers to understand how to manage RateLimits. This topic is so important that Tweetinvi provides powerful tools to manage RateLimits.
 
+* [Automatic RateLimit Handling](#Automatic-RateLimit-Handling)
+* [RateLimit Tracking](#RateLimit-Tracking)
+
 ## Let's code
 First thing to note is that Tweetinvi does NOT handle RateLimits for you by default. It means that if a query fails Tweetinvi will either throw a TwitterException or return null to your request ([[click for more details on exception handling|Exception Handling]]).
 
