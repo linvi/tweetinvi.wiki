@@ -7,6 +7,7 @@ Therefore it is critical for developers to understand how to manage RateLimits. 
 
 * [Automatic RateLimit Handling](#automatic-ratelimit-handling)
 * [RateLimit Tracking](#ratelimit-tracking)
+* [Manual Handling](#manual-handling)
 
 ## Let's code
 First thing to note is that Tweetinvi does NOT handle RateLimits for you by default. It means that if a query fails Tweetinvi will either throw a TwitterException or return null to your request ([[click for more details on exception handling|Exception Handling]]).
@@ -65,4 +66,64 @@ TweetinviEvents.QueryBeforeExecute += (sender, args) =>
         // Strategy #4 : Implement yours!
     }
 };
+```
+
+### Manual Handling
+Before we even start looking into a manual solution for RateLimit handling I would like to make clear that this solution is **NOT recommended**. RateLimits are complicated enough as is, I have to advise developers to avoid managing them manually.
+
+Firstly we want to disable any RateLimit handling system.
+
+``` c#
+// Default value of the RateLimit Tracker
+RateLimit.RateLimitTrackerOption = RateLimitTrackerOptions.None;
+```
+
+#### Tools
+Here are some useful methods that you can use to simplify your life with RateLimits.
+
+``` c#
+// Get RateLimits from credentials
+var rateLimits = RateLimit.GetCurrentCredentialsRateLimits();
+var rateLimits = RateLimit.GetCredentialsRateLimits(credentials);
+
+// When you have a rateLimits object you can get the value of the RateLimit you want to verify
+var userLookupLimits = rateLimits.UsersLookupLimit;
+
+// Instead of having to identify the correct RateLimit, you can use GetQueryRateLimit
+var queryRateLimits = RateLimit.GetQueryRateLimit("https://my_super_query");
+
+// Finally you can easily wait for query rate limits to be available
+RateLimit.AwaitForQueryRateLimit(queryRateLimits);
+RateLimit.AwaitForQueryRateLimit("https://my_super_query");
+```
+
+#### Manual Handling Tutorial
+Managing RateLimits means managing Exceptions to detect RateLimits issues. Therefore we will need to disable the ExceptionHandler.
+
+``` c#
+ExceptionHandler.SwallowWebExceptions = false;
+```
+
+Doing so will result in making sure that all Twitter operation is safely surround in a WebException try/catch. 
+
+``` c#
+try
+{
+    // Your twitter call; for example lets use GetUser
+    var tweetinvi = User.GetUserFromScreenName("tweetinviapi");
+}
+catch (WebException wex)
+{
+    var statusCode = -1;
+    var wexResponse = wex.Response as HttpWebResponse;
+    if (wexResponse != null)
+    {
+        statusCode = (int)wexResponse.StatusCode;
+    }
+
+    if (statusCode == TweetinviConsts.STATUS_CODE_TOO_MANY_REQUEST)
+    {
+        // The RateLimit is exhausted. Perform your code to manage it!
+    }
+}
 ```
