@@ -8,7 +8,7 @@ Therefore it is critical for developers to understand how to manage RateLimits. 
 **Quick Access:**
 * [Automatic RateLimit Handling](#automatic-ratelimit-handling)
 * [RateLimit Tracking](#ratelimit-tracking)
-* [Manual Handling](#manual-handling)
+* [Manual Handling and Tools](#manual-handling)
 
 **References:**
 * [Rate Limits Description](https://dev.twitter.com/rest/public/rate-limiting)
