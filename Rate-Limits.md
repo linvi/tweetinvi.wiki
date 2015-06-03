@@ -9,6 +9,10 @@ Therefore it is critical for developers to understand how to manage RateLimits. 
 * [RateLimit Tracking](#ratelimit-tracking)
 * [Manual Handling](#manual-handling)
 
+**References:**
+* [Rate Limits Description](https://dev.twitter.com/rest/public/rate-limiting)
+* [Rate Limits per endpoint](https://dev.twitter.com/rest/public/rate-limits)
+
 ## Let's code
 First thing to note is that Tweetinvi does NOT handle RateLimits for you by default. It means that if a query fails Tweetinvi will either throw a TwitterException or return null to your request ([[click for more details on exception handling|Exception Handling]]).
 
