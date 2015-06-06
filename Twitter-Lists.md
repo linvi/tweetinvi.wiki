@@ -2,6 +2,13 @@
 `Lists` in Twitter could have been called feeds. A `List` is an aggregation of multiple users timelines.
 Lists can be either public or private. When a list is public, other users can subscribe and see the tweets from your list.
 
+* [Manage Lists](#manage-lists)
+ * [Create a List](#create-a-list)
+ * [Get a List](#get-a-list)
+ * [Update a List](#update-a-list)
+ * [Delete a List](#delete-a-list)
+* [Get Tweets from a List](#get-tweets-from-a-list)
+* [Additional features](#additional-features)
 
 ## Manage Lists
 #### List identifiers
@@ -61,7 +68,6 @@ var success = TwitterList.DestroyList(<list_identifier>);
 
 ## Get Tweets from a List
 This method can be accessed from a List object or the static class TwitterList.
-
 
 ``` c#
 // From a list object
