@@ -3,6 +3,14 @@ Tweets are 140 characters text messages that can contain various information ent
 
 **PLEASE NOTE THAT TWEET PUBLICATION WILL BE IMPROVED IN VERSION 0.9.9.0**
 
+* [Publish Tweets](#publish-tweets)
+* [Publish Tweets with media](#publish-a-tweet-with-media)
+* [Tweet Length](#tweet-length)
+* [Publish a Retweet](#publish-a-retweet)
+* [Delete Tweets](#delete-a-tweet)
+* [Favorite Tweets](#favorite-a-tweet)
+* [Oembeded Tweets](#oembed-tweet)
+
 ## Let's code
 
 Please note that instead of a <tweet_identifier> you can use either a (long) tweet_id, an ITweet or an ITweetDTO.
@@ -51,7 +59,7 @@ tweet.AddMedia(file2);
 var success = tweet.Publish();
 ```
 
-## Before publishing
+## Tweet Length
 Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
 
 To simplify your life, Tweetinvi has implemented an extension method to the String class as well as a `Length` property to the ITweet interface and you can 
