@@ -3,7 +3,7 @@ From a user account perspective another user can either be a *follower* or a per
 
 * [Get Followers](#get-followers)
 * [Get Friends](#get-friends)
-* [Get Relationship Between Users](#get-relationship)
+* [Get Relationship Between Users](#get-relationship-between-users)
 
 ## Get Followers
 
