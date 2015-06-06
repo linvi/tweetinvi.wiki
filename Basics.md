@@ -1,6 +1,6 @@
 ## Overview
 * [Before you start](#before-you-start---important)
-* [Let's get it started!](#lets-get-it-started)
+* [Let's get it started](#lets-get-it-started)
 
 ## Before you start - [Important]
 Please verify that the time of your machine is correctly setup (both the time and the region).
