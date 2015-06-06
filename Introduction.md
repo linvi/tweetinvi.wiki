@@ -1,5 +1,12 @@
 First of all welcome to Tweetinvi. This documentation will give you a quick tour of the features in Tweetinvi.
 
+* [A Twitter .NET C# library](#a-twitter-net-c-library)
+* [Hello World](#hello-world)
+* [The Tweetinvi Principles](#the-tweetinvi-principles)
+* [Compatibility](#compatibility)
+* [Supported Twitter APIs](#supported-twitter-apis)
+* [Dependencies](#dependencies)
+
 ## A Twitter .NET C# library
 Tweetinvi is a .NET C# library that allow developers to easily and reliably interact with Twitter. It gives you the opportunity to focus on the business logic of your application.
 
@@ -30,7 +37,7 @@ Here are some principles that we consider for everything we do.
 * "_**Easy to Read**_". Tweetinvi allows its users to write fluent code. We regularly ask for non developers to read the code and verify that they can understand what it does without comments.
 * "_**Short to write**_". Developers using Tweetinvi have to be able to perform complex operation with a very small amount of code.
 
-## Compatibilities
+## Compatibility
 
 Tweetinvi is a C# library that can target the **.NET Framework 4.0**.
 
