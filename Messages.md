@@ -1,6 +1,10 @@
 ## Overview
 Private Messages are messages that can be send between 2 users without having to display it publicly on a any `Timeline`. As a result all operation related with Messages will be performed through the authenticated user.
 
+* [Get Messages](#get-messages)
+* [Create Messages](#create-messages)
+* [Destroy Messages](#destroy-messages)
+
 ## Let's code
 ### Get Messages
 
