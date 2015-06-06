@@ -5,6 +5,8 @@ Each token is limited to access Twitter resources. For example a token can perfo
 
 Therefore it is critical for developers to understand how to manage RateLimits. This topic is so important that Tweetinvi provides powerful tools to manage RateLimits.
 
+Please Note that by default Tweetinvi does not handle rate limits as it requires to perform additional WebRequests.
+
 **Quick Access:**
 * [Automatic RateLimit Handling](#automatic-ratelimit-handling)
 * [RateLimit Tracking](#ratelimit-tracking)
