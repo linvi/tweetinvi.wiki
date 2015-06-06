@@ -3,6 +3,13 @@ Twitter execute queries against credentials that are stored as OAuth Tokens. The
 
 It is important to be aware that each query executed against the Twitter REST API or Stream API requires a WebRequest to contain credentials information in the headers.
 
+* [Application Credentials](#application-credentials)
+* [User Credentials](#user-credentials)
+* [Credentials and multi threadings](#credentials-and-multiple-threads)
+* [Let's code](#lets-code)
+* [Application Only Credentials](#application-only-credentials)
+* [Get Credentials from Twitter Website](#get-credentials-from-twitter-website)
+
 The credentials information can be divided into 2, the Application Credentials and the User Credentials.
 
 ### Application Credentials
