@@ -23,8 +23,13 @@ The user credentials contains the 2 following keys:
 
 You can get more information on how to generate user credentials information in [[Authentication]].
 
+## Credentials and multiple threads
+Each thread uses its own set of credentials. When performing a WebRequest from a thread that is not the main thread, the default credentials will be a clone of the `TwitterCredentials.ApplicationCredentials` property.
+
+Using `TwitterCredentials.SetCredentials();` in a thread will not affect the credentials of the other threads.
+
 ## Let's code
-There are 3 ways to use credentials in Tweetinvi.
+There are 3 ways to use credentials in Tweetinvi. 
 
 The most common one is to set up the credentials globally. When setup globally any method invoked by the developer will use these specific credentials (PS: LoggedUser operation is a special case, please read below to know more).
 ``` C#
