@@ -3,6 +3,7 @@ From a user account perspective another user can either be a *follower* or a per
 
 * [Get Followers](#get-followers)
 * [Get Friends](#get-friends)
+* [Get Relationship Between Users](#get-relationship)
 
 ## Get Followers
 
@@ -83,3 +84,10 @@ var friendsIds = user.GetFriendIds(Int32.MaxValue);
 This solution is more complex as it has not yet been implemented in Tweetinvi. We will need to use the appropriate tools to execute a cursor [[Custom Queries]].
 
 [[Get All Friends Code]]
+
+## Get Relationship between Users
+To get the relationship details between 2 members you can use the following code.
+
+``` c#
+var relationshipDetails = Friendship.GetRelationshipDetailsBetween(<user_identifier_1>, <user_identifier_2>);
+```
