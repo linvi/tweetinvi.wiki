@@ -24,9 +24,23 @@ var userDTO = TwitterAccessor.ExecuteGETQuery<IUserDTO>("https://api.twitter.com
 var tweetDTO = TwitterAccessor.ExecutePOSTQuery<ITweetDTO>("https://api.twitter.com/1.1/statuses/update.json?status=hello");
 ```
 
+By default Tweetinvi returns null if a query fails. With the TwitterAccessor, you can use a TryGet to check if a query was successful and if it was get the result.
+
+``` c#
+IUserDTO userDTO;
+var success = TwitterAccessor.TryExecuteGETQuery("my_query", out userDTO);
+```
+
 ### JSON query
 ``` c#
 var userJson = TwitterAccessor.TwitterAccessor.ExecuteJsonGETQuery("https://api.twitter.com/1.1/users/show.json?screen_name=tweetinviapi");
+```
+
+### Boolean query
+What I call a boolean query is a query where you just want to check if the query has been successful.
+
+``` c#
+var success = TwitterAccessor.TryExecuteGETQuery("my_query");
 ```
 
 ### Cursor query
