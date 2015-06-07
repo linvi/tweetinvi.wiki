@@ -1,6 +1,10 @@
 ## Overview
 * [Before you start](#before-you-start---important)
 * [Let's get it started](#lets-get-it-started)
+ * [Configure your credentials](#configure-your-credentials)
+ * [Let's code with statics](#lets-code-with-statics)
+ * [Let's code with objects](#lets-code-with-objects)
+ * [Static References](#static-references)
 
 ## Before you start - [Important]
 Please verify that the time of your machine is correctly setup (both the time and the region).
