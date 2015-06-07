@@ -24,15 +24,27 @@ var userDTO = TwitterAccessor.ExecuteGETQuery<IUserDTO>("https://api.twitter.com
 var tweetDTO = TwitterAccessor.ExecutePOSTQuery<ITweetDTO>("https://api.twitter.com/1.1/statuses/update.json?status=hello");
 ```
 
-### Get json from query
+### JSON query
 ``` c#
 var userJson = TwitterAccessor.TwitterAccessor.ExecuteJsonGETQuery("https://api.twitter.com/1.1/users/show.json?screen_name=tweetinviapi");
 ```
 
-### Execute cursor query
+### Cursor query
 Cursor queries allow developer to access a high number of results by iterating over cursors. For example if a user has more than 5000 followers you will need to use a cursor query to access all the followers of that user.
 
 The library contains the method `ExecuteCursorGETQuery<T1, T2>` which takes 2 types :
 * T1 : DTO type that will be available as a result of the query
-* T2 : A type implementing IBaseCursorQueryDTO that will allow Tweetinvi to access the information it needs to automatically iterate over the results sent by Twitter.
+* T2 : A type implementing IBaseCursorQueryDTO that will allow Tweetinvi to access the information it needs to automatically iterate over the results sent by Twitter. At the current time the following CursorQueryDTO classes exist : `IdsCursorQueryResultDTO`, `UserCursorQueryResultDTO`, `TwitterListCursorQueryResultDTO`. 
 
+[[Learn how to create my own CursorQueryResultDTO|CursorQueryDTO-Custom-implementation]]
+
+``` c#
+var userIds = TwitterAccessor.ExecuteCursorGETQuery<long, IIdsCursorQueryResultDTO>("https://api.twitter.com/1.1/followers/ids.json?screen_name=tweetinviapi");
+```
+
+You can otherwise get the results from `ExecuteCursorGETCursorQueryResult`:
+
+``` c#
+var results = TwitterAccessor.ExecuteCursorGETCursorQueryResult<IIdsCursorQueryResultDTO>("https://api.twitter.com/1.1/followers/ids.json?screen_name=tweetinviapi");
+var userIds = results.SelectMany(x => x.Ids);
+```
