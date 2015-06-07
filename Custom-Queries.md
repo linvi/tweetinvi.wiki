@@ -35,6 +35,15 @@ IUserDTO userDTO;
 var success = TwitterAccessor.TryExecuteGETQuery("my_query", out userDTO);
 ```
 
+#### Returns part of a query result
+Some queries returns more information than you could consider as useful. For example when performing a user search, you want to get a collection of users for your result.
+
+If you encounter such a requirement, you can use `ExecuteGETQueryFromPath` to create DTO's object from the json path.
+
+``` c#
+var userDTOs = ExecuteGETQueryWithPath<IEnumerable<IUserDTO>>("my_query", "users");
+```
+
 ### JSON query
 ``` c#
 var userJson = TwitterAccessor.TwitterAccessor.ExecuteJsonGETQuery("https://api.twitter.com/1.1/users/show.json?screen_name=tweetinviapi");
@@ -65,4 +74,12 @@ You can otherwise get the results from `ExecuteCursorGETCursorQueryResult`:
 ``` c#
 var results = TwitterAccessor.ExecuteCursorGETCursorQueryResult<IIdsCursorQueryResultDTO>("https://api.twitter.com/1.1/followers/ids.json?screen_name=tweetinviapi");
 var userIds = results.SelectMany(x => x.Ids);
+```
+
+## JSON Object from Query
+Tweetinvi gives you the possibility to get a JSON Object from a query. With this object, you will be able to access any json fields available in the string returned from the query.
+
+``` c#
+var jsonObject = TwitterAccessor.GetQueryableJsonObjectFromGETQuery("my_query");
+var fieldValue = jsonObject["field_name"];
 ```
