@@ -5,6 +5,10 @@ Yet, to simplify your life we have created the `TwitterAccessor` class. This wil
 
 Let's see how this works!
 
+* [Simple query](#simple-query)
+* [Json query](#json-query)
+* [Cursor query](#cursor-query)
+
 ## Let's code
 ### Get objects from query
 When performing a query, you can specify a type which should be a DTO (Data Transfer Object). These objects defined in the library have very little to no logic. Their only goal is to convert the result from Twitter into an object.
