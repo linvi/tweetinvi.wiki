@@ -13,7 +13,6 @@
 * [[Timelines]]
 * [[Private Messages|Messages]]
 * [[Searches]]
-
 * [[Streams]]
 
 ## Go further
