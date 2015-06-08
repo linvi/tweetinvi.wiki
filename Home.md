@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [[Basics]]
 * [[Credentials]]
+* [[Rate Limits]]
 
 ## Let's code
 * [[Authentication]]
@@ -12,7 +13,7 @@
 * [[Timelines]]
 * [[Private Messages|Messages]]
 * [[Searches]]
-* [[Rate Limits]]
+
 
 ## Go further
 * [[Custom Queries]]
@@ -22,3 +23,5 @@
  * [[Members|Twitter Lists : Members]]
  * [[Subscribers|Twitter Lists : Subscribers]]
 * [[Upload]]
+* [[Exception Handling]]
+* [[Tweetinvi Events]]
