@@ -2,13 +2,13 @@
 Twitter gives you the possibility to *get* and *set* some of an authenticated user settings.
 
 ## Let's code
-## Get Account Settings
+### Get Account Settings
 ``` C#
 // Get the twitter settings for the authenticated user
 var userSettings = loggedUser.GetAccountSettings();
 ```
 
-## Update Account Settings
+### Update Account Settings
 ``` c#
 var parameter = new AccountSettingsRequestParameters()
 {
