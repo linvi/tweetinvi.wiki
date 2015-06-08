@@ -14,6 +14,7 @@
 * [[Private Messages|Messages]]
 * [[Searches]]
 
+* [[Streams]]
 
 ## Go further
 * [[Custom Queries]]
