@@ -1,6 +1,9 @@
 ## Overview
 Twitter gives you the possibility to *get* and *set* some of an authenticated user settings.
 
+* [Get Account Settings](#get-account-settings)
+* [Update Account Settings](#update-account-settings)
+
 ## Let's code
 ### Get Account Settings
 ``` C#
