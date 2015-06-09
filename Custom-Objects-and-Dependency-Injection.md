@@ -1,5 +1,5 @@
 ## Overview
-Tweetinvi is using Dependency Injection, Inversion of Control and massively uses aggregation instead of inheritance. We use these tools to try to respect the [SOLID](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) principles.
+Tweetinvi is using Dependency Injection, Inversion of Control and aggregation instead of inheritance. We use these tools to try to respect the [SOLID](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29) principles.
 
 But beyond this it means that any developer can easily access any tool available in the library by a simple call to `TweetinviContainer.Resolve<T>()`.
 
