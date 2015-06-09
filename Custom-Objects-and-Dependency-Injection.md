@@ -5,7 +5,8 @@ But beyond this it means that any developer can easily access any tool available
 
 The dependency injection also allows developers to configure which type of concrete object they want to see returned from Tweetinvi methods.
 
-Let's see more with code examples.
+* [Make Tweetinvi use your objects](#make-tweetinvi-use-your-objects)
+* [Use any class from Tweetinvi](#use-any-class-from-tweetinvi)
 
 ## Make Tweetinvi use your objects
 
@@ -35,3 +36,16 @@ TweetinviContainer.BeforeRegistrationComplete += (sender, args) =>
 ```
 
 **IMPORTANT NOTE :** The `TweetinviContainer.BeforeRegistrationComplete` should be defined before invoking any code from the Tweetinvi library.
+
+## Use any class from Tweetinvi
+The TweetinviContainer allows you to reuse any of the class available in Tweetinvi very easily. For example, lets consider you'd like to check if a Tweet respect all the rules in order to be published.
+
+This feature is not publicly available and is performed by Tweetinvi behind the scenes.
+
+``` c#
+var tweet = Tweet.CreateTweet("plop");
+var tweetQueryValidator = TweetinviContainer.Resolve<ITweetQueryValidator>();
+var canBePublished = tweetQueryValidator.CanTweetDTOBePublished(tweet.TweetDTO);
+```
+
+Obviously this is a very simple example, but it shows that any class can be reused. So feel free to look within the source code and reuse any class that you think will help you.
