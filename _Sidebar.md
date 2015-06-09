@@ -18,10 +18,11 @@
 ## Go further
 * [[Custom Queries]]
 * [[MultiThreading]]
+* [[Tweetinvi Events]]
 * [[Account Settings]]
 * [[Twitter Lists]]
  * [[Members|Twitter Lists : Members]]
  * [[Subscribers|Twitter Lists : Subscribers]]
 * [[Upload]]
 * [[Exception Handling]]
-* [[Tweetinvi Events]]
+* [[Report and Block]]
