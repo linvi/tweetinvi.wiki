@@ -16,5 +16,35 @@ var loggedUser = User.GetLoggedUser(userCredentials);
 #### Work with the Logged User
 The `LoggedUser` class contains a new set of methods in addition to the one available from the `User` class.
 
-For example you can get this specific user account settings, his private messages, his relationships...
-* [[Account Settings]]
+For example you can get his Home Timeline, his account settings, private messages...
+
+``` c#
+// Timeline
+var homeTimeline = loggedUser.GetHomeTimeline();
+
+// Settings
+var accountSettings = loggedUser.GetAccountSettings();
+
+// Messages
+var latestMessagesReceived = loggedUser.GetLatestMessagesReceived();
+var latestMessagesSent = loggedUser.GetLatestMessagesSent();
+
+// Relationships
+var relationshipDetails = loggedUser.GetRelationshipWith("tweetinviapi");
+var success = loggedUser.FollowUser("tweetinviapi");
+
+var incomingFriendshipRequests = loggedUser.GetUsersRequestingFriendship();
+var outgoingFriendshipRequests = loggedUser.GetUsersYouRequestedToFollow();
+
+// Saved Searches
+var savedSearches = loggedUser.GetSavedSearches();
+
+// Lists
+var success = loggedUser.SubsribeToList(<list_identifier>);
+
+// Block and Report
+var success = loggedUser.ReportUserForSpam("mean_person");
+var success = loggedUser.BlockUser("person_speaking_too_much!");
+
+// ... Intellisense is your friend now!
+```
