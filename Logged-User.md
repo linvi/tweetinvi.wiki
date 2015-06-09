@@ -14,7 +14,8 @@ var loggedUser = User.GetLoggedUser(userCredentials);
 ```
 
 #### Work with the Logged User
-The `LoggedUser` class contains a new set of methods in addition to the one available from the `User` class.
+A `LoggedUser` contains a new set of methods in addition to the one available from the `User` class.
+When invoking any of these new methods from the LoggedUser, the operation will use the credentials associated with this user (`loggedUser.Credentials`).
 
 For example you can get his Home Timeline, his account settings, private messages...
 
