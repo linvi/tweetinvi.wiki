@@ -14,7 +14,29 @@ Twitter exposes 3 types of streams in the Public API.
 **IMPORTANT NOTE : ** Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not returns all the tweets.
 
 ## How to use the streams?
-Streams uses
+Whilst you'll probably want to register for different events based on the stream you are using, streams share some methods, events and logic.
+
+First of all each of the different type of stream are created from the static class `Stream` within the `Tweetinvi` namespace. This is done using the `Stream.Create...Stream()` where '...' represent the type of the stream.
+
+### Start, Pause, Stop
+Each of the stream can be paused, resumed and stopped. When they do an event is raised to inform you that the running state of the stream has changed.
+
+``` c#
+// Start
+stream.StartStream();
+// And its associated event
+stream.StreamStarted += (sender, args) => { };
+```
+
+The `StreamStopped` event is different from the 3 others as it also give information of the reason why the stream was stopped. The reason can be a problem with your connection or Twitter Stream API which for some reason decides that your stream needs to be closed. These information can be retrieved from the event args of the event.
+
+``` c#
+stream.StreamStopped += (sender, args) =>
+{
+    var exceptionThatCausedTheStreamToStop = args.Exception;
+    var twitterDisconnectMessage = args.DisconnectMessage;
+};
+```
 
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
