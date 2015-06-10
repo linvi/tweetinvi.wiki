@@ -11,7 +11,7 @@ Twitter exposes 3 types of streams in the Public API.
 * [User Stream](#user-stream) : Live information of any event that happens for a specific user.
 * [Filtered Stream](#filtered-stream) : Returns all public tweets matching a specific set of criteria.
 
-**IMPORTANT NOTE :** Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not returns all the tweets.
+*IMPORTANT NOTE :* Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not returns all the tweets.
 
 ## How to use the streams?
 Whilst you'll probably want to register for different events based on the stream you are using, streams share some methods, events and logic.
