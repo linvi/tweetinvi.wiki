@@ -14,7 +14,7 @@ Twitter exposes 3 types of streams in the Public API.
 **IMPORTANT NOTE : ** Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not returns all the tweets.
 
 ## How to use the streams?
-
+Streams uses
 
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
@@ -67,3 +67,5 @@ stream.MatchingTweetReceived += (sender, args) =>
 };
 stream.StartStreamMatchingAllConditions();
 ```
+
+[[More information on Filtered Streams|Filtered Streams]]
