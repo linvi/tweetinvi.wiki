@@ -8,6 +8,8 @@ Timelines is at the core of Twitter. They are a collection of tweets that are ba
 
 Each of this Timeline can be invoked simply using `Timeline.Get...Timeline();`. Additionally each of these methods have their own specific Parameters class that can be used to have more control over the request you want to perform.
 
+**IMPORTANT NOTE :** Timelines should not be used to get live content. If you need to refresh the Timeline of a specific user more than once every minute it probably means that you want to use a [[Stream|Streams]].
+
 ## Home Timeline
 
 ``` c#
