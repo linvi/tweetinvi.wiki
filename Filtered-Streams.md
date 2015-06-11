@@ -34,11 +34,11 @@ What I consider important to understand is that Twitter does not consider these 
 
 When running this stream, Twitter will sends all the tweets if they **EITHER** contain the keyword 'tweetinvi' **OR** if the tweet was published from 'New York' **OR** if the tweet has been created by 'ladygaga'.*
 
-### Tweetinvi Behavior
+### Tweetinvi Behavior - StartStreamMatchingAnyConditions vs. StartStreamMatchingAllConditions
 
-* When using the **StartStreamMatchingAnyConditions** method to start the stream, Tweetinvi will return the tweets matching **EITHER** of the filter types.
+* When using the *StartStreamMatchingAnyConditions* method to start the stream, Tweetinvi will return the tweets matching **EITHER** of the filter types.
 
-* When using the **StartStreamMatchingAllConditions** method to start the stream, Tweetinvi will return the tweets matching **ALL** of the filter types.
+* When using the *StartStreamMatchingAllConditions* method to start the stream, Tweetinvi will return the tweets matching **ALL** of the filter types.
 
 ## Events
 
