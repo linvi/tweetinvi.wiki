@@ -1,12 +1,15 @@
 ## Overview
 
-Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on 3 criteria. 
+Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on 3 criteria, *tracks, locations and users*.
 
-1. Filter by keywords and type of tweets using the [`AddTrack`](#filter-by-track-and-keywords) method.
-2. Filter by location using the [`AddLocation`](#filter-by-locations) method.
-3. [Filter by user using the [`AddFollow`](#filter-by-users) method.
+**IMPORTANT SECTION:* Please take few minutes to read the first section of this page : [Start Stream](#start-stream).
 
-**IMPORTANT NOTE:* It is important that you understand how Twitter returns tweets. To understand, take few minutes to read the [StartStream section](#start-stream).
+When you are done with this section please read the following :
+
+1. [Filtered Stream Events](#events)
+2. Filter by keywords and type of tweets using the [`AddTrack`](#filter-by-track-and-keywords) method.
+3. Filter by location using the [`AddLocation`](#filter-by-locations) method.
+4. [Filter by user using the [`AddFollow`](#filter-by-users) method.
 
 When at least 1 filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
 
@@ -36,7 +39,14 @@ When running this stream, Twitter will sends all the tweets if they **EITHER** c
 * When using the **StartStreamMatchingAnyConditions** method to start the stream, Tweetinvi will return the tweets matching **EITHER** of the filter types.
 
 * When using the **StartStreamMatchingAllConditions** method to start the stream, Tweetinvi will return the tweets matching **ALL** of the filter types.
-    
+
+## Events
+
+* **MatchingTweetReceived** will return all the tweets matching the criteria with the set of keywords (tracks) that matched the tweet.
+* **MatchingTweetAndLocationReceived** will return the same information as **MatchingTweetReceived** but in addition will provide the matching location information.
+
+Please note that you can easily get the information concerning followed users. When the event is received, just check if `Tweet.CreatedBy.Id` exist in the collection of user ids that the stream follows.
+
 ## Filter by Track and Keywords
 The first and most used filter is keywords. Twitter parameter is named `Track`. Tweetinvi respected their naming choice and called them tracks too.
 
