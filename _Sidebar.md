@@ -27,6 +27,9 @@
  * [[Subscribers|Twitter Lists : Subscribers]]
 * [[Upload]]
 * [[Exception Handling]]
+* [[Custom Objects and Dependency Injection]]
+
+## Others
 * [[Report and Block]]
 * [[Twitter Help API]]
-* [[Custom Objects and Dependency Injection]]
+* [[Saved Searches]]
