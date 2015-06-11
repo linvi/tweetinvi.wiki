@@ -28,5 +28,5 @@
 * [[Upload]]
 * [[Exception Handling]]
 * [[Report and Block]]
-* [[Twitter Help]]
+* [[Twitter Help API]]
 * [[Custom Objects and Dependency Injection]]
