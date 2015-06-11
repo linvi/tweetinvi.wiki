@@ -65,7 +65,7 @@ stream.StallWarnings = true;
 * [Learn more about stall warnings](https://dev.twitter.com/streaming/overview/request-parameters#stallwarnings). 
 * [Learn more about stream filter level](https://dev.twitter.com/streaming/overview/request-parameters#filter_level).
 
-### Events
+### Stream Events
 Tweetinvi streams are using events to notify users that it received a message from the Twitter stream.
 
 * JsonObjectReceived : notifies that a json message has been received.
