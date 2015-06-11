@@ -2,9 +2,9 @@
 
 Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on 3 criteria. 
 
-1. Filter by keywords and type of tweets using the `AddTrack` method.
-2. Filter by location using the `AddLocation` method.
-3. Filter by user using the `AddFollow` method.
+1. Filter by keywords and type of tweets using the [`AddTrack`](#filter-by-track-and-keywords) method.
+2. Filter by location using the [`AddLocation`](#filter-by-locations) method.
+3. [Filter by user using the [`AddFollow`](#filter-by-users) method.
 
 **IMPORTANT NOTE:* It is important that you understand how Twitter returns tweets. To understand, take few minutes to read the [StartStream section](#start-stream).
 
@@ -60,7 +60,7 @@ stream.AddTrack("linvi");
 stream.AddTrack("tweetinvi rocks");
 ```
 
-## Filter by location
+## Filter by locations
 Twitter also allow you to filter tweets based on their geographic coordinates. 
 
 ``` c#
@@ -72,7 +72,7 @@ var centerOfNewYork = new Location(new Coordinates(-74,40), new Coordinates(-73,
 stream.AddLocation(centerOfNewYork);
 ```
 
-## Filter by user
+## Filter by users
 Finally, the filtered streams can be filtered by users. The stream will return tweets created by the specified user. Like the 2 previous filters, you can simply add a user with the `stream.AddFollow` method.
 
 ``` c#
