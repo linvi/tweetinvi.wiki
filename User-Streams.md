@@ -12,3 +12,23 @@ stream.FollowedByUser += (sender, args) =>
 };
 stream.StartStream();
 ```
+
+## Track Keywords
+The first and most used filter is keywords. Twitter parameter is named `Track`. Tweetinvi respected their naming choice and called them tracks too.
+
+As a first note, please be aware that a track cannot contain more than 60 characters.
+
+**OR OPERATOR** : 
+You can add multiple tracks to the same filtered stream. When you do, twitter consider them as **OR** conditions. Adding 'tweetinvi' as a first track and 'linvi' in a second track will result in a stream that returns all tweets mentioning 'tweetinvi' **OR** 'linvi'.
+
+**AND OPERATOR** : 
+Separating multiple keywords within the same track enable you to use the **AND** operator. For example using the track 'tweetinvi linvi' will make the stream only returns tweets that contains both 'tweetinvi' **AND** 'linvi'.
+
+**Track URL** : 
+Please be aware that if you want to track an URL the 'wwww.' must be omitted. Failure to do so will result in the stream to not return any result for this specific track.
+
+``` c#
+// Let's get tweets containing 'linvi' OR tweets containing both 'tweetinvi' AND 'rocks'.
+stream.AddTrack("linvi');
+stream.AddTrack("tweetinvi rocks");
+```
