@@ -26,7 +26,13 @@ Each of the stream can be paused, resumed and stopped. When they do an event is 
 stream.StartStream();
 // And its associated event
 stream.StreamStarted += (sender, args) => { };
+
+// ...
+stream.PauseStream();
+stream.ResumeStream();
 ```
+
+When invoking any of these methods, the `stream.StreamState` property will be updated. You can use this property to detect the current state of a stream.
 
 ### Stop and Error handling
 The `StreamStopped` event is different from the 3 others as it also give information of the reason why the stream was stopped. The reason can be a problem with your connection or Twitter Stream API which for some reason decides that your stream needs to be closed. These information can be retrieved from the event args of the event.
@@ -66,6 +72,12 @@ Tweetinvi streams are using events to notify users that it received a message fr
 * UnmanagedEventReceived : notifies that a message that is not handled by Tweetinvi has been received.
 * LimitReached : notifies that your stream attempts to access more than 1% of the total tweets published.
 * DisconnectMessageReceived : notifies that Twitter has decided to shut down this stream connection.
+
+* TweetDeleted : notifies that a tweet has been deleted.
+* TweetLocationInfoRemoved : notifies that the geo information of a tweet have been deleted.
+
+* TweetWitheld : notifies that a tweet has withheld within your country.
+* UserWitheld : notifies that a user has been withheld within your country.
 
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
