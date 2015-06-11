@@ -4,7 +4,6 @@ This type of stream is very useful. It allows you to get a wide variety of event
 
 Below you can find a quick example demonstrating how to get notified when a new user is following the `LoggedUser`.
 
-**Example:**
 ``` c#
 var stream = Stream.CreateUserStream();
 stream.FollowedByUser += (sender, args) =>
@@ -28,6 +27,7 @@ Separating multiple keywords within the same track enable you to use the **AND**
 *Track URL* : 
 Please be aware that if you want to track an URL the 'wwww.' must be omitted. Failure to do so will result in the stream to not return any result for this specific track.
 
+**Example:**
 ``` c#
 // Let's get tweets containing 'linvi' 
 stream.AddTrack("linvi");
