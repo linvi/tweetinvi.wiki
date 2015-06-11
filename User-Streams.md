@@ -12,3 +12,35 @@ stream.FollowedByUser += (sender, args) =>
 };
 stream.StartStream();
 ```
+
+## Events
+The UserStream has lots of different events that you can use to get all sort of information from twitter. Here is a list of these events.
+
+Tweet Events
+* **TweetCreatedByMe**
+* **TweetCreatedByFriend**
+* **TweetCreatedByAnyone**
+* **TweetCreatedByAnyoneButMe**
+* ****
+* ****
+* ****
+* ****
+* ****
+Message Events
+* **MessageSent**
+* **MessageReceived**
+
+Friendship Events
+* **FollowedUser**
+* **FollowedByUser**
+* **UnFollowedUser**
+* **FriendIdsReceived**
+
+
+* ****
+* ****
+* ****
+* ****
+* ****
+* ****
+* ****
