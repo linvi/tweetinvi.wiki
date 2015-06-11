@@ -55,7 +55,8 @@ stream.FilterLevel = StreamFilterLevel.Low;
 stream.StallWarnings = true;
 ```
 
-* [Learn more about stall warnings](https://dev.twitter.com/streaming/overview/request-parameters#stallwarnings). Please note that the StallWarnings must be true in order to receive events from `stream.WarningFallingBehindDetected`.
+*Please note that the StallWarnings must be set to true in order to receive events from `stream.WarningFallingBehindDetected`.*
+* [Learn more about stall warnings](https://dev.twitter.com/streaming/overview/request-parameters#stallwarnings). 
 * [Learn more about stream filter level](https://dev.twitter.com/streaming/overview/request-parameters#filter_level).
 
 ## Sample Stream
