@@ -59,6 +59,14 @@ stream.StallWarnings = true;
 * [Learn more about stall warnings](https://dev.twitter.com/streaming/overview/request-parameters#stallwarnings). 
 * [Learn more about stream filter level](https://dev.twitter.com/streaming/overview/request-parameters#filter_level).
 
+### Events
+Tweetinvi streams are using events to notify users that it received a message from the Twitter stream.
+
+* JsonObjectReceived : notifies that a json message has been received.
+* UnmanagedEventReceived : notifies that a message that is not handled by Tweetinvi has been received.
+* LimitReached : notifies that your stream attempts to access more than 1% of the total tweets published.
+* DisconnectMessageReceived : notifies that Twitter has decided to shut down this stream connection.
+
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
 
