@@ -37,7 +37,7 @@ When running this stream, Twitter will sends all the tweets if they **EITHER** c
 
 * When using the **StartStreamMatchingAllConditions** method to start the stream, Tweetinvi will return the tweets matching **ALL** of the filter types.
     
-## Track Keywords
+## Filter by Track and Keywords
 The first and most used filter is keywords. Twitter parameter is named `Track`. Tweetinvi respected their naming choice and called them tracks too.
 
 As a first note, please be aware that a track cannot contain more than 60 characters.
@@ -73,8 +73,12 @@ stream.AddLocation(centerOfNewYork);
 ```
 
 ## Filter by user
-Finally, the filtered streams can be filtered by users. Like the 2 previous filters, you can simply add a user with the `stream.AddFollow` method.
+Finally, the filtered streams can be filtered by users. The stream will return tweets created by the specified user. Like the 2 previous filters, you can simply add a user with the `stream.AddFollow` method.
 
 ``` c#
-fs.AddFollow(<user_identifier>);
+// Using a user id
+fs.AddFollow(387394843894);
+
+// Using a user
+fs.AddFollow(user);
 ```
