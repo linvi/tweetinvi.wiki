@@ -35,3 +35,15 @@ stream.AddTrack("linvi");
 // OR tweets containing both 'tweetinvi' AND 'rocks'.
 stream.AddTrack("tweetinvi rocks");
 ```
+
+## Filter by location
+Twitter also allow you to filter tweets based on their geographic coordinates. 
+
+``` c#
+// Either provide the 2 coordinates
+stream.AddLocation(new Coordinates(-74,40), new Coordinates(-73,41));
+
+// Or a location object
+var centerOfNewYork = new Location(new Coordinates(-74,40), new Coordinates(-73,41));
+stream.AddLocation(centerOfNewYork);
+```
