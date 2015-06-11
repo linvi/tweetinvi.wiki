@@ -33,3 +33,4 @@
 * [[Report and Block]]
 * [[Twitter Help API]]
 * [[Saved Searches]]
+* [[Trends]]
