@@ -68,14 +68,17 @@ stream.StallWarnings = true;
 ### Stream Events
 Tweetinvi streams are using events to notify users that it received a message from the Twitter stream.
 
+*Global Events*
 * JsonObjectReceived : notifies that a json message has been received.
 * UnmanagedEventReceived : notifies that a message that is not handled by Tweetinvi has been received.
 * LimitReached : notifies that your stream attempts to access more than 1% of the total tweets published.
 * DisconnectMessageReceived : notifies that Twitter has decided to shut down this stream connection.
 
+*Tweet Events*
 * TweetDeleted : notifies that a tweet has been deleted.
 * TweetLocationInfoRemoved : notifies that the geo information of a tweet have been deleted.
 
+*Withheld Events*
 * TweetWitheld : notifies that a tweet has withheld within your country.
 * UserWitheld : notifies that a user has been withheld within your country.
 
