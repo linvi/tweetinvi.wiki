@@ -4,6 +4,7 @@ This type of stream is very useful. It allows you to get a wide variety of event
 
 Below you can find a quick example demonstrating how to get notified when a new user is following the `LoggedUser`.
 
+**Example:**
 ``` c#
 var stream = Stream.CreateUserStream();
 stream.FollowedByUser += (sender, args) =>
