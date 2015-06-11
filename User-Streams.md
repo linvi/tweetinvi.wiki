@@ -28,7 +28,9 @@ Separating multiple keywords within the same track enable you to use the **AND**
 Please be aware that if you want to track an URL the 'wwww.' must be omitted. Failure to do so will result in the stream to not return any result for this specific track.
 
 ``` c#
-// Let's get tweets containing 'linvi' OR tweets containing both 'tweetinvi' AND 'rocks'.
+// Let's get tweets containing 'linvi' 
+// OR 
+// tweets containing both 'tweetinvi' AND 'rocks'.
 stream.AddTrack("linvi');
 stream.AddTrack("tweetinvi rocks");
 ```
