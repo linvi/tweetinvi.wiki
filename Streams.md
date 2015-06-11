@@ -18,7 +18,7 @@ Whilst you'll probably want to register for different events based on the stream
 
 First of all each of the different type of stream are created from the static class `Stream` within the `Tweetinvi` namespace. This is done using the `Stream.Create...Stream()` where '...' represent the type of the stream.
 
-### Start, Pause, Stop
+### Start, Pause, Resume
 Each of the stream can be paused, resumed and stopped. When they do an event is raised to inform you that the running state of the stream has changed.
 
 ``` c#
@@ -28,6 +28,7 @@ stream.StartStream();
 stream.StreamStarted += (sender, args) => { };
 ```
 
+### Stop and Error handling
 The `StreamStopped` event is different from the 3 others as it also give information of the reason why the stream was stopped. The reason can be a problem with your connection or Twitter Stream API which for some reason decides that your stream needs to be closed. These information can be retrieved from the event args of the event.
 
 ``` c#
@@ -37,6 +38,25 @@ stream.StreamStopped += (sender, args) =>
     var twitterDisconnectMessage = args.DisconnectMessage;
 };
 ```
+
+### Stream Parameters
+Streams share a small set of optional parameters that you can set up. 
+
+``` c#
+// Filter Tweets by Languages
+stream.AddTweetLanguageFilter(Language.English);
+stream.AddTweetLanguageFilter("fr");
+
+// You can define how restrictive your tweets are
+stream.FilterLevel = StreamFilterLevel.Low;
+
+// This option allows the application to get notified 
+// if the stream is about to be disconnected
+stream.StallWarnings = true;
+```
+
+* [Learn more about stall warnings](https://dev.twitter.com/streaming/overview/request-parameters#stallwarnings). Please note that the StallWarnings must be true in order to receive events from `stream.WarningFallingBehindDetected`.
+* [Learn more about stream filter level](https://dev.twitter.com/streaming/overview/request-parameters#filter_level).
 
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
