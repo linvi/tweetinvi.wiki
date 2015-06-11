@@ -16,31 +16,48 @@ stream.StartStream();
 ## Events
 The UserStream has lots of different events that you can use to get all sort of information from twitter. Here is a list of these events.
 
+User Events
+* *LoggedUserProfileUpdated*
+
 Tweet Events
-* **TweetCreatedByMe**
-* **TweetCreatedByFriend**
-* **TweetCreatedByAnyone**
-* **TweetCreatedByAnyoneButMe**
-* ****
-* ****
-* ****
-* ****
-* ****
+* *TweetCreatedByMe*
+* *TweetCreatedByFriend*
+* *TweetCreatedByAnyone*
+* *TweetCreatedByAnyoneButMe*
+* *TweetFavouritedByMe*
+* *TweetFavouritedByAnyone*
+* *TweetFavouritedByAnyoneButMe*
+* *TweetUnFavouritedByMe*
+* *TweetUnFavouritedByAnyone*
+* *TweetUnFavouritedByAnyoneButMe*
+
 Message Events
-* **MessageSent**
-* **MessageReceived**
+* *MessageSent*
+* *MessageReceived*
 
 Friendship Events
-* **FollowedUser**
-* **FollowedByUser**
-* **UnFollowedUser**
-* **FriendIdsReceived**
+* *FollowedUser*
+* *FollowedByUser*
+* *UnFollowedUser*
+* *FriendIdsReceived*
 
+List Events
+* *ListCreated*
+* *ListUpdated*
+* *ListDestroyed*
+* *LoggedUserAddedMemberToList*
+* *LoggedUserAddedToListBy*
+* *LoggedUserRemovedMemberFromList*
+* *LoggedUserRemovedFromListBy*
+* *LoggedUserSubscribedToListCreatedBy*
+* *UserSubscribedToListCreatedByMe*
+* *LoggedUserUnsubscribedToListCreatedBy*
+* *UserUnsubscribedToListCreatedByMe*
 
-* ****
-* ****
-* ****
-* ****
-* ****
-* ****
-* ****
+Block Events
+* *BlockedUser*
+* *UnBlockedUser*
+
+Information Events
+* *AccessRevoked*
+* *WarningTooManyFollowersDetected*
