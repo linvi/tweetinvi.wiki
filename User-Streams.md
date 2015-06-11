@@ -29,8 +29,8 @@ Please be aware that if you want to track an URL the 'wwww.' must be omitted. Fa
 
 ``` c#
 // Let's get tweets containing 'linvi' 
-// OR 
-// tweets containing both 'tweetinvi' AND 'rocks'.
 stream.AddTrack("linvi');
+
+// OR tweets containing both 'tweetinvi' AND 'rocks'.
 stream.AddTrack("tweetinvi rocks");
 ```
