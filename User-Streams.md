@@ -60,4 +60,4 @@ Block Events
 
 Information Events
 * *AccessRevoked*
-* *WarningTooManyFollowersDetected*
+* *WarningTooManyFollowersDetected* (*[twitter ref](https://dev.twitter.com/streaming/overview/messages-types#too_many_follows)*
