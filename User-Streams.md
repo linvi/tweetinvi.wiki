@@ -14,14 +14,16 @@ stream.StartStream();
 ```
 
 ## Events
-The UserStream has lots of different events that you can use to get all sort of information from twitter. Here is a list of these events.
+The UserStream has lots of different events that you can use to get all sort of information from twitter. Most of these events naming is enough to let you understand what they mean. I will therefore add some comments on 'advanced' events or events that need to be described.
+
+Here is a list of these events.
 
 User Events
 * *LoggedUserProfileUpdated*
 
 Tweet Events
 * *TweetCreatedByMe*
-* *TweetCreatedByFriend*
+* *TweetCreatedByFriend* - This event might not be raised if the user has more than 10.000 friends. ([Learn more](#friends-limitations))
 * *TweetCreatedByAnyone*
 * *TweetCreatedByAnyoneButMe*
 * *TweetFavouritedByMe*
@@ -60,4 +62,7 @@ Block Events
 
 Information Events
 * *AccessRevoked*
-* *WarningTooManyFollowersDetected* (*[twitter ref](https://dev.twitter.com/streaming/overview/messages-types#too_many_follows)*)
+* *WarningTooManyFollowersDetected* - [Learn more](#friends-limitations) (*[twitter ref](https://dev.twitter.com/streaming/overview/messages-types#too_many_follows)*)
+
+## Friends limitations
+When Twitter
