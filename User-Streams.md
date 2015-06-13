@@ -41,7 +41,6 @@ Friendship Events
 * *FollowedUser*
 * *FollowedByUser*
 * *UnFollowedUser*
-* *FriendIdsReceived*
 
 List Events
 * *ListCreated*
@@ -61,8 +60,13 @@ Block Events
 * *UnBlockedUser*
 
 Information Events
+* *FriendIdsReceived* - Returns a collection of user ids who will be tracked by the stream.
 * *AccessRevoked* - Informs that the user has revoked the access to the user account for the current application.
 * *WarningTooManyFollowersDetected* - [Learn more](#friends-limitations) (*[twitter ref](https://dev.twitter.com/streaming/overview/messages-types#too_many_follows)*)
 
 ## Friends limitations
-When Twitter
+When a user stream starts, it sends the ids of all the users that will be tracked by the stream. If a user has more than 10.000 friends, it will return a random collection of 10.000 user ids. You can retrieve this information thanks to the event `FriendIdsReceived`.
+
+It means that if a user has more than 10.000 friends, the user stream will only provide notification for the 10.000 user ids contained in the list given by Twitter.
+
+Having more than 10.000 friends should also result in Twitter raising the event `WarningTooManyFollowersDetected`. As a result you can notify your user that he will not receive notifications for some of his friends.
