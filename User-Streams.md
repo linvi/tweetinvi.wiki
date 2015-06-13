@@ -61,7 +61,7 @@ Block Events
 * *UnBlockedUser*
 
 Information Events
-* *AccessRevoked*
+* *AccessRevoked* - Informs that the user has revoked the access to the user account for the current application.
 * *WarningTooManyFollowersDetected* - [Learn more](#friends-limitations) (*[twitter ref](https://dev.twitter.com/streaming/overview/messages-types#too_many_follows)*)
 
 ## Friends limitations
