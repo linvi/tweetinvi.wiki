@@ -18,10 +18,10 @@ The UserStream has lots of different events that you can use to get all sort of 
 
 Here is a list of these events.
 
-User Events
+User Events ([[Learn more about users|Users]])
 * *LoggedUserProfileUpdated*
 
-Tweet Events
+Tweet Events ([[Learn more about tweets|Tweets]])
 * *TweetCreatedByMe*
 * *TweetCreatedByFriend* - This event might not be raised if the user has more than 10.000 friends. ([Learn more](#friends-limitations))
 * *TweetCreatedByAnyone*
@@ -33,16 +33,16 @@ Tweet Events
 * *TweetUnFavouritedByAnyone*
 * *TweetUnFavouritedByAnyoneButMe*
 
-Message Events
+Message Events ([[Learn more about private messages|Messages]])
 * *MessageSent*
 * *MessageReceived*
 
-Friendship Events
+Friendship Events ([[Learn more about friendship|Friendships]])
 * *FollowedUser*
 * *FollowedByUser*
 * *UnFollowedUser*
 
-List Events
+List Events ([[learn more about lists|Twitter Lists]])
 * *ListCreated*
 * *ListUpdated*
 * *ListDestroyed*
@@ -55,7 +55,7 @@ List Events
 * *LoggedUserUnsubscribedToListCreatedBy*
 * *UserUnsubscribedToListCreatedByMe*
 
-Block Events
+Block Events ([[Learn more about block|Report and Block]])
 * *BlockedUser*
 * *UnBlockedUser*
 
