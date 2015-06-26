@@ -53,4 +53,4 @@ catch (TwitterException ex)
 ### Parameters Exceptions
 At the current time, Tweetinvi is almost always returning null or false if a parameter is invalid. This behavior should be changed in the coming releases of Tweetinvi. The objective of the ExceptionHandler isn't to manage all the exceptions for you but instead manage Twitter REST API issues.
 
-Therefore in release 0.9.9.x or 0.9.10.x, passing invalid parameters will throw exceptions to developers.
+Therefore in release 0.9.9.x or 0.9.10.x, passing invalid parameters will throw exceptions.
