@@ -10,7 +10,7 @@ This restriction is quite significant for researchers who will probably consider
 Before we even start speaking about code, you need to be aware that tweet searches are limited to a very restricted period of time. It is safe to consider that every tweet published in the last 7 days will be available. If you want to get tweets from an older period please note that the results might not be accurate.
 
 **Twitter Description**
-> Before getting involved, it’s important to know that the Search API is focused on relevance and not completeness. This means that some Tweets and users may be missing from search results. If you want to match for completeness you should consider using a Streaming API instead.
+> It’s important to know that the Search API is focused on relevance and not completeness. This means that some Tweets and users may be missing from search results. If you want to match for completeness you should consider using a Streaming API instead.
 
 In order to create a search please read carefully how to format your search query in the [Twitter documentation](https://dev.twitter.com/rest/public/search).
 
