@@ -47,28 +47,30 @@ var tweet = Tweet.PublishTweet("We love you back!", new PublishTweetOptionalPara
 });
 ```
 
-* `PlaceId` specifies a place from where you've been publishing the tweet.
-* `Coordinates` specifies a more precise location from where the Tweet has been published.
-* `DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
-* `Media`
+### Publish with geo information
+**`PlaceId`** specifies a place from where you've been publishing the tweet.
 
-Now let's publish a reply to the first tweet.
 ``` c#
-var reply = Tweet.CreateTweet("Tweetinvi loves you back!");
-
-// If the operation is a success, the reply object is updated
-var success = firstTweet.PublishReply(reply);
+var sanFranciscoPlaceId = "5a110d312052166f";
+var tweet = Tweet.PublishTweet("Hello San Fransisco!" + Guid.NewGuid(), new PublishTweetOptionalParameters
+{
+    PlaceId = sanFranciscoPlaceId
+});
 ```
 
-If you want to add some geo localization information use the appropriate method.
+**`Coordinates`** specifies a more precise location from where the Tweet has been published.
+
 ``` c#
-var tweet = Tweet.CreateTweet(text);
+var sanFranciscoCoordinates = new Coordinates(-122.40062, 37.78217);
+var tweet = Tweet.PublishTweet("Hello San Fransisco!" + Guid.NewGuid(), new PublishTweetOptionalParameters
+{
+    Coordinates = sanFranciscoCoordinates
+});
+```
+* `DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
 
-var coordinates = new Coordinates(longitude, latitude);
-var success = tweet.PublishWithGeo(coordinates); 
-``` 
-
-## Publish a tweet with media
+### Publish with media
+* `Media`
 
 Twitter allows developer to send images and videos within Tweets. Tweets have an `AddMedia` method that allow developers to simply add a byte[] as a media of the tweet.
 
