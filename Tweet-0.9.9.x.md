@@ -74,12 +74,13 @@ var tweet = Tweet.PublishTweet("Hello San Fransisco!" + Guid.NewGuid(), new Publ
 var coordinates = tweet.Coordinates;
 ```
 
-`DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
+* `DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
 
 ### Publish with media
 
 Twitter allows developer to send images and videos within Tweets. 
 In a single Tweet you can publish up to 4 images OR a single video.
+
 
 Tweetinvi gives you 3 different ways to publish Tweets with media; using an **upload id**, a binary or an **IMedia object**.
 Please note that videos can only be added to a tweet using an **upload id** OR an **IMedia object**.
@@ -88,9 +89,9 @@ Please note that videos can only be added to a tweet using an **upload id** OR a
 
 ``` c#
 // Publish already uploaded media from their id
-var tweet = Tweet.PublishTweet("Publishing my uploadded media!", new PublishTweetOptionalParameters()
+var tweet = Tweet.PublishTweet("Publishing my uploaded media!", new PublishTweetOptionalParameters()
 {
-	MediaIds = new List<long> { 42 }
+	MediaIds = new List<long> { 42 	}
 });
 ```
 
@@ -109,7 +110,7 @@ var tweet = Tweet.PublishTweet("Publishing some images...", new PublishTweetOpti
 ```
 
 ``` c#
-// Publish a video from a Media - Note that the media can either be a new media or an already uploaded media
+// Publish video from a Media - Note that the media can either be a new media or an already uploaded media
 var video = new Media
 {
     ContentType = "video/mp4",
@@ -122,16 +123,32 @@ var tweet = Tweet.PublishTweet("Publishing my amazing video!", new PublishTweetO
 });
 ```
 
-## Tweet Length
+## Check if I can publish a tweet
 Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
 
-To simplify your life, Tweetinvi has implemented an extension method to the String class as well as a `Length` property to the ITweet interface and you can 
+The static `Tweet` class contains 2 methods to help you. `Tweet.Length()` and `Tweet.CanBePublished()`.
 
 ``` c#
-// From a Tweet
-var tweet = Tweet.CreateTweet("I love https://github.com/linvi/tweetinvi");
-var twitterLength = tweet.Length;
+// Length of a publication
+var length = Tweet.Length("Test me if you #can!", new PublishTweetOptionalParameters
+{
+    MediaIds = new List<long> {42}
+});
 
+// Check if the tweet can be published
+var canBePublished = TweetinviConsts.MAX_TWEET_SIZE <= length;
+
+// OR
+var canBePublished = Tweet.CanBePublished("Test me if you #can!", new PublishTweetOptionalParameters
+{
+    MediaIds = new List<long> {42}
+});
+```
+
+To simplify your life, Tweetinvi has implemented an extension method to the string class. This will let you know the size of a text using the Twitter algorithm.
+Please note that contrary to the previous example, this will not take into consideration the media.
+
+``` c#
 // From a string (the extension namespace is 'Tweetinvi.Core.Extensions')
 var twitterLength = "I love https://github.com/linvi/tweetinvi".TweetLength();
 ```
