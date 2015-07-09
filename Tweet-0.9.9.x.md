@@ -126,7 +126,7 @@ var tweet = Tweet.PublishTweet("Publishing my amazing video!", new PublishTweetO
 });
 ```
 
-## Other Parameters
+### Other Parameters
 `Sensitive` specifies whether media published with the tweet could be sensitive for other users.
 `TrimUser` specifies whether you will receive all the metadata of the tweet creator as part of the Twitter response. If set to false, the `Tweet.Creator` property will only contain the user id.
 
