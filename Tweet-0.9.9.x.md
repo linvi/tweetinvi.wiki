@@ -30,7 +30,7 @@ When publishing a tweet you can set up various optional parameters. The `Publish
 * `Geo` specifies geographic information for the tweet.
 * `Media` specifies which media you want to add to the tweet.
 * `Sensitive` specifies whether media published with the tweet could be sensitive for other users.
-* `Other parameters`...
+* `Other parameters` ...
 
 In the sections below you will be provided with examples 
 
