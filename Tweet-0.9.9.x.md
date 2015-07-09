@@ -33,8 +33,7 @@ When publishing a tweet you can set up various optional parameters. The `Publish
 * [`Reply` specifies which tweet you want to reply to](#publish-in-reply-to-another-tweet).
 * [`Geo` specifies geographic information for the tweet](#publish-with-geo-information).
 * [`Media` specifies which media you want to add to the tweet](#publish-with-media).
-* `Sensitive` specifies whether media published with the tweet could be sensitive for other users.
-* `Other parameters` ...
+* [`Other parameters` : sensitive and trim_user](#other-parameters).
 
 In the sections below you will be provided with examples 
 
@@ -126,6 +125,10 @@ var tweet = Tweet.PublishTweet("Publishing my amazing video!", new PublishTweetO
     Medias = new List<IMedia> { video }
 });
 ```
+
+## Other Parameters
+`Sensitive` specifies whether media published with the tweet could be sensitive for other users.
+`TrimUser` specifies whether you will receive all the metadata of the tweet creator as part of the Twitter response. If set to false, the `Tweet.Creator` property will only contain the user id.
 
 ## Check if I can publish a tweet
 Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
