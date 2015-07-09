@@ -5,7 +5,7 @@ IF YOU ARE USING TWEETINVI <= 0.9.8.x please read this [[documentation|tweets]]
 Tweets are 140 characters text messages that can contain various information entities like HashTags, Locations, Images, Videos, URLs.
 
 * [Publish Tweets](#publish-tweets)
-* [Optional Parameters](#opional-parameters)
+* [Optional Parameters](#optional-parameters)
 * [Publish Tweets with media](#publish-a-tweet-with-media)
 * [Tweet Length](#tweet-length)
 * [Publish a Retweet](#publish-a-retweet)
@@ -30,9 +30,9 @@ var tweet = Tweet.PublishTweet(publishParameter);
 ### Optional Parameters
 When publishing a tweet you can set up various optional parameters. The `PublishTweetOptionalParameters` will let you configure these parameters.
 
-* `Reply` specifies which tweet you want to reply to.
-* `Geo` specifies geographic information for the tweet.
-* `Media` specifies which media you want to add to the tweet.
+* [`Reply` specifies which tweet you want to reply to](#publish-in-reply-to-another-tweet).
+* [`Geo` specifies geographic information for the tweet](#publish-with-geo-information).
+* [`Media` specifies which media you want to add to the tweet](#publish-with-media).
 * `Sensitive` specifies whether media published with the tweet could be sensitive for other users.
 * `Other parameters` ...
 
