@@ -56,6 +56,9 @@ var tweet = Tweet.PublishTweet("Hello San Fransisco!" + Guid.NewGuid(), new Publ
 {
     PlaceId = sanFranciscoPlaceId
 });
+
+// When the tweet has been published you can get the place information as followed
+var placeInformation = tweet.Place;
 ```
 
 **`Coordinates`** specifies a more precise location from where the Tweet has been published.
@@ -66,24 +69,57 @@ var tweet = Tweet.PublishTweet("Hello San Fransisco!" + Guid.NewGuid(), new Publ
 {
     Coordinates = sanFranciscoCoordinates
 });
+
+// When the tweet has been published you can get the tweet coordinates as followed
+var coordinates = tweet.Coordinates;
 ```
-* `DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
+
+`DisplayExactCoordinates` will let followers see a pin for the exact location where the tweet has been published.
 
 ### Publish with media
-* `Media`
 
-Twitter allows developer to send images and videos within Tweets. Tweets have an `AddMedia` method that allow developers to simply add a byte[] as a media of the tweet.
+Twitter allows developer to send images and videos within Tweets. 
+In a single Tweet you can publish up to 4 images OR a single video.
+
+Tweetinvi gives you 3 different ways to publish Tweets with media; using an **upload id**, a binary or an **IMedia object**.
+Please note that videos can only be added to a tweet using an **upload id** OR an **IMedia object**.
+
+*I would personally recommend uploading the media before performing the query. You will have more control over the process.*
 
 ``` c#
-byte[] file1 = File.ReadAllBytes(filePath);
-byte[] file2 = File.ReadAllBytes(filePath);
+// Publish already uploaded media from their id
+var tweet = Tweet.PublishTweet("Publishing my uploadded media!", new PublishTweetOptionalParameters()
+{
+	MediaIds = new List<long> { 42 }
+});
+```
 
-var tweet = Tweet.CreateTweet("hello");
+``` c#
+// Publish images from their binaries
+var image1Binary = File.ReadAllBytes(imagePath);
+var image2Binary = File.ReadAllBytes(imagePath2);
+var tweet = Tweet.PublishTweet("Publishing some images...", new PublishTweetOptionalParameters()
+{
+    MediaBinaries = new List<byte[]>
+    {
+        image1Binary,
+        image2Binary
+    }
+});
+```
 
-tweet.AddMedia(file1);
-tweet.AddMedia(file2);
+``` c#
+// Publish a video from a Media - Note that the media can either be a new media or an already uploaded media
+var video = new Media
+{
+    ContentType = "video/mp4",
+    Data = videoBinary
+};
 
-var success = tweet.Publish();
+var tweet = Tweet.PublishTweet("Publishing my amazing video!", new PublishTweetOptionalParameters()
+{
+    Medias = new List<IMedia> { video }
+});
 ```
 
 ## Tweet Length
