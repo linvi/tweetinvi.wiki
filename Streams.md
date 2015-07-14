@@ -1,5 +1,5 @@
 ## Overview
-Streams are very powerful tools that most Twitter developers should use. They give access to live information as they occur on Twitter. Streams are at the core of Tweetinvi. In fact Tweetinvi was initially created for streaming purposes only.
+Streams are very powerful tools that most Twitter developers should use. They give access to live information as it occurs on Twitter. Streams are at the core of Tweetinvi. In fact Tweetinvi was initially created for streaming purposes only.
 
 First of all I will give you a quick demonstration on how to use streams.
 
@@ -7,19 +7,19 @@ First of all I will give you a quick demonstration on how to use streams.
 
 Twitter exposes 3 types of streams in the Public API.
 
-* [Sample Stream](#sample-stream) : Returns random public tweets.
-* [User Stream](#user-stream) : Live information of any event that happens for a specific user.
-* [Filtered Stream](#filtered-stream) : Returns all public tweets matching a specific set of criteria.
+* [Sample Stream](#sample-stream): Returns random public tweets
+* [User Stream](#user-stream): Live information of any event that happens for a specific user
+* [Filtered Stream](#filtered-stream): Returns all public tweets matching a specific set of criteria
 
-**IMPORTANT NOTE :* Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not returns all the tweets.
+**IMPORTANT NOTE :* Each of these streams are limited to return up to 1% of the total tweets posted on Twitter. This is specifically relevant for Filtered Streams. With Filtered Streams, this rule means that if your filters criteria are too wide and would return more than 1% of the total tweets posted on Twitter, the Stream API will not return all the tweets.
 
 ## How to use the streams?
-Whilst you'll probably want to register for different events based on the stream you are using, streams share some methods, events and logic.
+Whilst you'll probably want to register for different events based on the stream you are using, streams share some methods, events, and logic.
 
-First of all each of the different type of stream are created from the static class `Stream` within the `Tweetinvi` namespace. This is done using the `Stream.Create...Stream()` where '...' represent the type of the stream.
+First of all each of the different types of streams are created from the static class `Stream` within the `Tweetinvi` namespace. This is done using the `Stream.Create...Stream()` where '...' represents the type of the stream.
 
 ### Start, Pause, Resume
-Each of the stream can be paused, resumed and stopped. When they do an event is raised to inform you that the running state of the stream has changed.
+Each type of stream can be paused, resumed, and stopped. When they do, an event is raised to inform you that the running state of the stream has changed.
 
 ``` c#
 // Start
@@ -35,7 +35,7 @@ stream.ResumeStream();
 When invoking any of these methods, the `stream.StreamState` property will be updated. You can use this property to detect the current state of a stream.
 
 ### Stop and Error handling
-The `StreamStopped` event is different from the 3 others as it also give information of the reason why the stream was stopped. The reason can be a problem with your connection or Twitter Stream API which for some reason decides that your stream needs to be closed. These information can be retrieved from the event args of the event.
+The `StreamStopped` event is different from the three others as it also gives information of the reason why the stream was stopped. The reason can be a problem with your connection or Twitter Stream API, which for some reason decides that your stream needs to be closed. This information can be retrieved from the event args of the event.
 
 ``` c#
 stream.StreamStopped += (sender, args) =>
@@ -66,26 +66,26 @@ stream.StallWarnings = true;
 * [Learn more about stream filter level](https://dev.twitter.com/streaming/overview/request-parameters#filter_level).
 
 ### Stream Events
-Tweetinvi streams are using events to notify users that it received a message from the Twitter stream.
+Tweetinvi streams use events to notify users that it received a message from the Twitter stream.
 
 *Global Events*
-* JsonObjectReceived : notifies that a json message has been received.
-* UnmanagedEventReceived : notifies that a message that is not handled by Tweetinvi has been received.
-* LimitReached : notifies that your stream attempts to access more than 1% of the total tweets published.
-* DisconnectMessageReceived : notifies that Twitter has decided to shut down this stream connection.
+* JsonObjectReceived: notifies that a json message has been received
+* UnmanagedEventReceived : notifies that a message that is not handled by Tweetinvi has been received
+* LimitReached : notifies that your stream attempts to access more than 1% of the total tweets published
+* DisconnectMessageReceived : notifies that Twitter has decided to shut down this stream connection
 
 *Tweet Events*
-* TweetDeleted : notifies that a tweet has been deleted.
-* TweetLocationInfoRemoved : notifies that the geo information of a tweet have been deleted.
+* TweetDeleted: notifies that a tweet has been deleted
+* TweetLocationInfoRemoved : notifies that the geo information of a tweet have been deleted
 
 *Withheld Events*
-* TweetWitheld : notifies that a tweet has withheld within your country.
-* UserWitheld : notifies that a user has been withheld within your country.
+* TweetWitheld: notifies that a tweet has withheld within your country
+* UserWitheld: notifies that a user has been withheld within your country
 
 ## Sample Stream
-The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly select 1 tweet for every 100 tweets and publish this Tweet in the stream. 
+The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly selects one tweet for every 100 tweets and publishes this Tweet in the stream.
 
-This stream is quite interesting for researchers. Even though only 1% of the tweets are received you can often receive between 3 to 5 millions of tweets in a day. With such sample it is quite easy to perform some statistics.
+This stream is quite interesting for researchers. Even though only 1% of the tweets are received you can often receive between 3 to 5 millions tweets in a day. With such a sample it is quite easy to perform some statistics.
 
 Getting all these tweets with the library has been simplified to a simple event which is raised each time a tweet is received.
 
@@ -116,13 +116,13 @@ stream.StartStream();
 [[More information on User Streams|User Streams]]
 
 ## Filtered Streams
-Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on 3 criteria. 
+Like the sample stream, the filtered streams is a stream returning tweets only. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on three criteria. 
 
-1. Filter by keywords and type of tweets using the `AddTrack` method.
-2. Filter by location using the `AddLocation` method.
-3. Filter by user using the `AddFollow` method.
+1. Filter by keywords and type of tweets using the `AddTrack` method
+2. Filter by location using the `AddLocation` method
+3. Filter by user using the `AddFollow` method
 
-When at least 1 filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
+When at least one filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
 
 ``` c#
 var stream = Stream.CreateFilteredStream();
