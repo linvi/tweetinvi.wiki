@@ -1,17 +1,17 @@
 ## Overview
 
-Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on 3 criteria, *tracks, locations and users*.
+Like the sample stream, the filtered streams is a stream only returning tweets. The difference between both of these streams is that you can filter the type of tweets returned by a filtered stream based on three criteria: *tracks, locations, and users*.
 
-**IMPORTANT SECTION:* Please take few minutes to read the first section of this page : [Start Stream](#start-stream).
+**IMPORTANT SECTION:* Please take few minutes to read the first section of this page: [Start Stream](#start-stream).
 
-When you are done with this section please read the following :
+When you are done with this section please read the following:
 
 1. Filtered Stream [Events](#events)
 2. Filter by keywords and type of tweets using the [`AddTrack`](#filter-by-track-and-keywords) method.
 3. Filter by location using the [`AddLocation`](#filter-by-locations) method.
 4. [Filter by user using the [`AddFollow`](#filter-by-users) method.
 
-When at least 1 filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
+When at least one filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
 
 ``` c#
 var stream = Stream.CreateFilteredStream();
@@ -24,15 +24,15 @@ stream.StartStreamMatchingAllConditions();
 ```
 
 ## Start Stream
-I need to insist and say that **this section is important**. As mentioned in the overview, the filtered streams can be filtered by 3 type of filters. 
+I need to insist and say that **this section is important**. As mentioned in the overview, the filtered streams can be filtered by three types of filters. 
 
 What I consider important to understand is that Twitter does not consider these 3 types of filter as being 'AND' filters. Instead type of filter is an 'OR' filter. Let's take an example to explain how twitter works.
 
 ### Twitter Stream Behavior
 
-> Let's consider a stream with 3 filters. A first filter on the keyword 'tweetinvi' (**track filter**). A second filter to get tweets from 'New York' (**location filter**). And finally a third filter specifying that the stream needs to return the tweets from the user 'ladygaga' (**follow filter**).
+> Let's consider a stream with three filters. A first filter on the keyword 'tweetinvi' (**track filter**). A second filter to get tweets from 'New York' (**location filter**). And finally a third filter specifying that the stream needs to return the tweets from the user 'ladygaga' (**follow filter**).
 
-When running this stream, Twitter will sends all the tweets if they **EITHER** contain the keyword 'tweetinvi' **OR** if the tweet was published from 'New York' **OR** if the tweet has been created by 'ladygaga'.*
+When running this stream, Twitter will sends all the tweets if they **EITHER** contain the keyword 'tweetinvi' **OR** if the tweet was published from 'New York' **OR** if the tweet has been created by 'ladygaga'.
 
 ### Tweetinvi Behavior - All vs. Any
 
@@ -52,13 +52,13 @@ The first and most used filter is keywords. Twitter parameter is named `Track`. 
 
 As a first note, please be aware that a track cannot contain more than 60 characters.
 
-*OR OPERATOR* : 
+*OR OPERATOR*: 
 You can add multiple tracks to the same filtered stream. When you do, twitter consider them as **OR** conditions. Adding 'tweetinvi' as a first track and 'linvi' in a second track will result in a stream that returns all tweets mentioning 'tweetinvi' **OR** 'linvi'.
 
-*AND OPERATOR* : 
-Separating multiple keywords within the same track enable you to use the **AND** operator. For example using the track 'tweetinvi linvi' will make the stream only returns tweets that contains both 'tweetinvi' **AND** 'linvi'.
+*AND OPERATOR*: 
+Separating multiple keywords within the same track, with a single space, enables you to use the **AND** operator. For example using the track 'tweetinvi linvi' will make the stream only return tweets that contains both 'tweetinvi' **AND** 'linvi'.
 
-*Track URL* : 
+*Track URL*: 
 Please be aware that if you want to track an URL the 'wwww.' must be omitted. Failure to do so will result in the stream to not return any result for this specific track.
 
 **Example:**
@@ -71,10 +71,10 @@ stream.AddTrack("tweetinvi rocks");
 ```
 
 ## Filter by locations
-Twitter also allow you to filter tweets based on their geographic coordinates. 
+Twitter also allows you to filter tweets based on their geographic coordinates. 
 
 ``` c#
-// Either provide the 2 coordinates
+// Either provide the two coordinates
 stream.AddLocation(new Coordinates(-74,40), new Coordinates(-73,41));
 
 // Or a location object
@@ -83,7 +83,7 @@ stream.AddLocation(centerOfNewYork);
 ```
 
 ## Filter by users
-Finally, the filtered streams can be filtered by users. The stream will return tweets created by the specified user. Like the 2 previous filters, you can simply add a user with the `stream.AddFollow` method.
+Finally, the filtered streams can be filtered by users. The stream will return tweets created by the specified user. Like the two previous filters, you can simply add a user with the `stream.AddFollow` method.
 
 ``` c#
 // Using a user id
