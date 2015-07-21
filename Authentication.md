@@ -1,3 +1,6 @@
+## *This section will be heavily updated with Tweetinvi 0.9.9.x*
+
+
 ## Overview
 Twitter allows developers to authenticate users against their application credentials. The API gives access to two different mechanisms that we will name **URL redirect** authentication and **PIN-based** authentication.
 
