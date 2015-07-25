@@ -1,3 +1,5 @@
+## *This section will be heavily updated with Tweetinvi 0.9.9.x*
+
 ## Overview
 Twitter executes queries against credentials that are stored as OAuth Tokens. These tokens allow Twitter to identify the Application that wants to execute an operation on behalf of a specific User.
 
