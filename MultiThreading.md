@@ -1,3 +1,5 @@
+*This documentation is not complete yet*
+
 ## Overview
 Tweetinvi has always been able to manage multithreading specially because it was initially designed to be used for running streams concurrently.
 
