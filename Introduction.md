@@ -67,7 +67,3 @@ Tweetinvi uses a few third-party portable class libraries.
 * JSON deserialization: [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json/)
 * Asynchronism (required for async keyword): [Microsoft.Bcl.Async](https://www.nuget.org/packages/Microsoft.Bcl.Async/)
 * WebRequets (for improved performances): [Microsoft.Net.Http](https://www.nuget.org/packages/Microsoft.Net.Http/)
-
-
-
-**[[NEXT: Learn the basics >> |Basics]]**
