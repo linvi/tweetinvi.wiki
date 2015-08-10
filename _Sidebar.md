@@ -26,7 +26,7 @@
  * [[Members|Twitter Lists : Members]]
  * [[Subscribers|Twitter Lists : Subscribers]]
 * [[Upload]]
-* [[Exception Handling (not completed)]]
+* [[Exception Handling]]
 * [[Custom Objects and Dependency Injection]]
 
 ## Others
