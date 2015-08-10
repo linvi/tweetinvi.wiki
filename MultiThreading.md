@@ -35,6 +35,22 @@ Task.Factory.StartNew(() =>
 });
 ```
 
+### Threads
+
+The library works the same way with threads as it does with the `async/await` framework. But in the case of multi-treaded application Tweetinvi does not have a `Sync` like static class.
+
+Therefore if you want to start multiple threads in a very short amount of time please remember to initialize your credentials.
+
+``` c#
+var t = new Thread(() =>
+{
+    Auth.SetUserCredentials("", "", "", "");
+    var user = User.GetLoggedUser();
+});
+           
+t.Start();
+```
+
 ## [Advanced] Tweetinvi threads architecture
 If you are reading these lines I believe that you all know that most of the features in Tweetinvi comes from static classes.
 
