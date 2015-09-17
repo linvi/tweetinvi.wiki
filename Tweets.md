@@ -5,7 +5,7 @@ Tweets are 140 characters text messages that can contain various information ent
 
 **PLEASE NOTE THAT TWEET PUBLICATION WILL BE IMPROVED IN VERSION 0.9.9.0**
 
-* [Publish Tweets](#publish-tweets)
+* [Publish Tweets](#publish-a-simple-tweet)
 * [Publish Tweets with media](#publish-a-tweet-with-media)
 * [Tweet Length](#tweet-length)
 * [Publish a Retweet](#publish-a-retweet)
