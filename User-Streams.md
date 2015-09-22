@@ -16,6 +16,16 @@ stream.StartStream();
 ## Events
 The UserStream has lots of different events that you can use to get all sort of information from twitter. Most of these events naming is enough to let you understand what they mean. I will therefore add some comments on 'advanced' events or events that need to be described.
 
+Before enumerating the list of all the events, please be aware that differently from the other type of streams, a `UserStream` does not receive any event from Twitter before it has been initialized. You can be notified that a UserStream has been initialized by listening to the following event.
+
+``` c#
+// Version 0.9.10.x
+us.StreamIsReady += (sender, args) => 
+{
+    // After this point, we will receive events from Twitter
+    // And these events will be raised if you are listening to them
+};
+```
 Here is a list of these events.
 
 User Events ([[Learn more about users|Users]])
