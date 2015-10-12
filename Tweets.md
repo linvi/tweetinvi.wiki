@@ -7,6 +7,7 @@ Tweets are 140 characters text messages that can contain various information ent
 
 * [Publish Tweets](#publish-a-simple-tweet)
 * [Publish Tweets with media](#publish-a-tweet-with-media)
+* [Publish in reply to](#publish-in-reply-to)
 * [Tweet Length](#tweet-length)
 * [Publish a Retweet](#publish-a-retweet)
 * [Delete Tweets](#delete-a-tweet)
@@ -82,6 +83,18 @@ You can add medias using _ids_, _IMedia objects_ or _binaries_ using the followi
 * MediaIds
 * Medias
 * MediaBinaries
+
+## Publish in Reply to
+**IMPORTANT** : In September 2015, Twitter changed the requirements for publishing a tweet in reply to another one. You now have to add **"@screenName"** (screen name of the author of the tweet you are replying to) to the text of the tweet you want to publish.
+
+``` c#
+var tweetToReplyTo = Tweet.GetTweet(tweetIdtoReplyTo);
+
+// We must add @screenName of the author of the tweet we want to reply to
+var textToPublish = string.Format("@{0} {1}",tweetToReplyTo.CreatedBy.ScreenName, text);
+var tweet = Tweet.PublishTweetInReplyTo(textToPublish, tweetIdtoReplyTo);
+Console.WriteLine("Publish success? {0}", tweet != null);
+```
 
 ## Tweet Length
 Before publishing a Tweet you should ensure that the size of the Tweet contains less than 140 characters. Twitter has a very specific mechanism to calculate the size of a Tweet based on the hashtags, urls, medias...
