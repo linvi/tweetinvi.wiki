@@ -4,6 +4,7 @@ Streams are very powerful tools that most Twitter developers should use. They gi
 First of all I will give you a quick demonstration on how to use streams.
 
 * [How to use the streams?](#how-to-use-the-streams)
+* [Stream and Credentials](#stream-and-credentials)
 
 Twitter exposes 3 types of streams in the Public API.
 
@@ -81,6 +82,27 @@ Tweetinvi streams use events to notify users that it received a message from the
 *Withheld Events*
 * TweetWitheld: notifies that a tweet has withheld within your country
 * UserWitheld: notifies that a user has been withheld within your country
+
+## Stream and Credentials
+Before version 0.9.9.x, streams were using the credentials of the Thread invoking the `StartStream` method. To simplify the development of complex multi-threaded application a new mechanism is used by `Streams` to retrieve the credentials.
+
+**Version 0.9.10.x**
+* All types of `Streams` now uses the credentials of the thread where they are created.
+``` c#
+var stream = Stream.CreateSampleStream(); // This is using the credentials of the Thread
+```
+* All types of `Streams` can now be created by specifying an `ITwitterCredentials`. When this value is set, it will be used by the stream to authenticate.
+``` c#
+var creds = new TwitterCredentials(...);
+var stream = Stream.CreateSampleStream(creds);
+```
+* Streams credentials can now be changed manually when the stream is NOT RUNNING.
+``` c#
+var stream = Stream.CreateSampleStream();
+// The stream currently uses the thread credentials
+var newCreds= new TwitterCredentials(...);
+stream.Credentials = newCreds; // The stream will now be using the newCreds
+```
 
 ## Sample Stream
 The sample stream is the easiest type of stream to interact with. It simply returns 1% of all the public tweets published on Twitter at any time. Twitter randomly selects one tweet for every 100 tweets and publishes this Tweet in the stream.
