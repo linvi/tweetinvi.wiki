@@ -22,7 +22,7 @@ Tweetinvi has been designed to be simple to use. Once you have set up your crede
 Here is the code to publish 'Hello World' on your Timeline.
 ``` c#
 // Set up your credentials (https://apps.twitter.com)
-TwitterCredentials.SetCredentials("Access_Token", "Access_Token_Secret", "Consumer_Key", "Consumer_Secret");
+Auth.SetUserCredentials("CONSUMER_KEY", "CONSUMER_SECRET", "ACCESS_TOKEN", "ACCESS_TOKEN_SECRET");
 
 // Publish the Tweet "Hello World" on your Timeline
 Tweet.PublishTweet("Hello World!");
