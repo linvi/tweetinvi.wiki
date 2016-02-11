@@ -1,6 +1,7 @@
 ## Compatibility
 
 The Tweetinvi DLLs being Portable Class Libraries should be 100% compatible with Xamarin Android, iOS and Mono projects targeting a version of Mono compatible with .NET 4.0.
+
 I am personally performing minor testing on the Xamarin Android and the Mono platforms but please send as much feedback as you can!
 
 ## Issues with Mono
