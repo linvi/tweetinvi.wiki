@@ -1,15 +1,14 @@
+## Before you start - [PLEASE READ]
+Please verify that the time of your machine is correctly set up (both the time and the region).
+
+Twitter verifies the DateTime issued when performing a request. If the DateTime is not the same as their servers, all WebRequests to the API will result in a 401 status code (UnAuthorized). When a 401 exception is received, Tweetinvi will either throw the Exception or return _null_ to all your operations.
+
 ## Overview
-* [Before you start](#before-you-start---important)
-* [Let's get it started](#lets-get-it-started)
+ * [Let's get it started](#lets-get-it-started)
  * [Configure your credentials](#configure-your-credentials)
  * [Let's code with statics](#lets-code-with-statics)
  * [Let's code with objects](#lets-code-with-objects)
  * [Static References](#static-references)
-
-## Before you start - [Important]
-Please verify that the time of your machine is correctly set up (both the time and the region).
-
-Twitter verifies the DateTime issued when performing a request. If the DateTime is not the same as their servers, all WebRequests to the API will result in a 401 status code (UnAuthorized). When a 401 exception is received, Tweetinvi will either throw the Exception or return _null_ to all your operations.
 
 ## Let's get it started!
 ### Configure your credentials
