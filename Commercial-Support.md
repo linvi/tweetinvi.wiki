@@ -36,3 +36,9 @@ Donation does not give you access to commercial support but we do appreciate any
 To thank you for your support we will double our efforts to help you when you need us!
 
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4W8BCYB4FVSN6)
+
+### Contact Me
+You can contact me on Gitter (github chat) :
+
+* https://gitter.im/linvi (private channel)
+* https://gitter.im/linvi/tweetinvi (public channel)
