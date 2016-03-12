@@ -1,9 +1,9 @@
 ## Overview
-A `AuthenticatedUser` is a `User` who is associated with a set of credentials. This `User` therefore has additional methods that will use these credentials.
+An `AuthenticatedUser` is a `User` who is associated with a set of credentials. This `User` therefore has additional methods that will use his own credentials.
 
 ## Let's code!
-#### Create a Logged User
-A `AuthenticatedUser` can be created using the current thread set of credentials, or you can use a set of credentials and create it from the `User.GetAuthenticatedUser` method.
+#### Create an Authenticated User
+An `AuthenticatedUser` can be created using the current thread set of credentials, or you can use a set of credentials and create it from the `User.GetAuthenticatedUser` method.
 ```C#
 // Get the AuthenticatedUser from the current thread credentials
 var authenticatedUser = User.GetAuthenticatedUser();
@@ -13,9 +13,9 @@ var userCredentials = TwitterCredentials.CreateCredentials("access_t", "access_t
 var authenticatedUser = User.GetAuthenticatedUser(userCredentials);
 ```
 
-#### Work with the Logged User
-A `AuthenticatedUser` contains a new set of methods in addition to the one available from the `User` class.
-When invoking any of these new methods from the AuthenticatedUser, the operation will use the credentials associated with this user (`authenticatedUser.Credentials`).
+#### Work with the Authenticated User
+An `AuthenticatedUser` contains a new set of methods in addition to the one available from the `User` class.
+When invoking any of these new methods from the `AuthenticatedUser`, the operation will use the credentials associated with this user (`authenticatedUser.Credentials`).
 
 For example you can get his Home Timeline, his account settings, private messages...
 
