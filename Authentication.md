@@ -77,7 +77,7 @@ public ActionResult ValidateTwitterAuth()
     var userCreds = CredentialsCreator.GetCredentialsFromVerifierCode(verifierCode, authorizationId);
 
     // Do whatever you want with the user now!
-    ViewBag.User = Tweetinvi.User.GetLoggedUser(userCreds);
+    ViewBag.User = Tweetinvi.User.GetAuthenticatedUser(userCreds);
     return View();
 }
 ```
