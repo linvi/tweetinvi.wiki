@@ -6,7 +6,7 @@
 
 ## Let's code
 * [[Authentication]]
-* [[Logged User]]
+* [[Authenticated User]]
 * [[Tweets]]
 * [[Users]]
  * [[Friendships]]
