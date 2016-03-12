@@ -10,7 +10,7 @@ Let's enjoy the fabulous world of Tweetinvi!
 
 ## Let's code
 * [[Authentication]]
-* [[Logged User]]
+* [[Authenticated User]]
 * [[Tweets]]
 * [[Users]]
  * [[Friendships]]
