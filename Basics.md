@@ -37,7 +37,7 @@ Here are few examples:
 Tweet.PublishTweet("@TweetinviApi rocks!");
 
 // Get the details of the Logged User
-var loggedUser = User.GetLoggedUser();
+var authenticatedUser = User.GetAuthenticatedUser();
 
 // Get my Home Timeline
 var tweets = Timeline.GetHomeTimeline();
@@ -45,14 +45,14 @@ var tweets = Timeline.GetHomeTimeline();
 ### Let's code with objects!
 Static classes allow developers to get objects and information back from Twitter. Each type of object contains a set of methods that you will be able to use in order to update them or get additional information.
 
-The best example is the `LoggedUser` class, which gives access to a whole set of operations that can be performed on the account.
+The best example is the `AuthenticatedUser` class, which gives access to a whole set of operations that can be performed on the account.
 
 ``` C#
-// Get a LoggedUser object from the static class User
-var loggedUser = User.GetLoggedUser();
+// Get a AuthenticatedUser object from the static class User
+var authenticatedUser = User.GetAuthenticatedUser();
 
-// Get and AccountSettings object from the loggedUser object
-var settings = loggedUser.GetAccountSettings();
+// Get and AccountSettings object from the authenticatedUser object
+var settings = authenticatedUser.GetAccountSettings();
 ```
 
 ### Static References
