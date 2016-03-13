@@ -36,7 +36,7 @@ Here are few examples:
 // Publish a tweet
 Tweet.PublishTweet("@TweetinviApi rocks!");
 
-// Get the details of the Logged User
+// Get the details of the Authenticated User
 var authenticatedUser = User.GetAuthenticatedUser();
 
 // Get my Home Timeline
