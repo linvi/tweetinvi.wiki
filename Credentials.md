@@ -46,7 +46,7 @@ Using `Auth.SetCredentials();` in a thread will not affect the credentials of th
 ## Let's code
 There are 3 ways to use credentials in Tweetinvi. 
 
-The most common one is to set up the credentials globally. When set up globally, any method invoked by the developer will use these specific credentials (PS: LoggedUser operations are a special case, please read below to know more).
+The most common one is to set up the credentials globally. When set up globally, any method invoked by the developer will use these specific credentials (PS: AuthenticatedUser operations are a special case, please read below to know more).
 
 ``` C#
 // Applies credentials for the current thread. If used for the first time, set up the ApplicationCredentials
@@ -68,14 +68,14 @@ var tweet = Auth.ExecuteOperationWithCredentials(creds, () =>
 });
 ```
 
-The last solution is to use the LoggedUser. Logged user operations are pretty restricted but they will always perform actions with their original credentials.
+The last solution is to use the AuthenticatedUser. Authenticated user operations are pretty restricted but they will always perform actions with their original credentials.
 
 ``` C#
-// Get the ILoggedUser from the specified credentials
-var loggedUser = User.GetLoggedUser(creds);
+// Get the IAuthenticatedUser from the specified credentials
+var authenticatedUser = User.GetAuthenticatedUser(creds);
 
 // Perform an operation with creds - this is true even if the thread uses another set of credentials
-loggedUser.GetFriends();
+authenticatedUser.GetFriends();
 ```
 
 ## Application-Only Credentials
