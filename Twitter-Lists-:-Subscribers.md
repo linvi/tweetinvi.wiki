@@ -21,40 +21,40 @@ var isSubscribed = list.CheckUserSubscription(<user_identifier>);
 // Static TwitterList
 var isSubscribed = TwitterList.CheckIfUserIsAListMember(<list_identifier>, <user_identifier>);
 ```
-#### Subscribe Logged User to List
-To subscribe to a List, a user needs to be logged in. As a result, only `LoggedUsers` can subscribe to a List.
+#### Subscribe Authenticated User to List
+To subscribe to a List, a user needs to be authenticatedUserd in. As a result, only `AuthenticatedUsers` can subscribe to a List.
 
 ``` C#
-// LoggedUser instance
-var success = loggedUser.SubsribeToList(list);
+// AuthenticatedUser instance
+var success = authenticatedUserdUser.SubsribeToList(list);
 
-// Twitter List instance : Using the currently logged in user
-var success = list.SubscribeLoggedUserToList();
+// Twitter List instance : Using the currently authenticatedUserd in user
+var success = list.SubscribeAuthenticatedUserToList();
 
-// Twitter List instance : Using the LoggedUser parameter
-var success = list.SubscribeLoggedUserToList(<loggedUser>);
+// Twitter List instance : Using the AuthenticatedUser parameter
+var success = list.SubscribeAuthenticatedUserToList(<authenticatedUserdUser>);
 
-// Static TwitterList: Using the currently logged in user
+// Static TwitterList: Using the currently authenticatedUserd in user
 var success = TwitterList.SubsribeToList(list);
 
-// Static TwitterList: Using the LoggedUser parameter
-var success = TwitterList.SubsribeToList(list, <loggedUser>);
+// Static TwitterList: Using the AuthenticatedUser parameter
+var success = TwitterList.SubsribeToList(list, <authenticatedUserdUser>);
 ```
-#### UnSubscribe Logged User from List
+#### UnSubscribe Authenticated User from List
 This is the exact same concept as the subscribe operations.
 ``` c#
-// LoggedUser instance
+// AuthenticatedUser instance
 var success = lu.UnSubscribeFromList(list);
 
-// Twitter List instance : Using the currently logged in user
-var success = list.UnSubscribeLoggedUserFromList();
+// Twitter List instance : Using the currently authenticatedUserd in user
+var success = list.UnSubscribeAuthenticatedUserFromList();
 
-// Twitter List instance : Using the LoggedUser parameter
-var success = list.UnSubscribeLoggedUserFromList(<loggedUser>);
+// Twitter List instance : Using the AuthenticatedUser parameter
+var success = list.UnSubscribeAuthenticatedUserFromList(<authenticatedUserdUser>);
 
-// Static TwitterList: Using the currently logged in user
-var success = TwitterList.UnSubscribeLoggedUserFromList(list);
+// Static TwitterList: Using the currently authenticatedUserd in user
+var success = TwitterList.UnSubscribeAuthenticatedUserFromList(list);
 
-// Static TwitterList: Using the LoggedUser parameter
-var success = TwitterList.UnSubscribeLoggedUserFromList(list, <loggedUser>);
+// Static TwitterList: Using the AuthenticatedUser parameter
+var success = TwitterList.UnSubscribeAuthenticatedUserFromList(list, <authenticatedUserdUser>);
 ```
