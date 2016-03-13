@@ -57,7 +57,7 @@ var success = TwitterList.UpdateList(list, updateParameter);
 ```
 
 #### Delete a List
-You can only delete a that the authenticatedUserd user owns.
+You can only delete a that the authenticatedUser user owns.
 ``` C#
 // From a List object
 var success = list.Destroy();
