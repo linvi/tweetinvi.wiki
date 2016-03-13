@@ -2,7 +2,7 @@
 
 This type of stream is very useful. It allows you to get a wide variety of events related with a `User`. For example you can get informed when the user publishes a message, a friend or simply when anyone you follow does. You can get informed for incoming messages, new followers, new lists, and I could continue... (but I won't!)
 
-Below you can find a quick example demonstrating how to get notified when a new user is following the `LoggedUser`.
+Below you can find a quick example demonstrating how to get notified when a new user is following the `AuthenticatedUser`.
 
 ``` c#
 var stream = Stream.CreateUserStream();
@@ -29,7 +29,7 @@ us.StreamIsReady += (sender, args) =>
 Here is a list of these events.
 
 User Events ([[Learn more about users|Users]])
-* *LoggedUserProfileUpdated*
+* *AuthenticatedUserProfileUpdated*
 
 Tweet Events ([[Learn more about tweets|Tweets]])
 * *TweetCreatedByMe*
@@ -56,13 +56,13 @@ List Events ([[learn more about lists|Twitter Lists]])
 * *ListCreated*
 * *ListUpdated*
 * *ListDestroyed*
-* *LoggedUserAddedMemberToList*
-* *LoggedUserAddedToListBy*
-* *LoggedUserRemovedMemberFromList*
-* *LoggedUserRemovedFromListBy*
-* *LoggedUserSubscribedToListCreatedBy*
+* *AuthenticatedUserAddedMemberToList*
+* *AuthenticatedUserAddedToListBy*
+* *AuthenticatedUserRemovedMemberFromList*
+* *AuthenticatedUserRemovedFromListBy*
+* *AuthenticatedUserSubscribedToListCreatedBy*
 * *UserSubscribedToListCreatedByMe*
-* *LoggedUserUnsubscribedToListCreatedBy*
+* *AuthenticatedUserUnsubscribedToListCreatedBy*
 * *UserUnsubscribedToListCreatedByMe*
 
 Block Events ([[Learn more about block|Report and Block]])
