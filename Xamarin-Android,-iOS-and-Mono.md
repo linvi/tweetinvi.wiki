@@ -61,15 +61,15 @@ This issue can be fixed by copying the library `System.Net.Http` from the nuget 
 ``` c#
 Unhandled Exception:
 System.NullReferenceException: Object reference not set to an instance of an object
-  at Tweetinvi.Factories.User.UserFactory.GetLoggedUser (ITwitterCredentials credentials, IGetLoggedUserParameters parameters) <0x3c271d8 + 0x00151>
+  at Tweetinvi.Factories.User.UserFactory.GetAuthenticatedUser (ITwitterCredentials credentials, IGetAuthenticatedUserParameters parameters) <0x3c271d8 + 0x00151>
  in <filename unknown>:0
-  at Tweetinvi.User.GetLoggedUser (ITwitterCredentials credentials, IGetLoggedUserParameters parameters) <0x3c26570 + 0x00026> in <filename unknown>
+  at Tweetinvi.User.GetAuthenticatedUser (ITwitterCredentials credentials, IGetAuthenticatedUserParameters parameters) <0x3c26570 + 0x00026> in <filename unknown>
 :0
   at Examplinvi.Program.Main () <0x3b91118 + 0x000eb> in <filename unknown>:0
 [ERROR] FATAL UNHANDLED EXCEPTION: System.NullReferenceException: Object reference not set to an instance of an object
-  at Tweetinvi.Factories.User.UserFactory.GetLoggedUser (ITwitterCredentials credentials, IGetLoggedUserParameters parameters) <0x3c271d8 + 0x00151>
+  at Tweetinvi.Factories.User.UserFactory.GetAuthenticatedUser (ITwitterCredentials credentials, IGetAuthenticatedUserParameters parameters) <0x3c271d8 + 0x00151>
  in <filename unknown>:0
-  at Tweetinvi.User.GetLoggedUser (ITwitterCredentials credentials, IGetLoggedUserParameters parameters) <0x3c26570 + 0x00026> in <filename unknown>
+  at Tweetinvi.User.GetAuthenticatedUser (ITwitterCredentials credentials, IGetAuthenticatedUserParameters parameters) <0x3c26570 + 0x00026> in <filename unknown>
 :0
   at Examplinvi.Program.Main () <0x3b91118 + 0x000eb> in <filename unknown>:0
 ```
