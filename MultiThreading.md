@@ -17,9 +17,9 @@ To ensure that you do not have any issue with your async/await function please d
 ``` c#
 // This method will initialize the credentials and configuration of the new Task with the same
 // values stored in the Application wide configuration
-Task<ILoggedUser> userAsync = Sync.ExecuteTaskAsync(() =>
+Task<IAuthenticatedUser> userAsync = Sync.ExecuteTaskAsync(() =>
 {
-  return User.GetLoggedUser());
+  return User.GetAuthenticatedUser());
 }
 ```
 
@@ -45,7 +45,7 @@ Therefore if you want to start multiple threads in a very short amount of time p
 var t = new Thread(() =>
 {
     Auth.SetUserCredentials("", "", "", "");
-    var user = User.GetLoggedUser();
+    var user = User.GetAuthenticatedUser();
 });
            
 t.Start();
