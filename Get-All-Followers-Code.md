@@ -40,7 +40,7 @@ private static IEnumerable<IIdsCursorQueryResultDTO> GetFollowerIds(string usern
 
 The following code demonstrates how to use the previous method.
 ``` c#
-RateLimit.RateLimitTrackerOption = RateLimitTrackerOptions.TrackOnly;
+RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.TrackOnly;
 
 long nextCursor = -1;
 
