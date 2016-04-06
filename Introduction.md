@@ -10,9 +10,7 @@ First of all, welcome to Tweetinvi. This documentation will give you a quick tou
 ## A Twitter .NET C# library
 Tweetinvi is a .NET C# library that allows developers to easily and reliably interact with Twitter. It gives you the opportunity to focus on the business logic of your application.
 
-The Tweetinvi project is open source and can be found on https://tweetinvi.codeplex.com.
-
-**Tweetinvi is also available on [nuget](https://www.nuget.org/packages/TweetinviAPI/)**:
+**Tweetinvi is available github and on [nuget](https://www.nuget.org/packages/TweetinviAPI/)**:
 
     Install-Package TweetinviAPI
 
