@@ -30,7 +30,7 @@ var multiRequestResult = TwitterList.AddMultipleMembersToList(<list_identifier>,
 You can check if a user is a member of a list.
 ``` c#
 var isMember = list.CheckUserMembership(<user_identifier>);
-var isMember = TwitterList.CheckIfUserIsAListSubscriber(<list_identifier>, <user_identifier>);
+var isMember = TwitterList.CheckIfUserIsAListMember(<list_identifier>, <user_identifier>);
 ```
 #### Remove Members from a List
 ``` C#
