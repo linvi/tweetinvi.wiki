@@ -1,6 +1,6 @@
 Here is the list of these great companies that help me in my day to day work.
 
-![Resharper](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/resharper.png) ![Xamarin](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/xamarin.png) ![BrowserStack](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/browserstack.png) ![Twitter](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/twitter.png)
+![Resharper](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/resharper.png) ![Webstorm](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/webstorm.png) ![Xamarin](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/xamarin.png) ![BrowserStack](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/browserstack.png) ![Twitter](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/twitter.png)
 
 * [Resharper](https://www.jetbrains.com/resharper/) and [Intellij'Idea](https://www.jetbrains.com/idea/) from Jetbrains
 * [Xamarin](https://xamarin.com) for their ios and Android platforms
