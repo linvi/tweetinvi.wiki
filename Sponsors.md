@@ -2,10 +2,10 @@ Here is the list of these great companies that help me in my day to day work.
 
 ![Resharper](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/resharper.png) ![Webstorm](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/webstorm.png) ![Xamarin](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/xamarin.png) ![BrowserStack](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/browserstack.png) ![Twitter](https://raw.githubusercontent.com/linvi/tweetinvi.issues/master/twitter.png)
 
-* [Resharper](https://www.jetbrains.com/resharper/) and [Intellij'Idea](https://www.jetbrains.com/idea/) from Jetbrains
-* [Xamarin](https://xamarin.com) for their ios and Android platforms
+* [ReSharper](https://www.jetbrains.com/resharper/) and [WebStorm](https://www.jetbrains.com/idea/) from JetBrains.
+* [Xamarin](https://xamarin.com) for their ios and Android platforms.
 * [NetBalancer](https://netbalancer.com) for throttling the connection and ensure Tweetinvi copes with it.
-* [BrowserStack](https://www.browserstack.com) for the ability to test the websites on different platforms
+* [BrowserStack](https://www.browserstack.com) for the ability to test the websites on different platforms.
 * [Twitter](https://dev.twitter.com) for granting elevated privileges.
 
 I want to say a big thank you to all these companies that support Open Source development!
