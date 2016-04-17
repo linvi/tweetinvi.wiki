@@ -1,4 +1,7 @@
-[[Documentation for Tweetinvi before 0.9.9.x|Authentication-before-0.9.9.x]]
+### Previous documentation
+
+* [[Documentation for 0.9.10.x and 0.9.11.x|Authentication-for-0.9.10.x-and-0.9.11.x]]
+* [[Documentation for Tweetinvi before 0.9.9.x|Authentication-before-0.9.9.x]]
 
 ## Overview
 Twitter allows developers to authenticate users against their application credentials. The API gives access to two different mechanisms that we will name **URL redirect** authentication and **PIN-based** authentication.
@@ -20,20 +23,20 @@ The PIN-based authentication process is quite simple.
 Now let's see how Tweetinvi simplifies this process.
 
 ``` c#
-// Create a new set of credentials for the application
+// Create a new set of credentials for the application.
 var appCredentials = new TwitterCredentials("CONSUMER_KEY", "CONSUMER_SECRET");
 
-// Go to the URL so that Twitter authenticates the user and gives him a PIN code
-var url = CredentialsCreator.GetAuthorizationURL(appCredentials);
+// Init the authentication process and store the related `AuthenticationContext`.
+var authenticationContext = AuthFlow.InitAuthentication(appCredentials);
 
-// This line is an example, on how to make the user go on the URL
-Process.Start(url);
+// Go to the URL so that Twitter authenticates the user and gives him a PIN code.
+Process.Start(authenticationContext.AuthorizationURL);
 
 // Ask the user to enter the pin code given by Twitter
 var pinCode = Console.ReadLine();
 
 // With this pin code it is now possible to get the credentials back from Twitter
-var userCredentials = CredentialsCreator.GetCredentialsFromVerifierCode(pinCode, appCredentials);
+var userCredentials = AuthFlow.CreateCredentialsFromVerifierCode(pinCode, authenticationContext);
 
 // Use the user credentials in your application
 Auth.SetCredentials(userCredentials);
@@ -46,7 +49,7 @@ The Redirect URL authentication process is also quite a straightforward process.
 2. Ask the user to go to this URL.
 3. Twitter will ask the user to authenticate and accept the permissions requested by your Twitter application.
 4. If the user accepts, Twitter will redirect the user to the specified URL and provide some credentials information as URL parameters.
-5. With this information, Twitter can now issue a new OAuth Token available from a WebRequest.
+5. With this information, Twitter can now issue a new OAuth Token available from an `HttpRequest`.
 
 The following example is for ASP.NET developers using MVC. I will separate the process in 2 routes:
 * User wants to authenticate with Twitter, he is redirected to twitter.com to authenticate.
@@ -60,9 +63,9 @@ public ActionResult TwitterAuth()
 
     // Specify the url you want the user to be redirected to
     var redirectURL = "http://" + Request.Url.Authority + "/Home/ValidateTwitterAuth";
-    var url = CredentialsCreator.GetAuthorizationURL(appCreds, redirectURL);
+    var authenticationContext = AuthFlow.InitAuthentication(appCreds, redirectURL);
 
-    return new RedirectResult(url);
+    return new RedirectResult(authenticationContext.AuthorizationURL);
 }
 ```
 
@@ -74,7 +77,7 @@ public ActionResult ValidateTwitterAuth()
     var authorizationId = Request.Params.Get("authorization_id");
 
     // Create the user credentials
-    var userCreds = CredentialsCreator.GetCredentialsFromVerifierCode(verifierCode, authorizationId);
+    var userCreds = AuthFlow.CreateCredentialsFromVerifierCode(verifierCode, authorizationId);
 
     // Do whatever you want with the user now!
     ViewBag.User = Tweetinvi.User.GetAuthenticatedUser(userCreds);
@@ -97,7 +100,7 @@ When calling `GetAuthorizationURL`, Tweetinvi makes a WebRequest to Twitter whic
 
 Behind the scene Tweetinvi stores this information within the `applicationCredentials` and a local credentials store. During the second part of the process Tweetinvi will use these two keys to generate the credentials.
 
-As a result, after being redirected you need to ensure that these two information are preserved. When calling the method `GetCredentialsFromVerifierCode`, you need to make sure that these two information are the same as they were after the call to `GetAuthorizationURL`.
+As a result, after being redirected you need to ensure that these two information are preserved. When calling the method `CreateCredentialsFromVerifierCode`, you need to make sure that these two information are the same as they were after the call to `InitAuthentication`.
 
 If the authorization key are not set in the credentials, Tweetinvi will attempt to use its cache. If the credentials associated with the `authorization_id` cannot be found Tweetinvi will throw an Exception.
 
