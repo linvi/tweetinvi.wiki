@@ -20,21 +20,18 @@ var trendTermToSearch = trends.Trends.ToList()[0].Name;
 var tweets = Search.SearchTweets(trendTermToSearch);
 ```
 
-## Missing methods
-Tweetinvi 0.9.10.0 and below does not yet have an implementation for 2 endpoints related with trends. Below you can find how to access these endpoints via the [custom queries tool](https://github.com/linvi/tweetinvi/wiki/Custom-Queries).
-
-* [Available trends locations](https://dev.twitter.com/rest/reference/get/trends/available)
+## Available Trends Locations 
 
 This endpoint give you a list of location that can be used to get retrieve Trends.
 
 ``` c#
-var trendLocations = TwitterAccessor.ExecuteGETQuery<IEnumerable<ITrendLocation>>("https://api.twitter.com/1.1/trends/available.json");
+var trendLocations = Trends.GetAvailableTrendLocations();
 ```
 
-* [Trends close to where you are](https://dev.twitter.com/rest/reference/get/trends/closest)
+## Closest Trends Locations
 
 This endpoint give you a list of the closest locations that have trending topics.
 
 ``` c#
-var trendLocations = TwitterAccessor.ExecuteGETQuery<IEnumerable<ITrendLocation>>("https://api.twitter.com/1.1/trends/closest.json?lat=37.781157&long=-122.400612831116");
+var closestTrendLocations = Trends.GetClosestTrendLocations(new Coordinates(37.8, -122.4));
 ```
