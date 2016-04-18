@@ -33,5 +33,5 @@ var trendLocations = Trends.GetAvailableTrendLocations();
 This endpoint give you a list of the closest locations that have trending topics.
 
 ``` c#
-var closestTrendLocations = Trends.GetClosestTrendLocations(new Coordinates(37.8, -122.4));
+var closestTrendLocations = Trends.GetClosestTrendLocations(37.8, -122.4);
 ```
