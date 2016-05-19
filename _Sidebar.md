@@ -20,6 +20,7 @@
 ## Go further
 * [[Custom Queries]]
 * [[MultiThreading]]
+* [[Serialization and Deserialization]]
 * [[Tweetinvi Events]]
 * [[Account Settings]]
 * [[Twitter Lists]]
