@@ -1,5 +1,6 @@
 ## Overview
 As part of release 0.9.13.0, Tweetinvi will partially support serialization and deserialization.
+I would like to express a special thanks to @tsconn23 for his help on the matter.
 
 ### Serialization
 The library currently supports `IUserDTO` and `ITweetDTO` serialization into `json`.
