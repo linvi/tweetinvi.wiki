@@ -23,6 +23,32 @@ var video = File.ReadAllBytes("path");
 var media = Upload.UploadVideo(video);
 ```
 
+### Publish Tweet with media 
+To include a media to a Tweet simply set the `Medias` property.
+
+``` c#
+var tweet = Tweet.PublishTweet("hello", new PublishTweetOptionalParameters
+{
+    Medias = { media }
+});
+```
+
+### Upload Status (Video)
+When a video is uploaded, Twitter will take some time to process it. If you try to add the media as soon as you've finished uploading it, you might end up with no video attached to it.
+
+Upload status give you information about the state of the processing on the Twitter servers.
+
+``` c#
+var binary = File.ReadAllBytes(@"video_path");
+var media = Upload.UploadVideo(binary);
+var status = Upload.GetMediaStatus(media);
+
+if (status.ProcessingInfo.State == "succeeded")
+{
+    // You can now publish your tweet
+}
+```
+
 ### Chunked Uploads
 Chunked upload allows developer to upload videos but it more specifically allow developers to upload any binary in multiple steps.
 
