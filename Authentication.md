@@ -56,6 +56,8 @@ The following example is for ASP.NET developers using MVC. I will separate the p
 * User has successfully authenticated and is redirected back to our website.
 
 ``` c#
+private IAuthenticationContext _authenticationContext;
+
 // Step 1 : Redirect user to go on Twitter.com to authenticate
 public ActionResult TwitterAuth()
 {
@@ -63,7 +65,7 @@ public ActionResult TwitterAuth()
 
     // Specify the url you want the user to be redirected to
     var redirectURL = "http://" + Request.Url.Authority + "/Home/ValidateTwitterAuth";
-    var authenticationContext = AuthFlow.InitAuthentication(appCreds, redirectURL);
+    _authenticationContext = AuthFlow.InitAuthentication(appCreds, redirectURL);
 
     return new RedirectResult(authenticationContext.AuthorizationURL);
 }
@@ -74,10 +76,9 @@ public ActionResult ValidateTwitterAuth()
 {
     // Get some information back from the URL
     var verifierCode = Request.Params.Get("oauth_verifier");
-    var authorizationId = Request.Params.Get("authorization_id");
 
     // Create the user credentials
-    var userCreds = AuthFlow.CreateCredentialsFromVerifierCode(verifierCode, authorizationId);
+    var userCreds = AuthFlow.CreateCredentialsFromVerifierCode(verifierCode, _authenticationContext);
 
     // Do whatever you want with the user now!
     ViewBag.User = Tweetinvi.User.GetAuthenticatedUser(userCreds);
@@ -90,6 +91,23 @@ https://my_redirect_url.com?oauth_token={token}&oauth_verifier={verifier}&author
 
 As you can see Twitter will provide 3 parameters in the query, `oauth_token`, `oauth_verifier` and 'authorization_id'. Please do not use any of these parameters in your callbackURL.
 
+NOTE
+
+``` c#
+// If you cannot store the IAuthentication context you will need to store the following data :
+// AuthenticationContext.Token - It contains your credentials as well as keys required for the process.
+
+var token = new AuthenticationToken()
+{
+    AuthorizationKey = "<from_db>",
+    AuthorizationSecret = "<from_db>",
+    ConsumerCredentials = creds
+};
+
+// And then instead of passing the AuthenticationContext, just pass the AuthenticationToken
+var verifierCode = Request.Params.Get("oauth_verifier");
+var userCreds = AuthFlow.CreateCredentialsFromVerifierCode(verifierCode, token );
+```
 ## Web Application Considerations
 If you write a web application, it is important that you understand how the `applicationCredentials` are used and updated by Tweetinvi.
 
