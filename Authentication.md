@@ -91,12 +91,11 @@ https://my_redirect_url.com?oauth_token={token}&oauth_verifier={verifier}&author
 
 As you can see Twitter will provide 3 parameters in the query, `oauth_token`, `oauth_verifier` and 'authorization_id'. Please do not use any of these parameters in your callbackURL.
 
-NOTE
+**NOTE:**
+
+If you cannot store the IAuthentication context you will need to store the `AuthenticationContext.Token`. It contains your credentials as well as keys required for the process.
 
 ``` c#
-// If you cannot store the IAuthentication context you will need to store the following data :
-// AuthenticationContext.Token - It contains your credentials as well as keys required for the process.
-
 var token = new AuthenticationToken()
 {
     AuthorizationKey = "<from_db>",
