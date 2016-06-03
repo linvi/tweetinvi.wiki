@@ -9,7 +9,7 @@ An `AuthenticatedUser` can be created using the current thread set of credential
 var authenticatedUser = User.GetAuthenticatedUser();
 
 // Get a AuthenticatedUser from a specific set of credentials
-var userCredentials = TwitterCredentials.CreateCredentials("at", "ats", "ct", "cts");
+var userCredentials = Auth.CreateCredentials("at", "ats", "ct", "cts");
 var authenticatedUser = User.GetAuthenticatedUser(userCredentials);
 ```
 
