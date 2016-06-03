@@ -87,7 +87,8 @@ public ActionResult ValidateTwitterAuth()
 ```
 
 After being authenticated, Twitter will redirect the user to a URL with the following format : 
-`https://my_redirect_url.com?oauth_token={token}&oauth_verifier={verifier}&authorization_id={auth_id}`.
+
+`www.redirect.com?oauth_token={token}&oauth_verifier={verifier}&authorization_id={auth_id}`.
 
 As you can see Twitter will provide 3 parameters in the query, `oauth_token`, `oauth_verifier` and `authorization_id`. Please do not use any of these parameters in your callbackURL.
 
