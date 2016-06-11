@@ -71,7 +71,7 @@ stream.AddTrack("tweetinvi rocks");
 ```
 
 ## Filter by locations
-Twitter also allows you to filter tweets based on their geographic coordinates. 
+Twitter also allows you to filter tweets based on their geographic coordinates. The 2 coordinates represent a square box. 
 
 ``` c#
 // Either provide the two coordinates
@@ -81,6 +81,9 @@ stream.AddLocation(new Coordinates(-74,40), new Coordinates(-73,41));
 var centerOfNewYork = new Location(new Coordinates(-74,40), new Coordinates(-73,41));
 stream.AddLocation(centerOfNewYork);
 ```
+
+I like to use `.AddLocation(top_left, bottom_right)`.
+
 
 ## Filter by users
 Finally, the filtered streams can be filtered by users. The stream will return tweets created by the specified user. Like the two previous filters, you can simply add a user with the `stream.AddFollow` method.
