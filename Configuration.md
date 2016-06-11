@@ -1,3 +1,8 @@
+## Overview
+`TweetinviConfig` gives you access to multiple properties that you can configure to change how the library works.
+It includes the configuration of proxy, timeout and rate limits.
+
+## Proxy
 If you want to use a proxy Tweetinvi allow you to configure it directly in the `TweetinviConfig`.
 
 ``` c#
