@@ -30,7 +30,7 @@ If you regularly change the default application credentials or configuration set
 Task.Factory.StartNew(() =>
 {
     Auth.SetUserCredentials("", "", "", "");
-    TweetinviConfig.CURRENT_PROXY_URL = "my_proxy";
+    TweetinviConfig.ApplicationSettings.ProxyURL = "my_proxy";
     // ...
 });
 ```
