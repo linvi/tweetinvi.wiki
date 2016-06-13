@@ -1,5 +1,5 @@
 ## Getting Started
-* [[Introduction]]
+*#  [[Introduction]]
 * [[Basics]]
 * [[Credentials]]
 * [[Rate Limits]]
@@ -31,7 +31,7 @@
 * [[Custom Objects and Dependency Injection]]
 
 ## Others
-* [[401 Errors]]
+* **[[401 Errors]]**
 * [[ASP.NET consideration]]
 * [[Configuration]]
 * [[Report and Block]]
