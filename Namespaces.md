@@ -23,3 +23,9 @@ NOTE : `using Stream = Tweetinvi.Stream;` will allow you to prevent any ambiguou
 * `Tweetinvi.Models.DTO` contains all the Data Transfer Objects (DTO) that you could need for serialization.
 * `Tweetinvi.Core.Extensions` contains a set of useful extensions to help you. (e.g. `string.TweetLength()`).
 * `Tweetinvi.Json` contains the static classes to get json instead of objects from Twitter.
+
+## Tweetinvi.Core
+The previous namespaces have been designed to be accessed by developers.
+`Tweetinvi.Core` contains more classes/interfaces/enum that will allow you to access the core of Tweetinvi.
+
+This will be particularly useful if you use the `TweetinviContainer` static class that allow developers to change how Tweetinvi works or what it returns.
