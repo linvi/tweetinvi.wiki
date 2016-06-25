@@ -31,9 +31,9 @@ if (authenticatedUser == null) // Something went wrong but we don't know what
 ```
 
 ### Per request exception handling
-This solution will give you more control over the exception handling. But it will require that you add a try/catch around every method from the Tweetinvi library that actually execute a `WebRequest`. There are two type of exceptions that will be thrown
-* **Argument exception**: Argument exception will be thrown if parameters are missing or malformed. It is thrown before the request is sent to twitter API and indicates that something wrong with parameters. 
-* **Twitter exception** : These exceptions indicate that request has been created successfully but failed to execute successfully on twitter API end and returned some error.
+This solution will give you more control over the exception handling. But it will require that you add a try/catch around every method from the Tweetinvi library that actually execute a `HttpRequest`. 2 types of exceptions can be thrown :
+* `ArgumentException`: It will be thrown if the parameters are missing or invalid. It is thrown before the request is sent to twitter API and indicates that something wrong with parameters. 
+* `TwitterException` : It indicates that request has been created successfully but failed to execute.
 
 *Quick Example*
 ``` c#
@@ -48,13 +48,12 @@ try
 catch (ArgumentException ex)
 {
 	//Something went wrong with the arguments and request was not performed
-    Console.WriteLine("Request parameters are malformed : '{0}'", ex.Message);
+    Console.WriteLine("Request parameters are invalid: '{0}'", ex.Message);
 }
-
 catch (TwitterException ex)
 {
 	// Twitter API Request has been failed; Bad request, network failure or unauthorized request
-    Console.WriteLine("Something went wrong when we tried to access your account information : '{0}'", ex.TwitterDescription);
+    Console.WriteLine("Something went wrong when we tried to execute the http request : '{0}'", ex.TwitterDescription);
 }
 ```
 
