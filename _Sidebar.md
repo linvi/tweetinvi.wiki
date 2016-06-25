@@ -34,7 +34,7 @@
 * [[401 Errors]]
 * [[ASP.NET consideration]]
 * [[Configuration]]
-* [[Namespace]]
+* [[Namespaces]]
 * [[Report and Block]]
 * [[Twitter Help API]]
 * [[Saved Searches]]
