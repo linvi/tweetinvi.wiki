@@ -24,7 +24,7 @@ NOTE : `using Stream = Tweetinvi.Stream;` will allow you to prevent any ambiguou
 * `Tweetinvi.Core.Extensions` contains a set of useful extensions to help you. (e.g. `string.TweetLength()`).
 * `Tweetinvi.Json` contains the static classes to get json instead of objects from Twitter.
 
-## Tweetinvi.Core
+### Tweetinvi.Core
 The previous namespaces have been designed to be accessed by developers.
 `Tweetinvi.Core` contains more classes/interfaces/enum that will allow you to access the core of Tweetinvi.
 
