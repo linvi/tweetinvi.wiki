@@ -12,7 +12,7 @@ Tweetinvi provides the `ExceptionHandler` which goal is to make the life of deve
 
 Tweetinvi gives developers 2 ways to handle exceptions.
 * **Global Application Handling Mechanism (DEFAULT BEHAVIOR)** : You will be able to tell if the operation has failed because the result will either be null or false. But you will not be able to easily check which error caused the exception.
-* **Per request exception handling** : Every failing request will throw a `TwitterException`. This exception is a great way to identify what went wrong during the query. But it means that you will need to have a try/catch around each of your query.
+* **Per request exception handling** : Every method will throw an `ArgumentException` or `TwitterException`. This is a great way to identify what went wrong during the flow of method execution query. But it means that you will need to have a try/catch around each of your query.
 
 Please read the following parts so that you can compare the code and to understand when to use each of the solution.
 
@@ -31,7 +31,9 @@ if (authenticatedUser == null) // Something went wrong but we don't know what
 ```
 
 ### Per request exception handling
-This solution will give you more control over the exception handling. But it will require that you add a try/catch around every method from the Tweetinvi library that actually execute a `WebRequest`.
+This solution will give you more control over the exception handling. But it will require that you add a try/catch around every method from the Tweetinvi library that actually execute a `WebRequest`. There are two type of exceptions that will be thrown
+* **Argument exception**: Argument exception will be thrown if parameters are missing or malformed. It is thrown before the request is sent to twitter API and indicates that something wrong with parameters. 
+* **Twitter exception** : These exceptions indicate that request has been created successfully but failed to execute successfully on twitter API end and returned some error.
 
 *Quick Example*
 ``` c#
@@ -41,16 +43,24 @@ ExceptionHandler.SwallowWebExceptions = false;
 // Execute an operation
 try
 {
-    var authenticatedUser = User.GetAuthenticatedUser();
+    var authenticatedUser = User.GetAuthenticatedUser(null, new GetAuthenticatedUserParameters());
 }
+catch (ArgumentException ex)
+{
+	//Something went wrong with the arguments and request was not performed
+    Console.WriteLine("Request parameters are malformed : '{0}'", ex.Message);
+}
+
 catch (TwitterException ex)
 {
-	// Perform your custom exception handling for this specific problem
+	// Twitter API Request has been failed; Bad request, network failure or unauthorized request
     Console.WriteLine("Something went wrong when we tried to access your account information : '{0}'", ex.TwitterDescription);
 }
 ```
 
 ### Parameters Exceptions
-At the current time, Tweetinvi is almost always returning null or false if a parameter is invalid. This behavior should be changed in the coming releases of Tweetinvi. The objective of the `ExceptionHandler` isn't to manage all the exceptions for you but instead manage Twitter REST API issues.
-
-Therefore in release 0.9.9.x or 0.9.10.x, passing invalid parameters will throw exceptions.
+Tweetinvi will throw exception if a parameter is invalid. It will throw an exception of type `ArgumentException` and it is end user's responsibility to manage all the exceptions for their application. Parameter exceptions are turned off by-default and can be turned on using following settings
+``` c#
+// Disable the exception swallowing to allow exception to be thrown by Tweetinvi
+ExceptionHandler.SwallowWebExceptions = false;
+```
