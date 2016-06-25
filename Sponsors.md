@@ -10,4 +10,4 @@ Here is the list of these great companies that help me in my day to day work.
 * [Twitter](https://dev.twitter.com) for granting elevated privileges.
 * [OzCode](http://www.oz-code.com) for their amazing debugging tools.
 
-I want to say a big thank you to all these companies that support Open Source development!
+I want to say a big thank you to all these companies supporting the Open Source development!
