@@ -10,7 +10,7 @@ If you want to use a proxy Tweetinvi allow you to configure it directly in the `
 TweetinviConfig.CurrentThreadSettings.ProxyURL = "http://228.23.13.21:4287";
 
 // Proxy with password
-TweetinviConfig.CurrentThreadSettings.ProxyURL = "http://user:password@228.23.13.21:4287";
+TweetinviConfig.CurrentThreadSettings.ProxyURL = "http://username:password@228.23.13.21:4287";
 ```
 
 I have been reported that sometimes the proxy is not correctly applied. With not further information I have not fixed this problem but if you happen to encounter the same issue please try the following in your `web.config` or `app.config`.
