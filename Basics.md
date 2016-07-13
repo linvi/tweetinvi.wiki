@@ -18,7 +18,7 @@ The credentials contains two keys for the User also called Access Token, and two
 
 ``` c#
 // Set up your credentials
-TwitterCredentials.SetCredentials("Access_Token", "Access_Secret", "Consumer_Key", "Consumer_Secret");
+Auth.SetCredentials("Access_Token", "Access_Secret", "Consumer_Key", "Consumer_Secret");
 ```
 
 When the credentials have been set, all operations performed with Tweetinvi will use these credentials. 
