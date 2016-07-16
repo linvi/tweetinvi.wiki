@@ -29,7 +29,7 @@ This is the **recommended solution** for most developers as long as they make su
 
 ``` c#
 // Enable Automatic RateLimit handling
-RateLimit.RateLimitTrackerOption = RateLimitTrackerOptions.TrackAndAwait;
+RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.TrackAndAwait;
 ```
 
 ### RateLimit Tracking
@@ -40,7 +40,7 @@ The second option provided by Tweetinvi is the RateLimit tracking. In other word
 
 ``` c#
 // Enable RateLimit Tracking
-RateLimit.RateLimitTrackerOption = RateLimitTrackerOptions.TrackOnly;
+RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.TrackOnly;
 ```
 
 `TweetinviEvents` gives you the ability to check the RateLimits and decide of a strategy to adopt concerning a query.
@@ -82,7 +82,7 @@ Firstly we want to disable any RateLimit handling system.
 
 ``` c#
 // Default value of the RateLimit Tracker
-RateLimit.RateLimitTrackerOption = RateLimitTrackerOptions.None;
+RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.None;
 ```
 
 #### Tools
