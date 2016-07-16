@@ -22,7 +22,7 @@ var matchingTweets = Search.SearchTweets("tweetinvi");
 We have tried to simplify the access to the search api in Tweetinvi by providing additional parameters that you can set as followed.
 
 ``` c#
-var searchParameter = new TweetSearchParameters("tweetinvi")
+var searchParameter = new SearchTweetsParameters("tweetinvi")
 {
     GeoCode = new GeoCode(-122.398720, 37.781157, 1, DistanceMeasure.Miles),
     Lang = Language.English,
