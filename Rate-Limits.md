@@ -36,7 +36,7 @@ RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.TrackAndAwait;
 The second option provided by Tweetinvi is the RateLimit tracking. In other words, Tweetinvi will internally keep track of the RateLimits based on all the queries executed. This tracking is a good way to keep track of the RateLimits because it prevents you from
 
 * This solution is a good compromise between Manual and Automatic RateLimit handling. It allows a developer to rely on Tweetinvi to keep track of the RateLimits whilst deciding what to do when RateLimits have been exhausted.
-* In the other hand this solution is a bit more complex to implement.
+* On the other hand this solution is a bit more complex to implement.
 
 ``` c#
 // Enable RateLimit Tracking
