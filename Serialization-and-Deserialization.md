@@ -43,7 +43,8 @@ Tweetinvi comes with all the default classes. But you might want to be able to d
 Tweetinvi.JsonSerializer.Map<ITweet, ITweetDTO>(u => u.TweetDTO, Tweet.TweetFactory.GenerateTweetFromJson);
 ```
 
-`u => u.TweetDTO` informs Tweetinvi that it should should use the `TweetDTO` property of `ITweet` to serialize.
+* `u => u.TweetDTO` informs Tweetinvi that it should should use the 
+* `TweetDTO` property of `ITweet` to serialize.
 `Tweet.TweetFactory.GenerateTweetFromJson` informs Tweetinvi that it should use `GenerateTweetFromJson` to create an ITweet from a DTO.
 
 ## Using Newtonsoft
