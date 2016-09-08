@@ -29,11 +29,22 @@ To deserialiaze json into objects you can use the `ConvertJsonTo` method.
 var tweets = Tweetinvi.JsonSerializer.ConvertJsonTo<ITweet[]>(json);
 ```
 
-Again you can access this via the `ConvertJsonTo` string extension method.
+Again you can access this via the `.ConvertJsonTo` string extension method.
 
 ``` c#
 var tweets = json.ConvertJsonTo<ITweet[]>();
 ```
+
+### Custom
+Tweetinvi comes with all the default classes. But you might want to be able to deserialize your own class or any class not supported by the serializer. To help people with this problem we added the `.Map` static method that give people the ability to specify how the serialization/deserialization should work for your class.
+
+``` c#
+// This example shows that the serializer should use the `TweetDTO` property of `ITweet` to serialize.
+Tweetinvi.JsonSerializer.Map<ITweet, ITweetDTO>(u => u.TweetDTO, Tweet.TweetFactory.GenerateTweetFromJson);
+```
+
+`u => u.TweetDTO` informs Tweetinvi that it should should use the `TweetDTO` property of `ITweet` to serialize.
+`Tweet.TweetFactory.GenerateTweetFromJson` informs Tweetinvi that it should use `GenerateTweetFromJson` to create an ITweet from a DTO.
 
 ## Using Newtonsoft
 ### Serialization
