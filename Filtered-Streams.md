@@ -9,7 +9,7 @@ When you are done with this section please read the following:
 1. Filtered Stream [Events](#events)
 2. Filter by keywords and type of tweets using the [`AddTrack`](#filter-by-track-and-keywords) method.
 3. Filter by location using the [`AddLocation`](#filter-by-locations) method.
-4. [Filter by user using the [`AddFollow`](#filter-by-users) method.
+4. Filter by user using the [`AddFollow`](#filter-by-users) method.
 
 When at least one filter has been set up, you can start the stream. You can set up each of the criteria at the same time and each of them can contain multiple values.
 
