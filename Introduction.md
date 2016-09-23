@@ -39,7 +39,9 @@ Here are some principles that we consider for everything we do.
 
 Tweetinvi is a C# library that can target the **.NET Framework 4.0**.
 
-Tweetinvi is a 100% (no conditional code!) **Portable Class Library** (PCL). It means that the entire library is compatible with every version of Mono above 4.5.
+Tweetinvi can be used in **.NETCore** projects (library, console and ASPNET).
+
+Tweetinvi is a 100% **Portable Class Library** (PCL). It means that the entire library is compatible with every version of Mono above 4.5. 
 
 Here are some systems that you can target: 
 * **Linux** with Mono
