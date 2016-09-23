@@ -25,7 +25,7 @@ We have tried to simplify the access to the search api in Tweetinvi by providing
 var searchParameter = new SearchTweetsParameters("tweetinvi")
 {
     GeoCode = new GeoCode(-122.398720, 37.781157, 1, DistanceMeasure.Miles),
-    Lang = Language.English,
+    Lang = LanguageFilter.English,
     SearchType = SearchResultType.Popular,
     MaximumNumberOfResults = 100,
     Until = new DateTime(2015, 06, 02),
