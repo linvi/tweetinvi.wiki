@@ -51,7 +51,7 @@ Streams share a small set of optional parameters that you can set up.
 
 ``` c#
 // Filter Tweets by Languages
-stream.AddTweetLanguageFilter(Language.English);
+stream.AddTweetLanguageFilter(LanguageFilter.English);
 stream.AddTweetLanguageFilter("fr");
 
 // You can define how restrictive your tweets are
