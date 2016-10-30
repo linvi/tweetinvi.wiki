@@ -1,5 +1,5 @@
 ## Overview
-Twitter gives the ability to developers to search for Tweets and Users. Though you need to be aware that the Tweet results are limited to the past 1 to 2 weeks. 
+Twitter gives the ability to developers to search for Tweets and Users. Though you need to be aware that the Tweet results are limited to the past 6 to 9 days. 
 
 This restriction is quite significant for researchers who will probably consider this sample too limited. In such cases you will need to consider using the streams, especially the SampleStream and FilteredStream.
 
@@ -19,7 +19,7 @@ In order to create a search please read carefully how to format your search quer
 var matchingTweets = Search.SearchTweets("tweetinvi");
 ```
 
-We have tried to simplify the access to the search api in Tweetinvi by providing additional parameters that you can set as followed.
+We have tried to simplify the access to the Search API in Tweetinvi by providing additional parameters that you can set as followed.
 
 ``` c#
 var searchParameter = new SearchTweetsParameters("tweetinvi")
