@@ -87,10 +87,27 @@ Tweetinvi streams use events to notify users that it received a message from the
 Before version 0.9.9.x, streams were using the credentials of the Thread invoking the `StartStream` method. To simplify the development of complex multi-threaded application a new mechanism is used by `Streams` to retrieve the credentials.
 
 **Version 0.9.10.x**
-* All types of `Streams` now uses the credentials of the thread where they are created.
+* All types of `Streams` now **use the credentials of the thread where they are created**.
+It means that if you **create** a stream in `Thread1` and **start** a stream in `Thread2`, the stream will use the `Thread1` credentials unless you modify them manually as explained few lines below.
+
 ``` c#
-var stream = Stream.CreateSampleStream(); // This is using the credentials of the Thread
+// Thread1 credentials
+Auth.SetUserCredentials(thread1Credentials);
+
+// Create the stream and store the Thread1 credentials in stream.Credentials
+stream = Stream.CreateFilteredStream();
+
+// Thread2
+var t = new Thread(() =>
+{
+    // Thread2 credentials
+    Auth.SetUserCredentials(thread2Credentials);
+
+    // Uses Thread1 credentials by default
+    stream.StartStreamMatchingAllConditions();
+});
 ```
+
 * All types of `Streams` can now be created by specifying an `ITwitterCredentials`. When this value is set, it will be used by the stream to authenticate.
 ``` c#
 var creds = new TwitterCredentials(...);
