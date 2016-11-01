@@ -8,6 +8,7 @@ It is important to be aware that each query executed against the Twitter REST AP
 * [Application Credentials](#application-credentials)
 * [User Credentials](#user-credentials)
 * [Credentials and multi threadings](#credentials-and-multiple-threads)
+* [Streams and Credentials](#streams-and-credentials)
 * [Let's code](#lets-code)
 * [Application Only Credentials](#application-only-credentials)
 * [Get Credentials from Twitter Website](#get-credentials-from-twitter-website)
@@ -39,9 +40,15 @@ The user credentials contains the 2 following keys:
 You can get more information on how to generate user credentials information in [[Authentication]].
 
 ## Credentials and multiple threads
-Each thread uses its own set of credentials. When performing a WebRequest from a thread that is not the main thread, the default credentials will be a clone of the `Auth.ApplicationCredentials` property.
+Each thread uses its own set of credentials. When performing a HttpRequest from a thread that is not the main thread, the default credentials will be a clone of the `Auth.ApplicationCredentials` property.
 
 Using `Auth.SetCredentials();` in a thread will not affect the credentials of the other threads.
+
+## Streams and Credentials
+Note that STREAMS work differently with credentials than the REST API calls.
+A stream uses the credentials of the thread it was **created on** as opposed to the credentials of the thread it is **started**.
+
+You can learn more about credentials and streams here : https://github.com/linvi/tweetinvi/wiki/Streams#stream-and-credentials
 
 ## Let's code
 There are 3 ways to use credentials in Tweetinvi. 
