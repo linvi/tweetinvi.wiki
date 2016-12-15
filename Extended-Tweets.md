@@ -6,4 +6,6 @@ These tweets are different because the length of the text no longer include the 
 You can learn more about the changes of Extended Tweets at https://dev.twitter.com/overview/api/upcoming-changes-to-tweets.
 
 Here is a quick image representing how the length is calculated with new type of tweets ([source](https://dev.twitter.com/overview/api/upcoming-changes-to-tweets)).
+
+
 <img src="https://g.twimg.com/dev/documentation/image/image00_0.png" width="700" />
