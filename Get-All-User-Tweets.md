@@ -22,12 +22,13 @@ while (lastTweets.Length > 0 && allTweets.Count <= 3200)
     var idOfOldestTweet = lastTweets.Select(x => x.Id).Min();
     Console.WriteLine($"Oldest Tweet Id = {idOfOldestTweet}");
 
+    var numberOfTweetsToRetrieve = allTweets.Count > 3000 ? (3200 - allTweets.Count): 200;
     var timelineRequestParameters = new UserTimelineParameters
     {
         // MaxId ensures that we only get tweets that have been posted 
         // BEFORE the oldest tweet we received
         MaxId = idOfOldestTweet - 1,
-        MaximumNumberOfTweetsToRetrieve = allTweets.Count > 3000 ? (3200 - allTweets.Count): 200
+        MaximumNumberOfTweetsToRetrieve = numberOfTweetsToRetrieve
     };
 
     lastTweets = Timeline.GetUserTimeline(userId, timelineRequestParameters).ToArray();
