@@ -27,19 +27,24 @@ var suffix = tweet.Suffix; // pic.twitter.com/42
 You can also access some other metadata like :
 
 ``` c#
-int[] tweet.DisplayTextRange; // Contains the location of the text to display (content).
-IExtendedTweet tweet.ExtendedTweet;  // Contains all the information specific to extended tweets.
+// Contains the location of the text to display (content)
+int[] tweet.DisplayTextRange; 
+
+// Contains all the information specific to extended tweets
+IExtendedTweet tweet.ExtendedTweet;  
 ```
 
 ## Tweet Mode
 
 Twitter introduced a `TweetMode` that is either `compat` or `extended`. To make it simpler for developers, they will be able to set this value directly from the `TweetinviConfig` for the lifetime of a thread of for the entire application.
 
-`TweetinviConfig.CurrentThreadSettings.TweetMode = TweetMode.Extended;`
+``` c#
+TweetinviConfig.CurrentThreadSettings.TweetMode = TweetMode.Extended;
+```
 
 Note that by default this value will be null. When not set, Tweetinvi will not add the `tweet_mode` parameter to any of the endpoints that can use it.
 
-In addition to this, the `auto_populate_reply_metadata` has been added to the `PublishTweetOptionalParameters` class.
+In addition to this, the `auto_populate_reply_metadata` and `exclude_reply_userids` has been added to the `PublishTweetOptionalParameters` class.
 
 ## Tweet parts
 
