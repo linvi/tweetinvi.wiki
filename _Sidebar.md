@@ -8,6 +8,7 @@
 * [[Authentication]]
 * [[Authenticated User]]
 * [[Tweets]]
+ * [[Extended Tweets & TweetMode]]
 * [[Users]]
  * [[Friendships]]
 * [[Timelines]]
