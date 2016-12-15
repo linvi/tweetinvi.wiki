@@ -1,4 +1,4 @@
-## Extended Tweets
+## What are extended Tweets?
 In 2016, Twitter decided to change the way Tweets work and they decided to call them **Extended Tweets** 
 
 These tweets are different because the length of the text no longer include the `@username` that was considered as part of the 140 characters of the old generation of Tweets. In addition to this, the link to attachments are also no longer part of the 140 characters size limit.
