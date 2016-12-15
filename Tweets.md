@@ -16,7 +16,7 @@ Tweets are 140 characters text messages that can contain various information ent
 * [Oembeded Tweets](#oembed-tweet)
 
 ## Extended Tweets
-To help the developers to work with the new generation of Tweets, we have created a [dedicated page for Extended Tweets](https://github.com/linvi/tweetinvi/wiki/Extended-Tweets).
+To help the developers to work with the **new generation of Tweets**, we have created a [dedicated page for Extended Tweets](https://github.com/linvi/tweetinvi/wiki/Extended-Tweets).
 
 ## Let's code
 
