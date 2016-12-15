@@ -1,5 +1,8 @@
 ## Overview
 * [What are extended Tweets?](#what-are-extended-tweets)
+* [Extended Tweet Properties](#extended-tweet-properties)
+* [Tweet Mode](#tweet-mode)
+* [Tweet Parts](#tweet-parts)
 
 ## What are extended Tweets?
 In 2016, Twitter decided to change the way Tweets work and they decided to call them **Extended Tweets** 
