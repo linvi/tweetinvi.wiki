@@ -8,7 +8,7 @@ RateLimit.RateLimitTrackerMode = RateLimitTrackerMode.TrackAndAwait;
 
 RateLimit.QueryAwaitingForRateLimit += (sender, args) =>
 {
-    Console.WriteLine($"Query : {args.Query} is awaiting for rate limits to be available!");
+    Console.WriteLine($"Query : {args.Query} is awaiting for rate limits!");
 };
 
 long userId = <YOUR_USER_ID>;
@@ -24,7 +24,8 @@ while (lastTweets.Length > 0 && allTweets.Count <= 3200)
 
     var timelineRequestParameters = new UserTimelineParameters
     {
-        // We ensure that we only get tweets that have been posted BEFORE the oldest tweet we received
+        // MaxId ensures that we only get tweets that have been posted 
+        // BEFORE the oldest tweet we received
         MaxId = idOfOldestTweet - 1,
         MaximumNumberOfTweetsToRetrieve = allTweets.Count > 3000 ? (3200 - allTweets.Count): 200
     };
