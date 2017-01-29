@@ -59,6 +59,10 @@ The most common one is to set up the credentials globally. When set up globally,
 // Applies credentials for the current thread. If used for the first time, set up the ApplicationCredentials
 Auth.SetUserCredentials("CONSUMER_KEY", "CONSUMER_SECRET", "ACCESS_TOKEN", "ACCESS_TOKEN_SECRET");
 
+// Or
+ITwitterCredentials creds = new TwitterCredentials("CONSUMER_KEY", "CONSUMER_SECRET", "ACCESS_TOKEN", "ACCESS_TOKEN_SECRET");
+Auth.SetCredentials(creds);
+
 // When a new thread is created, the default credentials will be the Application Credentials
 Auth.ApplicationCredentials = new TwitterCredentials("CONSUMER_KEY", "CONSUMER_SECRET", "ACCESS_TOKEN", "ACCESS_TOKEN_SECRET");
 ```
