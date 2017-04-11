@@ -47,7 +47,7 @@ TweetinviConfig.CurrentThreadSettings.TweetMode = TweetMode.Extended;
 
 Note that by default this value will be null. When not set, Tweetinvi will not add the `tweet_mode` parameter to any of the endpoints that can use it.
 
-In addition to this, the `auto_populate_reply_metadata` and `exclude_reply_userids` has been added to the `PublishTweetOptionalParameters` class.
+In addition to this, the `auto_populate_reply_metadata` and `exclude_reply_user_ids` has been added to the `PublishTweetOptionalParameters` class.
 
 ## Tweet parts
 
