@@ -1,1 +1,0 @@
- Next Cursor always return 0
