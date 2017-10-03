@@ -49,7 +49,7 @@ if (status.ProcessingInfo.State == "succeeded")
 }
 ```
 
-NOTE : Please remember that Twitter allow the STATUS endpoint to be used only for videos with a media category set to `amplify_video`. Using a different media category will result in STATUS to throw a 503 exception.
+NOTE : Please remember that Twitter allow the STATUS endpoint to be used only for videos with a media category set to `tweet_video`. Using a different media category will result in STATUS to throw a 503 exception.
 
 ### Chunked Uploads
 Chunked upload allows developer to upload videos but it more specifically allow developers to upload any binary in multiple steps.
