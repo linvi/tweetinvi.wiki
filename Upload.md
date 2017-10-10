@@ -27,6 +27,11 @@ var media = Upload.UploadVideo(video);
 To include a media to a Tweet simply set the `Medias` property.
 
 ``` c#
+// If the media has been uploaded with a media_category (default for video)
+// you will need to wait for the upload to be processed as followed
+Upload.WaitForMediaProcessingToGetAllMetadata(media);
+
+// Now you can publish your tweet
 var tweet = Tweet.PublishTweet("hello", new PublishTweetOptionalParameters
 {
     Medias = { media }
