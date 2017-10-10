@@ -27,11 +27,6 @@ var media = Upload.UploadVideo(video);
 To include a media to a Tweet simply set the `Medias` property.
 
 ``` c#
-// If the media has been uploaded with a media_category (default for video)
-// you will need to wait for the upload to be processed as followed
-Upload.WaitForMediaProcessingToGetAllMetadata(media);
-
-// Now you can publish your tweet
 var tweet = Tweet.PublishTweet("hello", new PublishTweetOptionalParameters
 {
     Medias = { media }
@@ -46,12 +41,41 @@ Upload status give you information about the state of the processing on the Twit
 ``` c#
 var binary = File.ReadAllBytes(@"video_path");
 var media = Upload.UploadVideo(binary);
-var status = Upload.GetMediaStatus(media);
+```
 
-if (status.ProcessingInfo.State == "succeeded")
+The upload is completed but it does not mean it succeeded!
+
+``` c#
+if (!media.HasBeenUploaded)
 {
-    // You can now publish your tweet
+    // Something went wrong during the upload. Please retry or check the video type/settings.
+    return;
 }
+```
+
+Now we know that the upload has been successful. But we need to wait for Twitter to process it!
+You have 2 solutions to do so:
+
+``` c#
+// 1. Just await for Twitter to have processed the upload (RECOMMENDED)
+Upload.WaitForMediaProcessingToGetAllMetadata(media);
+
+// Now the media is ready to be used in a Tweet
+```
+
+``` c#
+// 2. Or you can do this process manually (NOT RECOMMENDED)
+var mediaUploadStatus = Upload.GetMediaStatus(media);
+
+while (mediaUploadStatus.ProcessingInfo.State != "succeeded")
+{
+    Thread.Sleep(1000); // or any logic you want to use 
+
+    // Request the status of the upload again
+    mediaUploadStatus = Upload.GetMediaStatus(media);
+}
+            
+// Now the media is ready to be used in a Tweet
 ```
 
 NOTE : Please remember that Twitter allow the STATUS endpoint to be used only for videos with a media category set to `tweet_video`. Using a different media category will result in STATUS to throw a 503 exception.
