@@ -34,6 +34,7 @@
 ## Others
 * [[401 Errors]]
 * [[ASP.NET consideration]]
+* [System Not found](https://github.com/linvi/tweetinvi/wiki/System.Net.Http-not-found-exception)
 * [[Configuration]]
 * [[Namespaces]]
 * [[Report and Block]]
