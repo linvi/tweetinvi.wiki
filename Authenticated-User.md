@@ -8,6 +8,8 @@ An `AuthenticatedUser` can be created using the current thread set of credential
 // Get the AuthenticatedUser from the current thread credentials
 var authenticatedUser = User.GetAuthenticatedUser();
 
+// OR
+
 // Get a AuthenticatedUser from a specific set of credentials
 var userCredentials = Auth.CreateCredentials("CONSUMER_KEY", "CONSUMER_SECRET", "ACCESS_TOKEN", "ACCESS_TOKEN_SECRET");
 var authenticatedUser = User.GetAuthenticatedUser(userCredentials);
