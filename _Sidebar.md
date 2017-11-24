@@ -8,7 +8,7 @@
 * [[Authentication]]
 * [[Authenticated User]]
 * [[Tweets]]
- * [[Extended Tweets & TweetMode]]
+ * [Extended Tweets & TweetMode](https://github.com/linvi/tweetinvi/wiki/Extended-Tweets-%26-TweetMode)
 * [[Users]]
  * [[Friendships]]
 * [[Timelines]]
