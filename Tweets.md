@@ -43,7 +43,7 @@ var reply = Tweet.PublishTweet("Tweetinvi loves you back", new PublishTweetOptio
 
 Lets take another example with geo localization.
 ``` c#
-var France = new Coordinates(longitude, latitude);
+var France = new Coordinates(latitude, longitude);
 var tweet = Tweet.PublishTweet("Some love from France!", new PublishTweetOptionalParameters
 {
     Coordinates = France
