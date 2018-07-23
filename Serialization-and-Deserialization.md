@@ -26,13 +26,15 @@ var json = tweets.ToJson();
 To deserialiaze json into objects you can use the `ConvertJsonTo` method.
 
 ``` c#
-var tweets = Tweetinvi.JsonSerializer.ConvertJsonTo<ITweet[]>(json);
+var tweetDTOs = Tweetinvi.JsonSerializer.ConvertJsonTo<ITweetDTO[]>(json);
+var tweets = Tweet.GenerateTweetsFromDTO(tweetDTOs);
 ```
 
 Again you can access this via the `.ConvertJsonTo` string extension method.
 
 ``` c#
-var tweets = json.ConvertJsonTo<ITweet[]>();
+var tweetDTOs = json.ConvertJsonTo<ITweetDTO[]>();
+var tweets = Tweet.GenerateTweetsFromDTO(tweetDTOs);
 ```
 
 ### Custom
