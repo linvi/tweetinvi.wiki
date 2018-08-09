@@ -4,6 +4,12 @@
 * [[Credentials]]
 * [[Rate Limits]]
 
+## * NEW * Webhooks and Account Activity
+
+* [[Webhooks]]
+* [[Webhooks Tutorial]]
+* [[Account Activity]]
+
 ## Let's code
 * [[Authentication]]
 * [[Authenticated User]]
