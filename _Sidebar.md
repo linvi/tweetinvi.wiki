@@ -7,8 +7,8 @@
 ## * NEW * Webhooks and Account Activity
 
 * [[Webhooks]]
-* [[Webhooks Tutorial]]
 * [[Account Activity]]
+* [Webhooks & Account Activity Tutorial](https://github.com/linvi/tweetinvi/wiki/Webhooks-&-Account-Activity-Tutorial)
 
 ## Let's code
 * [[Authentication]]
