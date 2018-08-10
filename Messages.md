@@ -38,10 +38,9 @@ var imageBinary = File.ReadAllBytes(imgPath);
 var uploadMediaParams = new UploadParameters()
 {
     Binary = imageBinary,
-    // Note that the media category must be set to the Dm prefixed variant of whatever
-    //  category of media you are uploading
     MediaCategory = Tweetinvi.Core.Public.Models.Enum.MediaCategory.DmImage
 };
+
 var media = Upload.UploadBinary(uploadMediaParams);
 
 // Publish the DM
@@ -49,6 +48,7 @@ var publishMsgParams = new PublishMessageParameters(text, recipientId)
 {
     AttachmentMediaId = media.MediaId
 };
+
 var message = Message.PublishMessage(publishMsgParams);
 
 if (message != null)
@@ -57,6 +57,38 @@ if (message != null)
 }
 ```
 
+### Publish Media with QuickReplyResponse
+
+``` c#
+var recipient = User.GetUserFromScreenName(USER_SCREEN_NAME_TO_TEST);
+
+// Publish the DM
+var publishMsgParams = new PublishMessageParameters("Do you like cheese?", recipientId)
+{
+    QuickReplyOptions = new IQuickReplyOption[]
+    {
+        new QuickReplyOption()
+        {
+            Label = "Yes",
+            Description = "Yes, I love cheese!",
+            Metadata = "1"
+        },
+        new QuickReplyOption()
+        {
+            Label = "No",
+            Description = "No, I do not love cheese...",
+            Metadata = "0"
+        }
+    }
+};
+
+var message = Message.PublishMessage(publishMsgParams);
+
+if (message != null)
+{
+    Console.WriteLine("Message published with ID {0}", message.Id);
+}
+```
 
 ### Destroy Messages
 
