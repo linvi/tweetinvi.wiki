@@ -1,3 +1,5 @@
+[Document for Tweetinvi < 4.x](https://github.com/linvi/tweetinvi/wiki/Messages-before-version-4.x)
+
 ## Overview
 Private Messages are messages that can be send between 2 users without having to display it publicly on a any `Timeline`. As a result all operation related with Messages will be performed through the authenticated user.
 
@@ -9,17 +11,10 @@ Private Messages are messages that can be send between 2 users without having to
 ### Get Messages
 
 ``` c#
-// Messages Received
-var latestMessagesReceived = Message.GetLatestMessagesReceived();
+var latestMessage = Message.GetLatestMessages();
 
-var latestMessagesReceivedParameters = new GetLatestMessagesReceivedRequestParameters();
-var latestMessagesReceived = Message.GetLatestMessagesReceived(latestMessagesReceivedParameters);
-
-// Messages Sent
-var latestMessagesSent = Message.GetLatestMessagesSent();
-
-var latestMessagesSentParameters = new GetLatestMessagesSentRequestParameters();
-var latestMessagesSent = Message.GetLatestMessagesSent(latestMessagesSentParameters);
+var receivedMessages = latestMessages.Where(x => x.SenderId != userId);
+var sentMessages = latestMessages.Where(x => x.SenderId == userId);esSentParameters);
 ```
 
 Get a specific message from its id.
@@ -27,19 +22,41 @@ Get a specific message from its id.
 var message = Message.GetExistingMessage(<user_identifier>);
 ```
 
-### Create Messages
+### Publish Message
 
 ``` c#
 // Single Line
 var message = Message.PublishMessage("Messages Rocks around here!", <user_identifier>);
-
-// Multiple Lines
-var message = Message.CreateMessage("Messages Rocks around here!");
-var success = message.Publish();
-
-// You can check if a message has been published
-var isPublished = message.IsMessagePublished;
 ```
+
+### Publish Message with Media
+
+``` c#
+var imageBinary = File.ReadAllBytes(imgPath);
+
+// Upload the image to Twitter
+var uploadMediaParams = new UploadParameters()
+{
+    Binary = imageBinary,
+    // Note that the media category must be set to the Dm prefixed variant of whatever
+    //  category of media you are uploading
+    MediaCategory = Tweetinvi.Core.Public.Models.Enum.MediaCategory.DmImage
+};
+var media = Upload.UploadBinary(uploadMediaParams);
+
+// Publish the DM
+var publishMsgParams = new PublishMessageParameters(text, recipientId)
+{
+    AttachmentMediaId = media.MediaId
+};
+var message = Message.PublishMessage(publishMsgParams);
+
+if (message != null)
+{
+    Console.WriteLine("Message published with ID {0}", message.Id);
+}
+```
+
 
 ### Destroy Messages
 
