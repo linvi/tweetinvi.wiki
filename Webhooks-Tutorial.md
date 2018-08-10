@@ -1,10 +1,16 @@
 ## Ngrok
 
+To develop the application you will need to access your machine from a public facing https url.
 
+Different solutions offer this, but I have been using Ngrok and I liked it simplicity.
+To use it, you will need to create an account, download the binary and execute the command `./ngrok.exe http 80`.
+
+This operation will give you a list of public url endpoints that you can use to register a webhook on Twitter.
+You will need to pick the `https` endpoint.
 
 ## The project
 
-First of all, we need to create a `HttpServer`. To do so lets create a AspNetCore server.
+First of all, we need to create a `HttpServer` that will be receive the webhooks calls from Twitter. To do so lets create a AspNetCore server.
 
 In the `Startup` file we want to inform the server that Tweetinvi will handle some of the requests received.
 
