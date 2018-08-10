@@ -6,4 +6,19 @@ It means that you no longer need multiple streams to handle multiple users but j
 
 Please read the following [tutorial](http://...) to create a HttpServer ready to handle webhooks.
 
+### What you need.
+
+Before starting you need to request access to a premium Twitter account.
+You can register to get such an account on : https://developer.twitter.com/en/apply
+
+After you have been approved you will be able to go to [Dev Environments](https://developer.twitter.com/en/account/environments).
+
+There you will be able to create a free `Account Activity API Sandbox` environment.
+
 ### Webhooks methods
+
+You can find all the endpoints available in the `Tweetinvi.Webhooks` static class.
+
+* RegisterWebhookAsync(string webhookEnvironmentName, string url, ITwitterCredentials credentials)
+
+Register a webhook to one of the environments you have.
