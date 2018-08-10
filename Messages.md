@@ -60,9 +60,6 @@ if (message != null)
 ### Publish Media with QuickReplyResponse
 
 ``` c#
-var recipient = User.GetUserFromScreenName(USER_SCREEN_NAME_TO_TEST);
-
-// Publish the DM
 var publishMsgParams = new PublishMessageParameters("Do you like cheese?", recipientId)
 {
     QuickReplyOptions = new IQuickReplyOption[]
