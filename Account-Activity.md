@@ -10,7 +10,7 @@ To make your life easier and help you understand the process of handling webhook
 
 https://github.com/linvi/tweetinvi/tree/master/Examplinvi.WebhooksServer
 
-# Listen to user events
+# Listen to account's events
 
 ## Configure your server to receive Webhooks events
 
