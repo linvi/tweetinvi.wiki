@@ -12,6 +12,16 @@ When you do so you will use a `WebhookConfiguration` that will reuse here.
 Tweetinvi middleware initialization can be done as followed :
 
 ``` c#
+public void Configure(IApplicationBuilder app, IHostingEnvironment env)
+{
+    var consumerOnlyCredentials = new ConsumerOnlyCredentials("CONSUMER_TOKEN", "CONSUMER_SECRET")
+    {
+        ApplicationOnlyBearerToken = "BEARER_TOKEN"
+    };
+
+    WebhookServerInitialization(app, consumerOnlyCredentials);
+}
+
 private static void WebhookServerInitialization(IApplicationBuilder app, IConsumerOnlyCredentials consumerOnlyCredentials)
 {
     Plugins.Add<WebhooksPlugin>();
