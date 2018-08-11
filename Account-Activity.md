@@ -32,6 +32,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env)
 
 private static void WebhookServerInitialization(IApplicationBuilder app, IConsumerOnlyCredentials consumerOnlyCredentials)
 {
+    // Extend Tweetinvi to allow AspNet to have extra functionalities
     Plugins.Add<WebhooksPlugin>();
 
     WebhookConfiguration = new WebhookConfiguration(consumerOnlyCredentials);
