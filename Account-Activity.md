@@ -39,7 +39,7 @@ private static void WebhookServerInitialization(IApplicationBuilder app, IConsum
 On a server configured with Tweetinvi's webhooks, the registration to an Account Activity event is as easy as the following.
 
 ``` c#
-var activityStream = Stream.CreateAccountActivityStream(subscription.UserId);
+var activityStream = Stream.CreateAccountActivityStream(userId);
 
 activityStream.TweetCreated += (sender, args) =>
 {
