@@ -4,6 +4,12 @@ This page will help you set up a Webhook server which on start will be registeri
 
 In addition to that it will analyze any favourite tweet event performed by users registered and will add this information to the application console.
 
+## Important
+
+To use webhooks with Tweetinvi, you will need to use the following nuget package :
+
+[TweetinviAPI.WebhooksPlugin](https://www.nuget.org/packages/TweetinviAPI.WebhooksPlugin/)
+
 # Ngrok
 
 To develop the application you will need to access your machine from a public facing https url.
