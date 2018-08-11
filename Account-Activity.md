@@ -4,6 +4,12 @@ Account Activity is Twitter replacement of the old User Stream. It uses Webhooks
 
 To learn more on how to use Twitter Webhooks please go [here](https://github.com/linvi/tweetinvi/wiki/Webhooks).
 
+## Sample Project
+
+To make your life easier and help you understand the process of handling webhooks and account activities please check the following project :
+
+https://github.com/linvi/tweetinvi/tree/master/Examplinvi.WebhooksServer
+
 # Listen to user events
 
 ## Configure your server to receive Webhooks events
