@@ -34,6 +34,19 @@ private static void WebhookServerInitialization(IApplicationBuilder app, IConsum
 }
 ```
 
+## Subscriptions
+
+Only the accounts who `subscribed` to your Twitter webhook will be sending events to your server.
+
+If you need to know which accounts are subscribed to your webhook you can do the following : 
+
+``` c#
+var subscriptions = await Webhooks.GetListOfSubscriptionsAsync(environment.Name, consumerOnlyCredentials);
+var userIds = subscriptions.Subscriptions.Select(x => x.UserId);
+```
+
+> Twitter will send the events to the url specified by the webhook. As a result only the accounts that subscribe to a webhook pointing to your server will receive events.
+
 ## Register your account activities and events
 
 On a server configured with Tweetinvi's webhooks, the registration to an Account Activity event is as easy as the following.
