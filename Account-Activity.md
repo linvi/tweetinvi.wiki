@@ -1,10 +1,12 @@
-## Introduction
+# Introduction
 
 Account Activity is Twitter replacement of the old User Stream. It uses Webhooks that Twitter uses to push events to your https server.
 
 To learn more on how to use Twitter Webhooks please go [here](https://github.com/linvi/tweetinvi/wiki/Webhooks).
 
-## Listen to user events
+# Listen to user events
+
+## Configure your server to receive Webhooks events
 
 Before you can use Account Activity, you will need to register the Tweetinvi middeware for your AspNet project.
 When you do so you will use a `WebhookConfiguration` that will reuse here.
@@ -31,6 +33,8 @@ private static void WebhookServerInitialization(IApplicationBuilder app, IConsum
     app.UseTweetinviWebhooks(WebhookConfiguration);
 }
 ```
+
+## Register your account activities and events
 
 On a server configured with Tweetinvi's webhooks, the registration to an Account Activity event is as easy as the following.
 
