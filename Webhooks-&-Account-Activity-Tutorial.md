@@ -14,7 +14,7 @@ To use webhooks with Tweetinvi, you will need to use the following nuget package
 
 To develop the application you will need to access your machine from a public facing https url.
 
-Different solutions offer this, but I have been using Ngrok and I liked it simplicity.
+Different solutions offer this, but I have been using Ngrok and I liked its simplicity.
 To use it, you will need to create an account, download the binary and execute the command `./ngrok.exe http 80`.
 
 This operation will give you a list of public url endpoints that you can use to register a webhook on Twitter.
