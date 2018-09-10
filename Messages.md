@@ -22,6 +22,28 @@ Get a specific message from its id.
 var message = Message.GetExistingMessage(<user_identifier>);
 ```
 
+### Get Messages with Cursor
+
+The cursor allow you to iterate over the results returned by Twitter. Please as followed : 
+
+``` c#
+var messages = Message.GetLatestMessages(new GetMessagesParameters()
+{
+    Count = 50
+}, out var nextCursor).ToList();
+
+if (nextCursor != null) 
+{
+    var olderMessages = Message.GetLatestMessages(new GetMessagesParameters()
+    {
+        Count = 50,
+        Cursor = nextCursor
+    });
+
+    messages.AddRange(olderMessages);
+}
+```
+
 ### Publish Message
 
 ``` c#
