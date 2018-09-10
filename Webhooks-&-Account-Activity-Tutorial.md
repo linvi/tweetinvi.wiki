@@ -153,16 +153,6 @@ namespace Examplinvi.WebhooksServer
 
 #### CRC Challenge request handler
 
-Let's open `Controllers/TweetinviWebhookController.cs` and add a new endpoint :
-
-``` c#
-[HttpPost("ChallengeWebhook")]
-public async Task<bool> ChallengeWebhook(string environment, string webhookId, string userId)
-{
-    var userCredentials = await CredentialsRetriever.GetUserCredentials(userId);
-    return await Webhooks.ChallengeWebhookAsync(environment, webhookId, userCredentials);
-}
-```
 
 
 > ... MORE TO COME, PLEASE BE PATIENT!
