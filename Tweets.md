@@ -75,7 +75,7 @@ The advised solution is to use the [[Upload]] methods to add a media to Twitter 
 
 ``` c#
 byte[] file1 = File.ReadAllBytes(filePath);
-var media = Upload.UploadImage(file1);
+var media = Upload.UploadBinary(file1);
 
 var tweet = Tweet.PublishTweet("This is my awesome photo!", new PublishTweetOptionalParameters
 {
