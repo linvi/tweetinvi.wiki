@@ -12,7 +12,7 @@ Tweetinvi offers various solution to upload files on Twitter. A successful uploa
 ### Upload Images
 ``` c#
 var image = File.ReadAllBytes("path");
-var media = Upload.UploadImage(image);
+var media = Upload.UploadBinary(image);
 ```
 
 ### Upload Videos
