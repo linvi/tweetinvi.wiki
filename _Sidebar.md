@@ -21,7 +21,6 @@
 * [[Private Messages|Messages]]
 * [[Searches]]
 * [[Streams]]
- * [[User Streams]]
  * [[Filtered Streams]]
 
 ## Go further
