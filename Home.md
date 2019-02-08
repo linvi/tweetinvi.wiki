@@ -25,7 +25,6 @@ Let's enjoy the fabulous world of Tweetinvi!
 * [[Private Messages|Messages]]
 * [[Searches]]
 * [[Streams]]
- * [[User Streams]]
  * [[Filtered Streams]]
 
 ## Go further
