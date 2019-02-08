@@ -1,3 +1,5 @@
+# User Streams have been deprecate by Twitter please use the new Webhooks
+
 ## Overview
 
 This type of stream is very useful. It allows you to get a wide variety of events related with a `User`. For example you can get informed when the user publishes a message, a friend or simply when anyone you follow does. You can get informed for incoming messages, new followers, new lists, and I could continue... (but I won't!)
