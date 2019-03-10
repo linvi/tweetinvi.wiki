@@ -31,7 +31,7 @@ var searchParameter = new SearchTweetsParameters("tweetinvi")
     Until = new DateTime(2015, 06, 02),
     SinceId = 399616835892781056,
     MaxId = 405001488843284480,
-    Filters = TweetSearchFilters.Images | TweetSearchFilters.NativeVideo | TweetSearchFilters.Verified
+    Filters = TweetSearchFilters.Images | TweetSearchFilters.Verified
 };
             
 var tweets = Search.SearchTweets(searchParameter);
