@@ -12,7 +12,7 @@ Before we even start speaking about code, you need to be aware that tweet search
 **Twitter Description**
 > It’s important to know that the Search API is focused on relevance and not completeness. This means that some Tweets and users may be missing from search results. If you want to match for completeness you should consider using a Streaming API instead.
 
-In order to create a search please read carefully how to format your search query in the [Twitter documentation](https://dev.twitter.com/rest/public/search).
+In order to create a search please read carefully how to format your search query in the [Twitter documentation](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets).
 
 ``` c#
 // Simple Search
@@ -36,6 +36,12 @@ var searchParameter = new SearchTweetsParameters("tweetinvi")
             
 var tweets = Search.SearchTweets(searchParameter);
 ```
+
+### Search operators
+
+You can find more information on how to structure your query and what are the available operators here: 
+
+https://developer.twitter.com/en/docs/tweets/search/guides/standard-operators
 
 ## User Searches
 Twitter gives less control over User searches and they are therefore quite simple to use in Tweetinvi.
