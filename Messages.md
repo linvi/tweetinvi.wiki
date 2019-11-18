@@ -19,7 +19,7 @@ var sentMessages = latestMessages.Where(x => x.SenderId == userId);esSentParamet
 
 Get a specific message from its id.
 ``` c#
-var message = Message.GetExistingMessage(<user_identifier>);
+var message = Message.GetExistingMessage(<message_identifier>);
 ```
 
 ### Get Messages with Cursor
