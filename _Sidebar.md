@@ -45,5 +45,5 @@
 * [[Report and Block]]
 * [[Twitter Help API]]
 * [[Saved Searches]]
-* [Trends](4.0/Trends)
+* [Trends](4.0 - Trends)
 * [[Xamarin Android, iOS and Mono]]
