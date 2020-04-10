@@ -1,3 +1,7 @@
+# [Visit the new documentation](http://linvi.github.io/tweetinvi/dist/index.html)
+
+**THIS DOCUMENTATION IS FOR TWEETINVI 4.0**
+
 Welcome on the new documentation of Tweetinvi. This new version gives much more insight of the different tools available in the library. Please feel free to send me some feedback so that I can improve it for you.
 
 Let's enjoy the fabulous world of Tweetinvi!
