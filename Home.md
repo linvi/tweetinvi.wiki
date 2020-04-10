@@ -1,4 +1,4 @@
-# [Visit the new documentation](http://linvi.github.io/tweetinvi/dist/index.html)
+# [Visit the new documentation](https://linvi.github.io/tweetinvi/dist/index.html)
 
 **THIS DOCUMENTATION IS FOR TWEETINVI 4.0**
 
