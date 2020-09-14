@@ -1,49 +1,12 @@
-## Getting Started
-* [[Introduction]]
-* [[Basics]]
-* [[Credentials]]
-* [[Rate Limits]]
+## Tweetinvi 5.0
+* [Getting Started](https://linvi.github.io/tweetinvi/dist/intro/getting-started.html)
+* [Basic Concepts](https://linvi.github.io/tweetinvi/dist/intro/basic-concepts.html)
+* [Credentials](https://linvi.github.io/tweetinvi/dist/credentials/credentials.html)
 
-## * NEW * Webhooks and Account Activity
+## Twitter API
 
-* [[Webhooks]]
-* [[Account Activity]]
-* [Webhooks & Account Activity Tutorial](https://github.com/linvi/tweetinvi/wiki/Webhooks-&-Account-Activity-Tutorial)
-
-## Let's code
-* [[Authentication]]
-* [[Authenticated User]]
-* [[Tweets]]
- * [Extended Tweets & TweetMode](https://github.com/linvi/tweetinvi/wiki/Extended-Tweets-%26-TweetMode)
-* [[Users]]
- * [[Friendships]]
-* [[Timelines]]
-* [[Private Messages|Messages]]
-* [[Searches]]
-* [[Streams]]
- * [[Filtered Streams]]
-
-## Go further
-* [[Custom Queries]]
-* [[MultiThreading]]
-* [[Serialization and Deserialization]]
-* [[Tweetinvi Events]]
-* [[Account Settings]]
-* [[Twitter Lists]]
- * [[Members|Twitter Lists : Members]]
- * [[Subscribers|Twitter Lists : Subscribers]]
-* [[Upload]]
-* [[Exception Handling]]
-* [[Custom Objects and Dependency Injection]]
-
-## Others
-* [[401 Errors]]
-* [[ASP.NET consideration]]
-* [System Not found](https://github.com/linvi/tweetinvi/wiki/System.Net.Http-not-found-exception)
-* [[Configuration]]
-* [[Namespaces]]
-* [[Report and Block]]
-* [[Twitter Help API]]
-* [[Saved Searches]]
-* [Trends](4.0-Trends)
-* [[Xamarin Android, iOS and Mono]]
+* [Tweets](https://linvi.github.io/tweetinvi/dist/twitter-api/tweets.html)
+* [Users](https://linvi.github.io/tweetinvi/dist/twitter-api/users.html)
+* [Messages](https://linvi.github.io/tweetinvi/dist/twitter-api/messages.html)
+* [Timelines](https://linvi.github.io/tweetinvi/dist/twitter-api/timelines.html)
+* [Search](https://linvi.github.io/tweetinvi/dist/twitter-api/search.html)
