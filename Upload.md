@@ -4,7 +4,9 @@ Twitter has a limited file format that they support:
 * **Images** : PNG, JPEG, WEBP and GIF. Animated GIFs are supported.
 * **Videos** : MP4
 
-If you want to learn more about the supported formats and video recommendations visit [Twitter upload documentation](https://dev.twitter.com/rest/public/uploading-media).
+If you want to learn more about the supported formats and video recommendations visit [Twitter upload documentation](https://developer.twitter.com/en/docs/media/upload-media/uploading-media/media-best-practices
+
+).
 
 ## Let's code
 Tweetinvi offers various solution to upload files on Twitter. A successful upload will create an IMedia that can be attached to a tweet publication.
@@ -106,6 +108,6 @@ var media = uploader.Complete();
 ```
 
 ## References
-* [Twitter upload documentation](https://dev.twitter.com/rest/public/uploading-media)
+* [Twitter upload documentation](https://developer.twitter.com/en/docs/media/upload-media/uploading-media/media-best-practices)
 * [Upload simple media](https://dev.twitter.com/rest/reference/post/media/upload)
 * [Chunked upload](https://dev.twitter.com/rest/reference/post/media/upload-chunked)
